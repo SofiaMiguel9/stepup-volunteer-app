@@ -33,11 +33,10 @@ Please contact us!
 
 Thank you!
 
-* team member name and email
-* team member name and email
-* team member name and email
-* team member name and email
-* team member name and email
+* Beneeta Mendez, up201510376@edu.fe.up.pt
+* Camila Silva, up202109812@fe.up.pt
+* Sofia Miguel, up201907520@edu.fe.up.pt
+* Tiago Yin, up202306438@edu.fe.up.pt
 
 ---
 ## Business Modelling
@@ -117,12 +116,13 @@ For each user story you should write also the acceptance tests (textually in [Gh
 At the end, it is good to add a rough indication of the value of the user story to the customers (e.g. [MoSCoW](https://en.wikipedia.org/wiki/MoSCoW_method) method) and the team should add an estimation of the effort to implement it, for example, using points in a kind-of-a Fibonnacci scale (1,2,3,5,8,13,20,40, no idea).
 
 --> 
-As a user, I want to authenticate so that I can efficiently manage volunteering opportunities.
-As a volunteer, I want to search and filter volunteer opportunities so that I can find roles based on my location and interests. 
-As a volunteer, I want to apply for a specific volunteer opportunity so that I can express my interest in helping at my chosen location. 
-As a volunteer, I want to see a history of the volunteer work I have done so that I can keep track of my contributions and experience. 
-As an organization, I want to create and post a request for volunteers so that I can quickly find people willing to help. 
+As a user, I want to authenticate so that I can efficiently manage volunteering opportunities. <br>
+As a volunteer, I want to search and filter volunteer opportunities so that I can find roles based on my location and interests. <br>
+As a volunteer, I want to apply for a specific volunteer opportunity so that I can utilize my specialized skills effectively. <br>
+As a volunteer, I want to see a history of the volunteer work I have done so that I can add it to my CV. <br>
+As an organization, I want to create and post a request for volunteers so that I can quickly find people willing to help. <br>
 As an organization, I want to review and accept volunteer applications so that I can ensure I select the right volunteers for my needs. 
+
 
 ### Domain model
 

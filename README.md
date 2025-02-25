@@ -2,8 +2,6 @@
 
 <!-- Template file for README.md for LEIC-ES-2023-24 -->
 
-> [!NOTE] In this file, you’ll find the structure you should follow to document your mobile app in the README.md file for LEIC-ES-2024-25. It’s a single file with guidelines. You can add more sections, but for assessment normalisation and automation, include all sections of this template. Your professors will clarify about specificities of your app.
-
 # _[your product name]_ Development Report
 
 Welcome to the documentation pages of _[your product name]_!
@@ -66,7 +64,7 @@ To learn more about how to write a good product vision, please see:
 * [How to write a vision, by dummies.com](https://www.dummies.com/business/marketing/branding/how-to-write-vision-and-mission-statements-for-your-brand/)
 * [20 Inspiring Vision Statement Examples (2019 Updated), by lifehack.org](https://www.lifehack.org/articles/work/20-sample-vision-statement-for-the-new-startup.html)
 -->
-
+A mobile app where users can create a volunteer profile and get assigned to nursing homes, hospitals, day centers, or fire departments in need of help. Volunteers receive alerts when assistance is needed and can accept requests. They can also browse available opportunities based on location and apply to them. 
 
 ### Features and Assumptions
 <!-- 
@@ -87,6 +85,7 @@ Take a look at the following links to learn some techniques:
 * [The Best Elevator Pitch Examples, Templates, and Tactics - A Guide to Writing an Unforgettable Elevator Speech, by strategypeak.com](https://strategypeak.com/elevator-pitch-examples/)
 * [Top 7 Killer Elevator Pitch Examples, by toggl.com](https://blog.toggl.com/elevator-pitch-examples/)
 -->
+
 
 ## Requirements
 
@@ -117,7 +116,13 @@ For each user story you should write also the acceptance tests (textually in [Gh
 **Value and effort**.
 At the end, it is good to add a rough indication of the value of the user story to the customers (e.g. [MoSCoW](https://en.wikipedia.org/wiki/MoSCoW_method) method) and the team should add an estimation of the effort to implement it, for example, using points in a kind-of-a Fibonnacci scale (1,2,3,5,8,13,20,40, no idea).
 
--->
+--> 
+As a user, I want to authenticate so that I can efficiently manage volunteering opportunities.
+As a volunteer, I want to search and filter volunteer opportunities so that I can find roles based on my location and interests. 
+As a volunteer, I want to apply for a specific volunteer opportunity so that I can express my interest in helping at my chosen location. 
+As a volunteer, I want to see a history of the volunteer work I have done so that I can keep track of my contributions and experience. 
+As an organization, I want to create and post a request for volunteers so that I can quickly find people willing to help. 
+As an organization, I want to review and accept volunteer applications so that I can ensure I select the right volunteers for my needs. 
 
 ### Domain model
 

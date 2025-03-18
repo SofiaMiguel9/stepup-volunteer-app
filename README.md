@@ -101,7 +101,15 @@ Take a look at the following links to learn some techniques:
 * [The Best Elevator Pitch Examples, Templates, and Tactics - A Guide to Writing an Unforgettable Elevator Speech, by strategypeak.com](https://strategypeak.com/elevator-pitch-examples/)
 * [Top 7 Killer Elevator Pitch Examples, by toggl.com](https://blog.toggl.com/elevator-pitch-examples/)
 -->
+Ever wanted to make a real impact in your community but didn't know how to get started? <br>
 
+Imagine an app that connects willing volunteers with organizations like nursing homes, hospitals, day centers, and fire departments—making it effortless to step up and serve where help is needed most. <br>
+
+Introducing StepUp, a dynamic app that allows volunteers to create profiles, receive instant alerts, and browse or apply for volunteer opportunities based on location and skills. Organizations can quickly post their needs and review applications to find the right volunteers for the job. <br>
+
+StepUp is perfect for individuals passionate about giving back and organizations seeking reliable support. Whether you’re looking to contribute your skills or mobilize help for urgent causes, StepUp is your go-to platform. <br>
+
+What sets StepUp apart? easy communication, and a personal dashboard where volunteers can track their experiences and build their volunteering portfolio for future opportunities. With StepUp, making a difference is just a tap away. <br>
 
 ## Requirements
 

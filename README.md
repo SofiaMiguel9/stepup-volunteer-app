@@ -2,11 +2,11 @@
 
 <!-- Template file for README.md for LEIC-ES-2023-24 -->
 
-# _[your product name]_ Development Report
+# _StepUp Development Report
 
-Welcome to the documentation pages of _[your product name]_!
+Welcome to the documentation pages of _StepUp_!
 
-This Software Development Report, tailored for LEIC-ES-2024-25, provides comprehensive details about _[your product name]_, from high-level vision to low-level implementation decisions. It’s organised by the following activities. 
+This Software Development Report, tailored for LEIC-ES-2024-25, provides comprehensive details about _StepUp_, from high-level vision to low-level implementation decisions. It’s organised by the following activities. 
 
 * [Business modeling](#Business-Modelling) 
   * [Product Vision](#Product-Vision)
@@ -63,7 +63,7 @@ To learn more about how to write a good product vision, please see:
 * [How to write a vision, by dummies.com](https://www.dummies.com/business/marketing/branding/how-to-write-vision-and-mission-statements-for-your-brand/)
 * [20 Inspiring Vision Statement Examples (2019 Updated), by lifehack.org](https://www.lifehack.org/articles/work/20-sample-vision-statement-for-the-new-startup.html)
 -->
-A mobile app where users can create a volunteer profile and get assigned to nursing homes, hospitals, day centers, or fire departments in need of help. Volunteers receive alerts when assistance is needed and can accept requests. They can also browse available opportunities based on location and apply to them. 
+Empowering communities by connecting passionate volunteers with organizations in need—making it simple to step up, serve, and make a difference.
 
 ### Features and Assumptions
 <!-- 
@@ -74,7 +74,24 @@ Indicate an  initial/tentative list of high-level features - high-level capabili
 
 Optionally, indicate an initial/tentative list of assumptions that you are doing about the app and dependencies of the app to other systems.
 -->
+Features<br>
+Profile Creation and Management: Users can register as a Volunteer or Organization using email and password with verification for security. Profiles can be edited and updated anytime. <br>
 
+Event Posting and Management: Organizations can create, update, close, or cancel events, providing details like description, location, and required skills. They can also review, approve, or reject volunteer applications. <br>
+
+Search Functionality: Volunteers can search for events based on location, organization name, skills, or roles to find opportunities matching their interests. <br>
+
+Application and Status Management: Volunteers can apply for or decline events with one click and track application status (Pending, Accepted, Rejected). <br>
+
+Event History and Tracking: Volunteers can view a summary of completed events, including organization details, dates, and hours contributed, helping them track their impact. <br>
+
+Assumptions<br>
+
+Backend Services: The app will use Firebase or a similar backend service for user authentication, data storage, and real-time updates. <br>
+
+Internet Connectivity: The app assumes that users will have a stable internet connection for registration, browsing events, applying, and receiving notifications. <br>
+
+Location Services: The app will use simple Google Maps API or basic location services to allow volunteers to search for nearby opportunities. <br>
 ### Elevator Pitch
 <!-- 
 Draft a small text to help you quickly introduce and describe your product in a short time (lift travel time ~90 seconds) and a few words (~800 characters), a technique usually known as elevator pitch.

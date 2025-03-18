@@ -2,7 +2,7 @@
 
 <!-- Template file for README.md for LEIC-ES-2023-24 -->
 
-# _StepUp Development Report
+# StepUp Development Report
 
 Welcome to the documentation pages of _StepUp_!
 

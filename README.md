@@ -74,24 +74,24 @@ Indicate an  initial/tentative list of high-level features - high-level capabili
 
 Optionally, indicate an initial/tentative list of assumptions that you are doing about the app and dependencies of the app to other systems.
 -->
-Features<br>
-Profile Creation and Management: Users can register as a Volunteer or Organization using email and password with verification for security. Profiles can be edited and updated anytime. <br>
+_Features_<br>
+* _Profile Creation and Management_: Users can register as a Volunteer or Organization using email and password with verification for security. Profiles can be edited and updated anytime. <br>
 
-Event Posting and Management: Organizations can create, update, close, or cancel events, providing details like description, location, and required skills. They can also review, approve, or reject volunteer applications. <br>
+* _Event Posting and Management_: Organizations can create, update, close, or cancel events, providing details like description, location, and required skills. They can also review, approve, or reject volunteer applications. <br>
 
-Search Functionality: Volunteers can search for events based on location, organization name, skills, or roles to find opportunities matching their interests. <br>
+* _Search Functionality_: Volunteers can search for events based on location, organization name, skills, or roles to find opportunities matching their interests. <br>
 
-Application and Status Management: Volunteers can apply for or decline events with one click and track application status (Pending, Accepted, Rejected). <br>
+* _Application and Status Management_: Volunteers can apply for or decline events with one click and track application status (Pending, Accepted, Rejected). <br>
 
-Event History and Tracking: Volunteers can view a summary of completed events, including organization details, dates, and hours contributed, helping them track their impact. <br>
+* _Event History and Tracking_: Volunteers can view a summary of completed events, including organization details, dates, and hours contributed, helping them track their impact. <br>
 
-Assumptions<br>
+_Assumptions_<br>
 
-Backend Services: The app will use Firebase or a similar backend service for user authentication, data storage, and real-time updates. <br>
+* _Backend Services_: The app will use Firebase or a similar backend service for user authentication, data storage, and real-time updates. <br>
 
-Internet Connectivity: The app assumes that users will have a stable internet connection for registration, browsing events, applying, and receiving notifications. <br>
+* _Internet Connectivity_: The app assumes that users will have a stable internet connection for registration, browsing events, applying, and receiving notifications. <br>
 
-Location Services: The app will use simple Google Maps API or basic location services to allow volunteers to search for nearby opportunities. <br>
+* _Location Services_: The app will use simple Google Maps API or basic location services to allow volunteers to search for nearby opportunities. <br>
 ### Elevator Pitch
 <!-- 
 Draft a small text to help you quickly introduce and describe your product in a short time (lift travel time ~90 seconds) and a few words (~800 characters), a technique usually known as elevator pitch.

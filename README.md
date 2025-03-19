@@ -40,9 +40,9 @@ Thank you!
 
 ---
 ## Business Modelling
-
+<!--
 Business modeling in software development involves defining the product's vision, understanding market needs, aligning features with user expectations, and setting the groundwork for strategic planning and execution.
-
+-->
 ### Product Vision
 
 <!-- 
@@ -91,7 +91,6 @@ _Assumptions_<br>
 
 * _Internet Connectivity_: The app assumes that users will have a stable internet connection for registration, browsing events, applying, and receiving notifications. <br>
 
-* _Location Services_: The app will use simple Google Maps API or basic location services to allow volunteers to search for nearby opportunities. <br>
 ### Elevator Pitch
 <!-- 
 Draft a small text to help you quickly introduce and describe your product in a short time (lift travel time ~90 seconds) and a few words (~800 characters), a technique usually known as elevator pitch.

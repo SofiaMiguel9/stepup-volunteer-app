@@ -75,7 +75,7 @@ Indicate an  initial/tentative list of high-level features - high-level capabili
 Optionally, indicate an initial/tentative list of assumptions that you are doing about the app and dependencies of the app to other systems.
 -->
 _Features_<br>
-* _Profile Creation and Management_: Users can register as a Volunteer or Organization using email and password with verification for security. Profiles can be edited and updated anytime. <br>
+* _Profile Creation and Management_: Users can register as a Volunteer or Organization using email or phone number and password with verification for security. Profiles can be edited and updated anytime. <br>
 
 * _Event Posting and Management_: Organizations can create, update, close, or cancel events, providing details like description, location, and required skills. They can also review, approve, or reject volunteer applications. <br>
 

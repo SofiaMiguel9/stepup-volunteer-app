@@ -133,23 +133,22 @@ You may add more details after, but the shorter and complete, the better. In ord
 **User interface mockups**.
 After the user story text, you should add a draft of the corresponding user interfaces, a simple mockup or draft, if applicable.
 
-**Acceptance tests**.
-For each user story you should write also the acceptance tests (textually in [Gherkin](https://cucumber.io/docs/gherkin/reference/)), i.e., a description of scenarios (situations) that will help to confirm that the system satisfies the requirements addressed by the user story.
 
 **Value and effort**.
 At the end, it is good to add a rough indication of the value of the user story to the customers (e.g. [MoSCoW](https://en.wikipedia.org/wiki/MoSCoW_method) method) and the team should add an estimation of the effort to implement it, for example, using points in a kind-of-a Fibonnacci scale (1,2,3,5,8,13,20,40, no idea).
 
 --> 
-As a user, I want to authenticate so that I can efficiently manage volunteering opportunities. <br>
-As a volunteer, I want to search and filter volunteer opportunities so that I can find roles based on my location and interests. <br>
-As a volunteer, I want to apply for a specific volunteer opportunity so that I can utilize my specialized skills effectively. <br>
-As a volunteer, I want to see a history of the volunteer work I have done so that I can add it to my CV. <br>
-As an organization, I want to create and post a request for volunteers so that I can quickly find people willing to help. <br>
-As an organization, I want to review and accept volunteer applications so that I can ensure I select the right volunteers for my needs. 
+- As a user, I want to authenticate so that I can efficiently manage volunteering opportunities. <br>
+- As a volunteer, I want to search and filter volunteer opportunities so that I can find roles based on my location and interests. <br>
+- As a volunteer, I want to apply for a specific volunteer opportunity so that I can utilize my specialized skills effectively. <br>
+- As a volunteer, I want to see a history of the volunteer work I have done so that I can add it to my CV. <br>
+- As an organization, I want to create and post a request for volunteers so that I can quickly find people willing to help. <br>
+- As an organization, I want to review and accept volunteer applications so that I can ensure I select the right volunteers for my needs. 
 
+---
 
-### Domain model
-
+### **Domain model**
+---
 <!-- 
 To better understand the context of the software system, it is useful to have a simple UML class diagram with all and only the key concepts (names, attributes) and relationships involved of the problem domain addressed by your app. 
 Also provide a short textual description of each concept (domain class). 
@@ -159,6 +158,190 @@ Example:
   <img src="https://github.com/FEUP-LEIC-ES-2022-23/templates/blob/main/images/DomainModel.png"/>
 </p>
 -->
+### **Acceptance Tests**
+This document describes the acceptance tests (criteria and scenarios) for each User Story in this project.
+
+
+
+### User Story 1
+
+"As a user, I want to authenticate so that I can efficiently manage volunteering opportunities."
+
+### Acceptance Criteria
+- The user can log in with a valid email (or phone number) and password.
+- The system should reject invalid credentials.
+- A successful login should redirect the user to the homepage.
+- A logout option should be available to end the session.
+
+### Test Scenario
+
+**Scenario 1: Successful Login**
+- **Given** a user is on the login screen
+- **And** the user has a valid account 
+- **When** the user enters those valid credentials and taps “Login”
+- **Then** the system should display the homepage.
+
+**Scenario 2: Invalid Login**
+- **Given** the user is on the login screen
+- **And** the user has typed an incorrect password or email/phone number
+- **When** the user taps “Login”
+- **Then** the system should display an “Invalid credentials” error message
+- **And** the user remains on the login screen.
+
+
+
+## User Story 2
+
+"As a volunteer, I want to search and filter volunteer opportunities so that I can find roles based on my location and interests."
+
+### Acceptance Criteria
+- The volunteer can input keywords or locations to filter opportunities.
+- The volunteer can filter results by specific skills or areas of interest .
+- The results should update in real-time or upon clicking a “Search”/“Filter” button.
+- Opportunities must display essential info (title, location, required skills).
+
+### Test Scenario
+
+**Scenario 1: Searching by Location**
+- **Given** the volunteer is logged into the application
+- **And** is on the search page for opportunities
+- **When** the volunteer enters “Porto” in the location field and taps “Search”
+- **Then** only opportunities located in Porto should appear in the results.
+
+
+**Scenario 2: Searching by interest**
+  - **Given** the volunteer is logged into the application
+  - **And** is on the search page for opportunities
+  - **When** the volunteer selects an interest filter (e.g., “Healthcare”)
+  - **Then** the system should display only the opportunities tagged with “Healthcare”.
+
+---
+
+## User Story 3
+
+**"As a volunteer, I want to apply for a specific volunteer opportunity so that I can utilize my specialized skills effectively."**
+
+### Acceptance Criteria
+- A volunteer must be logged in before applying.
+- The system should validate if the opportunity is still open.
+- Upon applying, the volunteer should receive a confirmation or an error message (if something goes wrong or the position is closed).
+- The system should track the volunteer’s application status (Pending, Accepted, Rejected, etc.).
+
+### Test Scenario
+
+**Scenario 1: Applying to an Open Opportunity**
+- **Given** the volunteer is logged in
+- **And** the volunteer is viewing a specific open opportunity
+- **When** the volunteer taps the “Apply” button
+- **Then** the system should show a success message and mark the volunteer’s application as “Pending”.
+
+**Scenario 2: Attempting to Apply to a Closed Opportunity**
+- **Given** the volunteer is logged in
+- **And** the volunteer is viewing an opportunity that has been marked as “Closed”
+- **When** the volunteer taps the “Apply” button
+- **Then** the system should display an “Opportunity is closed” error message
+  And the volunteer should not be able to proceed.
+
+**Scenario 3: Attempting to Re-Apply**
+- **Given** the volunteer is logged in
+- **And** the volunteer has already applied to a specific opportunity (status is “Pending”)
+- **When** the volunteer tries to apply again
+- **Then** the system should display a message like “You have already applied”
+- **And** the volunteer’s status should remain “Pending” without changes.
+
+**Scenario 4: Applying Without Required Skills**
+- **Given** the volunteer is logged in
+- **And** the opportunity specifies certain mandatory skills
+- **And** the volunteer’s profile is missing at least one of those required skills
+- **When** the volunteer taps “Apply”
+- **Then** the system should display a warning (e.g., “You do not meet the required skills”)
+- **And** the volunteer should not be able to complete the application.
+---
+
+## User Story 4
+
+**"As a volunteer, I want to see a history of the volunteer work I have done so that I can add it to my CV."**
+
+### Acceptance Criteria
+- The volunteer can access a “History” or “Past Events” section.
+- Each completed volunteer event should display date, role, organization, and total hours.
+- The system should allow the volunteer to view a summary of all past contributions in one place.
+
+**Scenario 1: Viewing History with Completed Events**
+- **Given** the volunteer is logged in
+- **And** the volunteer has previously completed two events:
+    | Event Name       | Date          | Hours |
+    | Beach Cleanup    | 2025-03-10    | 4     |
+    | Food Drive       | 2025-02-27    | 3     |
+- **When** the volunteer navigates to the "History" page
+- **Then** the system should display a list of completed events
+- **And** each event should show its name, date, and total hours contributed
+- **And** the total hours volunteered should be correctly summed (e.g., 7 hours).
+
+**Scenario 2: No Completed Events in History**
+- **Given** the volunteer is logged in
+- **And** the volunteer has not yet participated in any events
+- **When** the volunteer navigates to the "History" page
+- **Then** the system should display a message like "No completed events yet"
+- **And** no entries should be listed.
+
+---
+
+## User Story 5
+
+**"As an organization, I want to create and post a request for volunteers so that I can quickly find people willing to help."**
+
+### Acceptance Criteria
+- The organization can create a new volunteer opportunity request by filling out necessary fields (title, description, location, required skills, etc.).
+- The system should validate required fields before posting.
+- Once posted, the opportunity appears in the volunteer’s search results.
+
+**Scenario 1: Successfully Creating a Volunteer Request**
+- **Given** the organization is logged in
+- **And** the organization is on the "Create Opportunity" page
+- **When** the organization fills in all required fields
+- **And** clicks the "Post" button
+- **Then** the system should confirm that the volunteer request was created
+- **And** the new opportunity should appear in the volunteers' search results.
+
+**Scenario 2: Missing Required Fields**
+- **Given** the organization is logged in
+- **And** the organization is on the "Create Opportunity" page
+- **When** the organization leaves the "Title" field empty
+- **And** clicks the "Post" button
+- **Then** the system should display an error message "Title is required"
+- **And** the opportunity should not be created.
+
+---
+
+## User Story 6
+
+**"As an organization, I want to review and accept volunteer applications so that I can ensure I select the right volunteers for my needs."**
+
+### Acceptance Criteria
+- The organization can see a list of pending applications.
+- The organization can accept or reject each volunteer application.
+- Upon acceptance, the volunteer’s status updates to “Accepted” and a notification is sent.
+
+**Scenario 1: Accepting a Volunteer Application**
+- **Given** the organization is logged in
+- **And** there is at least one volunteer application with the status "Pending"
+- **When** the organization navigates to the "Applications" page
+- **And** clicks the "Accept" button for a specific volunteer
+- **Then** the system should update that volunteer's application status to "Accepted"
+- **And** the volunteer should receive a notification indicating they have been accepted.
+
+**Scenario 2: Rejecting a Volunteer Application**
+- **Given** the organization is logged in
+- **And** there is at least one volunteer application with the status "Pending"
+- **When** the organization navigates to the "Applications" page
+- **And** clicks the "Reject" button for a specific volunteer
+- **Then** the system should update that volunteer's application status to "Rejected"
+- **And** the volunteer should receive a notification indicating they have been rejected.
+
+
+---
+
 
 
 ## Architecture and Design

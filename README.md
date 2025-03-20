@@ -79,7 +79,7 @@ _Features_<br>
 
 * _Event Posting and Management_: Organizations can create, update, close, or cancel events, providing details like description, location, and required skills. They can also review, approve, or reject volunteer applications. <br>
 
-* _Search Functionality_: Volunteers can search for events based on location, organization name, skills, or roles to find opportunities matching their interests. <br>
+* _Search Functionality_: Volunteers can search for events based on location, organization name, skills to find opportunities matching their interests. <br>
 
 * _Application and Status Management_: Volunteers can apply for or decline events with one click and track application status (Pending, Accepted, Rejected). <br>
 

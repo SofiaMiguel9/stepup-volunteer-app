@@ -159,6 +159,7 @@ Example:
 StepUp is an app where users can sign up as either an Organization or a Volunteer. Users log in with an email or phone number and a password. <br>
 Organizations can post events, while Volunteers can view and apply to these events. Organizations review applications and accept or reject them based on their needs. <br>
 Volunteers can also see a history of the events they have taken part in.<br>
+<br>
 ![StepUp_domain_model](images/StepUp_domain_model.png)
 
 ## Architecture and Design

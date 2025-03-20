@@ -157,7 +157,7 @@ Example:
  <p align="center" justify="center">
   <img src="https://github.com/FEUP-LEIC-ES-2022-23/templates/blob/main/images/DomainModel.png"/>
 </p>
--->
+
 
 
 ## Architecture and Design

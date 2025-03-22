@@ -156,9 +156,7 @@ Example:
   <img src="https://github.com/FEUP-LEIC-ES-2022-23/templates/blob/main/images/DomainModel.png"/>
 </p>
 -->
-StepUp is an app where users can sign up as either an Organization or a Volunteer. Users log in with an email or phone number and a password. <br>
-Organizations can post events, while Volunteers can view and apply to these events. Organizations review applications and accept or reject them based on their needs. <br>
-Volunteers can also see a history of the events they have taken part in.<br>
+StepUp is an app where users can sign up as either an Organization or a Volunteer. Users log in with an email or phone number and a password. Organizations can post events, while Volunteers can view and apply to these events. Organizations review applications and accept or reject them based on their needs. Volunteers can also see a history of the events they have taken part in.<br>
 <br>
 ![StepUp_domain_model](images/StepUp_domain_model.png)
 
@@ -184,7 +182,9 @@ Example of _UML package diagram_ showing a _logical view_ of the Eletronic Ticke
 
 ![LogicalView](https://user-images.githubusercontent.com/9655877/160585416-b1278ad7-18d7-463c-b8c6-afa4f7ac7639.png)
 -->
-
+Users interact through the StepUp UI, which provides the visual interface and user experience. The Business Logic layer handles core app functions such as user actions, event processing, and application workflows. All data interactions—such as storing user profiles, event details, and volunteer applications—are routed through the Data Access layer. External services, primarily Firebase Authentication and the Firebase Database, manage secure user login and real-time data storage and retrieval.<br>
+<br>
+![StepUp_logical_architecture](images/StepUp_logical_architecture.png)
 
 ### Physical architecture
 <!--

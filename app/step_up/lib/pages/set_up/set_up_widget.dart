@@ -64,10 +64,10 @@ class _SetUpWidgetState extends State<SetUpWidget> {
         key: scaffoldKey,
         backgroundColor: FlutterFlowTheme.of(context).primaryBackground,
         appBar: AppBar(
-          backgroundColor: Color(0xFF2B72B4),
+          backgroundColor: const Color(0xFF2B72B4),
           automaticallyImplyLeading: true,
           leading: Padding(
-            padding: EdgeInsetsDirectional.fromSTEB(5.0, 0.0, 0.0, 0.0),
+            padding: const EdgeInsetsDirectional.fromSTEB(5.0, 0.0, 0.0, 0.0),
             child: InkWell(
               splashColor: Colors.transparent,
               focusColor: Colors.transparent,
@@ -106,24 +106,24 @@ class _SetUpWidgetState extends State<SetUpWidget> {
                   fontWeight: FontWeight.bold,
                 ),
           ),
-          actions: [],
+          actions: const [],
           centerTitle: true,
           elevation: 0.0,
         ),
         body: SafeArea(
           top: true,
           child: Align(
-            alignment: AlignmentDirectional(0.0, 0.0),
+            alignment: const AlignmentDirectional(0.0, 0.0),
             child: Column(
               mainAxisSize: MainAxisSize.max,
               mainAxisAlignment: MainAxisAlignment.start,
               crossAxisAlignment: CrossAxisAlignment.center,
               children: [
                 Align(
-                  alignment: AlignmentDirectional(-1.0, -1.0),
+                  alignment: const AlignmentDirectional(-1.0, -1.0),
                   child: Padding(
                     padding:
-                        EdgeInsetsDirectional.fromSTEB(50.0, 50.0, 0.0, 10.0),
+                        const EdgeInsetsDirectional.fromSTEB(50.0, 50.0, 0.0, 10.0),
                     child: Text(
                       'Name',
                       style: FlutterFlowTheme.of(context).bodyMedium.override(
@@ -136,8 +136,8 @@ class _SetUpWidgetState extends State<SetUpWidget> {
                   ),
                 ),
                 Padding(
-                  padding: EdgeInsetsDirectional.fromSTEB(0.0, 0.0, 0.0, 25.0),
-                  child: Container(
+                  padding: const EdgeInsetsDirectional.fromSTEB(0.0, 0.0, 0.0, 25.0),
+                  child: SizedBox(
                     width: 300.0,
                     child: TextFormField(
                       controller: _model.textController1,
@@ -157,14 +157,14 @@ class _SetUpWidgetState extends State<SetUpWidget> {
                                   letterSpacing: 0.0,
                                 ),
                         enabledBorder: OutlineInputBorder(
-                          borderSide: BorderSide(
+                          borderSide: const BorderSide(
                             color: Color(0x00000000),
                             width: 1.0,
                           ),
                           borderRadius: BorderRadius.circular(8.0),
                         ),
                         focusedBorder: OutlineInputBorder(
-                          borderSide: BorderSide(
+                          borderSide: const BorderSide(
                             color: Color(0x00000000),
                             width: 1.0,
                           ),
@@ -200,10 +200,10 @@ class _SetUpWidgetState extends State<SetUpWidget> {
                   ),
                 ),
                 Align(
-                  alignment: AlignmentDirectional(-1.0, -1.0),
+                  alignment: const AlignmentDirectional(-1.0, -1.0),
                   child: Padding(
                     padding:
-                        EdgeInsetsDirectional.fromSTEB(50.0, 0.0, 0.0, 10.0),
+                        const EdgeInsetsDirectional.fromSTEB(50.0, 0.0, 0.0, 10.0),
                     child: Text(
                       'Email',
                       style: FlutterFlowTheme.of(context).bodyMedium.override(
@@ -216,8 +216,8 @@ class _SetUpWidgetState extends State<SetUpWidget> {
                   ),
                 ),
                 Padding(
-                  padding: EdgeInsetsDirectional.fromSTEB(0.0, 0.0, 0.0, 25.0),
-                  child: Container(
+                  padding: const EdgeInsetsDirectional.fromSTEB(0.0, 0.0, 0.0, 25.0),
+                  child: SizedBox(
                     width: 300.0,
                     child: TextFormField(
                       controller: _model.emailTextController,
@@ -237,14 +237,14 @@ class _SetUpWidgetState extends State<SetUpWidget> {
                                   letterSpacing: 0.0,
                                 ),
                         enabledBorder: OutlineInputBorder(
-                          borderSide: BorderSide(
+                          borderSide: const BorderSide(
                             color: Color(0x00000000),
                             width: 1.0,
                           ),
                           borderRadius: BorderRadius.circular(8.0),
                         ),
                         focusedBorder: OutlineInputBorder(
-                          borderSide: BorderSide(
+                          borderSide: const BorderSide(
                             color: Color(0x00000000),
                             width: 1.0,
                           ),
@@ -280,10 +280,10 @@ class _SetUpWidgetState extends State<SetUpWidget> {
                   ),
                 ),
                 Align(
-                  alignment: AlignmentDirectional(-1.0, -1.0),
+                  alignment: const AlignmentDirectional(-1.0, -1.0),
                   child: Padding(
                     padding:
-                        EdgeInsetsDirectional.fromSTEB(50.0, 0.0, 0.0, 10.0),
+                        const EdgeInsetsDirectional.fromSTEB(50.0, 0.0, 0.0, 10.0),
                     child: Text(
                       'Phone Number',
                       style: FlutterFlowTheme.of(context).bodyMedium.override(
@@ -296,8 +296,8 @@ class _SetUpWidgetState extends State<SetUpWidget> {
                   ),
                 ),
                 Padding(
-                  padding: EdgeInsetsDirectional.fromSTEB(0.0, 0.0, 0.0, 25.0),
-                  child: Container(
+                  padding: const EdgeInsetsDirectional.fromSTEB(0.0, 0.0, 0.0, 25.0),
+                  child: SizedBox(
                     width: 300.0,
                     child: TextFormField(
                       controller: _model.textController2,
@@ -317,14 +317,14 @@ class _SetUpWidgetState extends State<SetUpWidget> {
                                   letterSpacing: 0.0,
                                 ),
                         enabledBorder: OutlineInputBorder(
-                          borderSide: BorderSide(
+                          borderSide: const BorderSide(
                             color: Color(0x00000000),
                             width: 1.0,
                           ),
                           borderRadius: BorderRadius.circular(8.0),
                         ),
                         focusedBorder: OutlineInputBorder(
-                          borderSide: BorderSide(
+                          borderSide: const BorderSide(
                             color: Color(0x00000000),
                             width: 1.0,
                           ),
@@ -360,10 +360,10 @@ class _SetUpWidgetState extends State<SetUpWidget> {
                   ),
                 ),
                 Align(
-                  alignment: AlignmentDirectional(-1.0, -1.0),
+                  alignment: const AlignmentDirectional(-1.0, -1.0),
                   child: Padding(
                     padding:
-                        EdgeInsetsDirectional.fromSTEB(50.0, 0.0, 0.0, 10.0),
+                        const EdgeInsetsDirectional.fromSTEB(50.0, 0.0, 0.0, 10.0),
                     child: Text(
                       'Password',
                       style: FlutterFlowTheme.of(context).bodyMedium.override(
@@ -376,8 +376,8 @@ class _SetUpWidgetState extends State<SetUpWidget> {
                   ),
                 ),
                 Padding(
-                  padding: EdgeInsetsDirectional.fromSTEB(0.0, 0.0, 0.0, 25.0),
-                  child: Container(
+                  padding: const EdgeInsetsDirectional.fromSTEB(0.0, 0.0, 0.0, 25.0),
+                  child: SizedBox(
                     width: 300.0,
                     child: TextFormField(
                       controller: _model.passwordTextController,
@@ -397,14 +397,14 @@ class _SetUpWidgetState extends State<SetUpWidget> {
                                   letterSpacing: 0.0,
                                 ),
                         enabledBorder: OutlineInputBorder(
-                          borderSide: BorderSide(
+                          borderSide: const BorderSide(
                             color: Color(0x00000000),
                             width: 1.0,
                           ),
                           borderRadius: BorderRadius.circular(8.0),
                         ),
                         focusedBorder: OutlineInputBorder(
-                          borderSide: BorderSide(
+                          borderSide: const BorderSide(
                             color: Color(0x00000000),
                             width: 1.0,
                           ),
@@ -452,10 +452,10 @@ class _SetUpWidgetState extends State<SetUpWidget> {
                   ),
                 ),
                 Align(
-                  alignment: AlignmentDirectional(-1.0, -1.0),
+                  alignment: const AlignmentDirectional(-1.0, -1.0),
                   child: Padding(
                     padding:
-                        EdgeInsetsDirectional.fromSTEB(50.0, 0.0, 0.0, 10.0),
+                        const EdgeInsetsDirectional.fromSTEB(50.0, 0.0, 0.0, 10.0),
                     child: Text(
                       'Confirm Password',
                       style: FlutterFlowTheme.of(context).bodyMedium.override(
@@ -468,8 +468,8 @@ class _SetUpWidgetState extends State<SetUpWidget> {
                   ),
                 ),
                 Padding(
-                  padding: EdgeInsetsDirectional.fromSTEB(0.0, 0.0, 0.0, 50.0),
-                  child: Container(
+                  padding: const EdgeInsetsDirectional.fromSTEB(0.0, 0.0, 0.0, 50.0),
+                  child: SizedBox(
                     width: 300.0,
                     child: TextFormField(
                       controller: _model.confirmPasswordTextController,
@@ -489,14 +489,14 @@ class _SetUpWidgetState extends State<SetUpWidget> {
                                   letterSpacing: 0.0,
                                 ),
                         enabledBorder: OutlineInputBorder(
-                          borderSide: BorderSide(
+                          borderSide: const BorderSide(
                             color: Color(0x00000000),
                             width: 1.0,
                           ),
                           borderRadius: BorderRadius.circular(8.0),
                         ),
                         focusedBorder: OutlineInputBorder(
-                          borderSide: BorderSide(
+                          borderSide: const BorderSide(
                             color: Color(0x00000000),
                             width: 1.0,
                           ),
@@ -549,7 +549,7 @@ class _SetUpWidgetState extends State<SetUpWidget> {
                     if (_model.passwordTextController.text !=
                         _model.confirmPasswordTextController.text) {
                       ScaffoldMessenger.of(context).showSnackBar(
-                        SnackBar(
+                        const SnackBar(
                           content: Text(
                             'Passwords don\'t match!',
                           ),
@@ -575,10 +575,10 @@ class _SetUpWidgetState extends State<SetUpWidget> {
                     width: 350.0,
                     height: 40.0,
                     padding:
-                        EdgeInsetsDirectional.fromSTEB(16.0, 0.0, 16.0, 0.0),
+                        const EdgeInsetsDirectional.fromSTEB(16.0, 0.0, 16.0, 0.0),
                     iconPadding:
-                        EdgeInsetsDirectional.fromSTEB(0.0, 0.0, 0.0, 0.0),
-                    color: Color(0xFF2B72B4),
+                        const EdgeInsetsDirectional.fromSTEB(0.0, 0.0, 0.0, 0.0),
+                    color: const Color(0xFF2B72B4),
                     textStyle: FlutterFlowTheme.of(context).titleSmall.override(
                           fontFamily: 'Inter Tight',
                           color: Colors.white,
@@ -594,7 +594,7 @@ class _SetUpWidgetState extends State<SetUpWidget> {
                   crossAxisAlignment: CrossAxisAlignment.center,
                   children: [
                     Align(
-                      alignment: AlignmentDirectional(0.0, 0.0),
+                      alignment: const AlignmentDirectional(0.0, 0.0),
                       child: Text(
                         'Already have account?',
                         style: FlutterFlowTheme.of(context).bodyMedium.override(
@@ -612,15 +612,15 @@ class _SetUpWidgetState extends State<SetUpWidget> {
                       text: 'Sign in',
                       options: FFButtonOptions(
                         height: 40.0,
-                        padding: EdgeInsetsDirectional.fromSTEB(
+                        padding: const EdgeInsetsDirectional.fromSTEB(
                             16.0, 0.0, 16.0, 0.0),
                         iconPadding:
-                            EdgeInsetsDirectional.fromSTEB(0.0, 0.0, 0.0, 0.0),
-                        color: Color(0xFFF1F4F8),
+                            const EdgeInsetsDirectional.fromSTEB(0.0, 0.0, 0.0, 0.0),
+                        color: const Color(0xFFF1F4F8),
                         textStyle:
                             FlutterFlowTheme.of(context).titleSmall.override(
                                   fontFamily: 'Inter Tight',
-                                  color: Color(0xFF2B72B4),
+                                  color: const Color(0xFF2B72B4),
                                   letterSpacing: 0.0,
                                   fontWeight: FontWeight.w500,
                                 ),

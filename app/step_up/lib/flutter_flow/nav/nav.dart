@@ -83,33 +83,33 @@ GoRouter createRouter(AppStateNotifier appStateNotifier) => GoRouter(
       refreshListenable: appStateNotifier,
       navigatorKey: appNavigatorKey,
       errorBuilder: (context, state) =>
-          appStateNotifier.loggedIn ? InitialWidget() : SignInWidget(),
+          appStateNotifier.loggedIn ? const InitialWidget() : const SignInWidget(),
       routes: [
         FFRoute(
           name: '_initialize',
           path: '/',
           builder: (context, _) =>
-              appStateNotifier.loggedIn ? InitialWidget() : SignInWidget(),
+              appStateNotifier.loggedIn ? const InitialWidget() : const SignInWidget(),
         ),
         FFRoute(
           name: SignInWidget.routeName,
           path: SignInWidget.routePath,
-          builder: (context, params) => SignInWidget(),
+          builder: (context, params) => const SignInWidget(),
         ),
         FFRoute(
           name: SetUpWidget.routeName,
           path: SetUpWidget.routePath,
-          builder: (context, params) => SetUpWidget(),
+          builder: (context, params) => const SetUpWidget(),
         ),
         FFRoute(
           name: SignUpWidget.routeName,
           path: SignUpWidget.routePath,
-          builder: (context, params) => SignUpWidget(),
+          builder: (context, params) => const SignUpWidget(),
         ),
         FFRoute(
           name: InitialWidget.routeName,
           path: InitialWidget.routePath,
-          builder: (context, params) => InitialWidget(),
+          builder: (context, params) => const InitialWidget(),
         )
       ].map((r) => r.toRoute(appStateNotifier)).toList(),
     );
@@ -347,7 +347,7 @@ class TransitionInfo {
   final Duration duration;
   final Alignment? alignment;
 
-  static TransitionInfo appDefault() => TransitionInfo(hasTransition: false);
+  static TransitionInfo appDefault() => const TransitionInfo(hasTransition: false);
 }
 
 class RootPageContext {

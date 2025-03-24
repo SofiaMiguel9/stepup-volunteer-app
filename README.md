@@ -208,10 +208,13 @@ In this subsection please describe which feature, or part of it, you have implem
 
 At this phase, instead of a complete user story, you can simply implement a small part of a feature that demonstrates thay you can use the technology, for example, show a screen with the app credits (name and authors).
 --> 
-In iteration 0, we successfully implemented user authentication by developing login and signup functionalities using Firebase Authentication.
-![StepUp_app_screen_shots](images/screenshot1.png)
-![StepUp_app_screen_shots](images/screenshot2.png)
-![StepUp_app_screen_shots](images/screenshot3.png)
+In iteration 0, we successfully implemented user authentication by developing login and signup functionalities using Firebase Authentication.<br>
+<br>
+
+| Image 1 | Image 2 |
+|:-------:|:-------:|
+| ![StepUp_app_screen_shots](images/screenshot1.png) | ![StepUp_app_screen_shots](images/screenshot2.png) |
+| ![StepUp_app_screen_shots](images/screenshot3.png) | ![StepUp_search_page](images/StepUp_searchpage.png)  |
 
 
 
@@ -238,6 +241,10 @@ You can find below information and references related with the project managemen
 -->
 
 ### Sprint 0
+### **Acceptance Test**
+First Version:<br>
+![StepUp_searchPage_integrationTest](images/searchPage_integrationTest.png)
+
 
 ### Sprint 1
 

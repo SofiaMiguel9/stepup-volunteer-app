@@ -239,9 +239,13 @@ You can find below information and references related with the project managemen
 -->
 
 ### Sprint 0
-### **Acceptance Test**
+#### **Acceptance Test**
 First Version:<br>
 ![StepUp_searchPage_integrationTest](images/searchPage_integrationTest.png)
+
+#### **Sprint 0 Board**
+![StepUp_scrum_board](images/StepUp_scrum_board.png)
+
 
 
 ### Sprint 1

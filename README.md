@@ -243,7 +243,7 @@ You can find below information and references related with the project managemen
 First Version:<br>
 ![StepUp_searchPage_integrationTest](images/searchPage_integrationTest.png)
 
-#### **Sprint 0 Board**
+#### **Sprint 0 Board - 24/03**
 ![StepUp_scrum_board](images/StepUp_scrum_board.png)
 
 

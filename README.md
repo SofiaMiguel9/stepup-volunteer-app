@@ -205,7 +205,9 @@ To help on validating all the architectural, design and technological decisions 
 In this subsection please describe which feature, or part of it, you have implemented, and how, together with a snapshot of the user interface, if applicable.
 
 At this phase, instead of a complete user story, you can simply implement a small part of a feature that demonstrates thay you can use the technology, for example, show a screen with the app credits (name and authors).
--->
+--> 
+In iteration 0, we successfully implemented user authentication by developing login and signup functionalities using Firebase Authentication.
+![StepUp_app_screen_shots](Users\tiago\OneDrive\Pictures\Screenshots)
 
 ## Project management
 <!--

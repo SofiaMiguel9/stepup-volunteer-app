@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1000275718044",
+    "project_id": "stepup-625e4",
+    "storage_bucket": "stepup-625e4.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1000275718044:android:3038e44da8eb96d7e32259",
+        "android_client_info": {
+          "package_name": "com.mycompany.stepup"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDTkHLtNQFtCRqd02gdHOmTpfDKKEI8p_w"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

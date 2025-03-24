@@ -211,12 +211,10 @@ At this phase, instead of a complete user story, you can simply implement a smal
 In iteration 0, we successfully implemented user authentication by developing login and signup functionalities using Firebase Authentication.<br>
 <br>
 
-| Image 1 | Image 2 |
-|:-------:|:-------:|
-| ![StepUp_app_screen_shots](images/screenshot1.png) | ![StepUp_app_screen_shots](images/screenshot2.png) |
-| ![StepUp_app_screen_shots](images/screenshot3.png) | ![StepUp_search_page](images/StepUp_searchpage.png)  |
-
-
+|      |      |
+|:----:|:----:|
+| <img src="images/screenshot1.png" width="200"/> | <img src="images/screenshot2.png" width="200"/> |
+| <img src="images/screenshot3.png" width="200"/> | <img src="images/StepUp_searchpage.png" width="200"/> |
 
 ## Project management
 <!--

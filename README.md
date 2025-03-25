@@ -145,6 +145,10 @@ At the end, it is good to add a rough indication of the value of the user story 
 - As an organization, I want to create and post a request for volunteers so that I can quickly find people willing to help. <br>
 - As an organization, I want to review and accept volunteer applications so that I can ensure I select the right volunteers for my needs. 
 
+<img src="images/SigninSignup.PNG" alt="Mockup" height="400">
+<img src="images/VolunteerProfile.PNG" alt="Mockup" height="400"> <img src="images/OrganizationProfile.PNG" alt="Mockup" height="400">
+<img src="images/VolunteerEvent.PNG" alt="Mockup" height="400"> <img src="images/OrganizationEvent.PNG" alt="Mockup" height="400">
+
 ### **Domain model**
 <!-- 
 To better understand the context of the software system, it is useful to have a simple UML class diagram with all and only the key concepts (names, attributes) and relationships involved of the problem domain addressed by your app. 

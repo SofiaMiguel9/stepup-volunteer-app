@@ -63,7 +63,10 @@ To learn more about how to write a good product vision, please see:
 * [How to write a vision, by dummies.com](https://www.dummies.com/business/marketing/branding/how-to-write-vision-and-mission-statements-for-your-brand/)
 * [20 Inspiring Vision Statement Examples (2019 Updated), by lifehack.org](https://www.lifehack.org/articles/work/20-sample-vision-statement-for-the-new-startup.html)
 -->
-Empowering communities by connecting passionate volunteers with organizations in need—making it simple to step up, serve, and make a difference.
+**Empowering communities by connecting passionate volunteers with organizations in need—making it simple to step up, serve, and make a difference.**
+
+Our app is designed for dedicated volunteers and organizations seeking efficient ways to connect with potential helpers. It offers an easy-to-use, user-friendly platform with up-to-date volunteering information, real-time access to event details and updates, and the history of completed events by the user,  building a growing network that unites volunteers nationwide.
+
 
 ### Features and Assumptions
 <!-- 

@@ -249,7 +249,7 @@ First Version:<br>
 
 #### **Sprint 0 Board - 24/03**
 ![StepUp_scrum_board](images/StepUp_scrum_board.png)
-
+![StepUp_scrum_board](images/sprint0_final.PNG)
 
 
 ### Sprint 1

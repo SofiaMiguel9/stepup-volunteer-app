@@ -1,11 +1,11 @@
-#Sun Mar 23 15:16:37 WET 2025
-base.0=D\:\\FEUP\\step_up\\step_up\\build\\app\\intermediates\\dex\\debug\\mergeExtDexDebug\\classes.dex
-base.1=D\:\\FEUP\\step_up\\step_up\\build\\app\\intermediates\\dex\\debug\\mergeLibDexDebug\\0\\classes.dex
-base.2=D\:\\FEUP\\step_up\\step_up\\build\\app\\intermediates\\dex\\debug\\mergeProjectDexDebug\\0\\classes.dex
-base.3=D\:\\FEUP\\step_up\\step_up\\build\\app\\intermediates\\dex\\debug\\mergeProjectDexDebug\\1\\classes.dex
-base.4=D\:\\FEUP\\step_up\\step_up\\build\\app\\intermediates\\dex\\debug\\mergeProjectDexDebug\\2\\classes.dex
-base.5=D\:\\FEUP\\step_up\\step_up\\build\\app\\intermediates\\dex\\debug\\mergeExtDexDebug\\classes2.dex
-base.6=D\:\\FEUP\\step_up\\step_up\\build\\app\\intermediates\\dex\\debug\\mergeExtDexDebug\\classes3.dex
+#Sat Apr 05 17:36:43 WEST 2025
+base.0=D\:\\FEUP\\ESOF\\app\\step_up\\build\\app\\intermediates\\dex\\debug\\mergeExtDexDebug\\classes.dex
+base.1=D\:\\FEUP\\ESOF\\app\\step_up\\build\\app\\intermediates\\dex\\debug\\mergeLibDexDebug\\0\\classes.dex
+base.2=D\:\\FEUP\\ESOF\\app\\step_up\\build\\app\\intermediates\\dex\\debug\\mergeProjectDexDebug\\0\\classes.dex
+base.3=D\:\\FEUP\\ESOF\\app\\step_up\\build\\app\\intermediates\\dex\\debug\\mergeProjectDexDebug\\1\\classes.dex
+base.4=D\:\\FEUP\\ESOF\\app\\step_up\\build\\app\\intermediates\\dex\\debug\\mergeProjectDexDebug\\2\\classes.dex
+base.5=D\:\\FEUP\\ESOF\\app\\step_up\\build\\app\\intermediates\\dex\\debug\\mergeExtDexDebug\\classes2.dex
+base.6=D\:\\FEUP\\ESOF\\app\\step_up\\build\\app\\intermediates\\dex\\debug\\mergeExtDexDebug\\classes3.dex
 path.0=classes.dex
 path.1=0/classes.dex
 path.2=0/classes.dex

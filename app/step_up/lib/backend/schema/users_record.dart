@@ -10,16 +10,11 @@ import '/flutter_flow/flutter_flow_util.dart';
 
 class UsersRecord extends FirestoreRecord {
   UsersRecord._(
-    super.reference,
-    super.data,
-  ) {
+    DocumentReference reference,
+    Map<String, dynamic> data,
+  ) : super(reference, data) {
     _initializeFields();
   }
-
-  // "user_id" field.
-  int? _userId;
-  int get userId => _userId ?? 0;
-  bool hasUserId() => _userId != null;
 
   // "email" field.
   String? _email;
@@ -31,16 +26,6 @@ class UsersRecord extends FirestoreRecord {
   String get password => _password ?? '';
   bool hasPassword() => _password != null;
 
-  // "display_name" field.
-  String? _displayName;
-  String get displayName => _displayName ?? '';
-  bool hasDisplayName() => _displayName != null;
-
-  // "photo_url" field.
-  String? _photoUrl;
-  String get photoUrl => _photoUrl ?? '';
-  bool hasPhotoUrl() => _photoUrl != null;
-
   // "uid" field.
   String? _uid;
   String get uid => _uid ?? '';
@@ -51,20 +36,53 @@ class UsersRecord extends FirestoreRecord {
   DateTime? get createdTime => _createdTime;
   bool hasCreatedTime() => _createdTime != null;
 
+  // "address" field.
+  String? _address;
+  String get address => _address ?? '';
+  bool hasAddress() => _address != null;
+
+  // "name" field.
+  String? _name;
+  String get name => _name ?? '';
+  bool hasName() => _name != null;
+
+  // "display_name" field.
+  String? _displayName;
+  String get displayName => _displayName ?? '';
+  bool hasDisplayName() => _displayName != null;
+
+  // "photo_url" field.
+  String? _photoUrl;
+  String get photoUrl => _photoUrl ?? '';
+  bool hasPhotoUrl() => _photoUrl != null;
+
   // "phone_number" field.
   String? _phoneNumber;
   String get phoneNumber => _phoneNumber ?? '';
   bool hasPhoneNumber() => _phoneNumber != null;
 
+  // "user_type" field.
+  String? _userType;
+  String get userType => _userType ?? '';
+  bool hasUserType() => _userType != null;
+
+  // "areass_of_interest" field.
+  String? _areassOfInterest;
+  String get areassOfInterest => _areassOfInterest ?? '';
+  bool hasAreassOfInterest() => _areassOfInterest != null;
+
   void _initializeFields() {
-    _userId = castToType<int>(snapshotData['user_id']);
     _email = snapshotData['email'] as String?;
     _password = snapshotData['password'] as String?;
-    _displayName = snapshotData['display_name'] as String?;
-    _photoUrl = snapshotData['photo_url'] as String?;
     _uid = snapshotData['uid'] as String?;
     _createdTime = snapshotData['created_time'] as DateTime?;
+    _address = snapshotData['address'] as String?;
+    _name = snapshotData['name'] as String?;
+    _displayName = snapshotData['display_name'] as String?;
+    _photoUrl = snapshotData['photo_url'] as String?;
     _phoneNumber = snapshotData['phone_number'] as String?;
+    _userType = snapshotData['user_type'] as String?;
+    _areassOfInterest = snapshotData['areass_of_interest'] as String?;
   }
 
   static CollectionReference get collection =>
@@ -101,25 +119,31 @@ class UsersRecord extends FirestoreRecord {
 }
 
 Map<String, dynamic> createUsersRecordData({
-  int? userId,
   String? email,
   String? password,
-  String? displayName,
-  String? photoUrl,
   String? uid,
   DateTime? createdTime,
+  String? address,
+  String? name,
+  String? displayName,
+  String? photoUrl,
   String? phoneNumber,
+  String? userType,
+  String? areassOfInterest,
 }) {
   final firestoreData = mapToFirestore(
     <String, dynamic>{
-      'user_id': userId,
       'email': email,
       'password': password,
-      'display_name': displayName,
-      'photo_url': photoUrl,
       'uid': uid,
       'created_time': createdTime,
+      'address': address,
+      'name': name,
+      'display_name': displayName,
+      'photo_url': photoUrl,
       'phone_number': phoneNumber,
+      'user_type': userType,
+      'areass_of_interest': areassOfInterest,
     }.withoutNulls,
   );
 
@@ -131,26 +155,32 @@ class UsersRecordDocumentEquality implements Equality<UsersRecord> {
 
   @override
   bool equals(UsersRecord? e1, UsersRecord? e2) {
-    return e1?.userId == e2?.userId &&
-        e1?.email == e2?.email &&
+    return e1?.email == e2?.email &&
         e1?.password == e2?.password &&
-        e1?.displayName == e2?.displayName &&
-        e1?.photoUrl == e2?.photoUrl &&
         e1?.uid == e2?.uid &&
         e1?.createdTime == e2?.createdTime &&
-        e1?.phoneNumber == e2?.phoneNumber;
+        e1?.address == e2?.address &&
+        e1?.name == e2?.name &&
+        e1?.displayName == e2?.displayName &&
+        e1?.photoUrl == e2?.photoUrl &&
+        e1?.phoneNumber == e2?.phoneNumber &&
+        e1?.userType == e2?.userType &&
+        e1?.areassOfInterest == e2?.areassOfInterest;
   }
 
   @override
   int hash(UsersRecord? e) => const ListEquality().hash([
-        e?.userId,
         e?.email,
         e?.password,
-        e?.displayName,
-        e?.photoUrl,
         e?.uid,
         e?.createdTime,
-        e?.phoneNumber
+        e?.address,
+        e?.name,
+        e?.displayName,
+        e?.photoUrl,
+        e?.phoneNumber,
+        e?.userType,
+        e?.areassOfInterest
       ]);
 
   @override

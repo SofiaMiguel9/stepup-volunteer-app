@@ -4,7 +4,7 @@
             "outputFile": "com.mycompany.stepup.app-mergeDebugResources-35:/values-night-v31/values-night-v31.xml",
             "map": [
                 {
-                    "source": "D:\\FEUP\\step_up\\step_up\\android\\app\\src\\main\\res\\values-night-v31\\styles.xml",
+                    "source": "D:\\FEUP\\ESOF\\app\\step_up\\android\\app\\src\\main\\res\\values-night-v31\\styles.xml",
                     "from": {
                         "startLines": "3,14",
                         "startColumns": "4,4",

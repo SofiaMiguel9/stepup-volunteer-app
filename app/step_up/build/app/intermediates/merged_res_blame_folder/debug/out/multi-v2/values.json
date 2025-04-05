@@ -21,23 +21,6 @@
                     }
                 },
                 {
-                    "source": "D:\\FEUP\\step_up\\step_up\\android\\app\\src\\main\\res\\values\\strings.xml",
-                    "from": {
-                        "startLines": "2",
-                        "startColumns": "4",
-                        "startOffsets": "56",
-                        "endColumns": "43",
-                        "endOffsets": "95"
-                    },
-                    "to": {
-                        "startLines": "367",
-                        "startColumns": "4",
-                        "startOffsets": "22316",
-                        "endColumns": "43",
-                        "endOffsets": "22355"
-                    }
-                },
-                {
                     "source": "C:\\Users\\tiago\\.gradle\\caches\\transforms-3\\df1b1a42859802f91d6cb89978845790\\transformed\\jetified-core-common-2.0.3\\res\\values\\values.xml",
                     "from": {
                         "startLines": "4",
@@ -129,25 +112,6 @@
                     }
                 },
                 {
-                    "source": "D:\\FEUP\\step_up\\step_up\\android\\app\\src\\main\\res\\values\\styles.xml",
-                    "from": {
-                        "startLines": "3,14",
-                        "startColumns": "4,4",
-                        "startOffsets": "173,816",
-                        "endLines": "7,16",
-                        "endColumns": "12,12",
-                        "endOffsets": "465,980"
-                    },
-                    "to": {
-                        "startLines": "1474,1478",
-                        "startColumns": "4,4",
-                        "startOffsets": "94180,94361",
-                        "endLines": "1477,1480",
-                        "endColumns": "12,12",
-                        "endOffsets": "94356,94525"
-                    }
-                },
-                {
                     "source": "C:\\Users\\tiago\\.gradle\\caches\\transforms-3\\65dfa874103a0db2bb5956ea59c0e34a\\transformed\\fragment-1.7.1\\res\\values\\values.xml",
                     "from": {
                         "startLines": "2,3,4,5,10",
@@ -200,6 +164,23 @@
                         "endLines": "28,69,70,87,88,119,120,221,222,223,224,225,226,227,237,238,239,240,241,242,243,244,245,246,247,248,249,250,251,260,261,262,263,264,265,266,267,268,269,270,271,272,273,274,275,276,277,278,279,280,281,282,283,284,285,286,287,288,289,290,291,292,293,294,302,303,309,310,311,312,313,314,315,316,317,318,319,320,321,322,323,324,336,368,369,370,371,372,373,374,404,1752,1756,1757,1761,1762,1918,1919,2572,2582,2661,2682,2724,2730",
                         "endColumns": "59,71,87,64,65,68,62,69,67,71,69,60,73,72,60,60,61,63,61,60,67,99,59,65,72,68,56,51,61,71,75,64,58,58,59,59,59,59,59,59,59,59,59,59,58,59,59,59,59,59,59,59,59,59,59,58,59,59,58,58,58,58,58,58,34,34,54,62,54,57,57,60,62,56,50,49,60,56,65,33,34,34,69,66,71,68,68,73,71,87,70,116,12,109,12,128,71,66,24,24,24,24,24,24",
                         "endOffsets": "979,2707,2795,4069,4135,6228,6291,13222,13290,13362,13432,13493,13567,13640,14485,14546,14608,14672,14734,14795,14863,14963,15023,15089,15162,15231,15288,15340,15402,15927,16003,16068,16127,16186,16246,16306,16366,16426,16486,16546,16606,16666,16726,16786,16845,16905,16965,17025,17085,17145,17205,17265,17325,17385,17445,17504,17564,17624,17683,17742,17801,17860,17919,17978,18369,18404,18708,18771,18826,18884,18942,19003,19066,19123,19174,19224,19285,19342,19408,19442,19477,19512,20196,22422,22494,22563,22632,22706,22778,22866,26200,115561,115762,115872,116073,116202,128202,128269,149659,149960,153620,154301,155302,155469"
+                    }
+                },
+                {
+                    "source": "D:\\FEUP\\ESOF\\app\\step_up\\android\\app\\src\\main\\res\\values\\strings.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "56",
+                        "endColumns": "43",
+                        "endOffsets": "95"
+                    },
+                    "to": {
+                        "startLines": "367",
+                        "startColumns": "4",
+                        "startOffsets": "22316",
+                        "endColumns": "43",
+                        "endOffsets": "22355"
                     }
                 },
                 {
@@ -256,7 +237,7 @@
                     }
                 },
                 {
-                    "source": "D:\\FEUP\\step_up\\step_up\\build\\app\\generated\\res\\google-services\\debug\\values\\values.xml",
+                    "source": "D:\\FEUP\\ESOF\\app\\step_up\\build\\app\\generated\\res\\google-services\\debug\\values\\values.xml",
                     "from": {
                         "startLines": "2,3,4,5,6,7",
                         "startColumns": "4,4,4,4,4,4",
@@ -325,6 +306,25 @@
                         "startOffsets": "19652",
                         "endColumns": "53",
                         "endOffsets": "19701"
+                    }
+                },
+                {
+                    "source": "D:\\FEUP\\ESOF\\app\\step_up\\android\\app\\src\\main\\res\\values\\styles.xml",
+                    "from": {
+                        "startLines": "3,14",
+                        "startColumns": "4,4",
+                        "startOffsets": "173,816",
+                        "endLines": "7,16",
+                        "endColumns": "12,12",
+                        "endOffsets": "465,980"
+                    },
+                    "to": {
+                        "startLines": "1474,1478",
+                        "startColumns": "4,4",
+                        "startOffsets": "94180,94361",
+                        "endLines": "1477,1480",
+                        "endColumns": "12,12",
+                        "endOffsets": "94356,94525"
                     }
                 },
                 {

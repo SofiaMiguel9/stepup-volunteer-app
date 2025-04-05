@@ -6,6 +6,7 @@ import '/index.dart';
 import 'package:flutter/material.dart';
 import 'package:google_fonts/google_fonts.dart';
 import 'package:provider/provider.dart';
+
 import 'sign_up_model.dart';
 export 'sign_up_model.dart';
 
@@ -55,16 +56,15 @@ class _SignUpWidgetState extends State<SignUpWidget> {
             crossAxisAlignment: CrossAxisAlignment.center,
             children: [
               Align(
-                alignment: const AlignmentDirectional(-1.0, -1.0),
+                alignment: AlignmentDirectional(-1, -1),
                 child: Padding(
-                  padding:
-                      const EdgeInsetsDirectional.fromSTEB(20.0, 80.0, 0.0, 20.0),
+                  padding: EdgeInsetsDirectional.fromSTEB(20, 80, 0, 20),
                   child: Text(
                     'Get Started',
                     textAlign: TextAlign.start,
                     style: FlutterFlowTheme.of(context).bodyMedium.override(
                           fontFamily: 'Inter',
-                          fontSize: 27.0,
+                          fontSize: 27,
                           letterSpacing: 0.0,
                           fontWeight: FontWeight.bold,
                         ),
@@ -72,53 +72,53 @@ class _SignUpWidgetState extends State<SignUpWidget> {
                 ),
               ),
               Padding(
-                padding: const EdgeInsetsDirectional.fromSTEB(20.0, 0.0, 0.0, 0.0),
+                padding: EdgeInsetsDirectional.fromSTEB(20, 0, 0, 0),
                 child: Text(
                   'Are you joining as a volunteer or an orgarnization?',
                   textAlign: TextAlign.start,
                   style: FlutterFlowTheme.of(context).bodyMedium.override(
                         fontFamily: 'Inter',
-                        fontSize: 18.0,
+                        fontSize: 18,
                         letterSpacing: 0.0,
                         fontWeight: FontWeight.w600,
                       ),
                 ),
               ),
               Align(
-                alignment: const AlignmentDirectional(-1.0, 0.0),
+                alignment: AlignmentDirectional(-1, 0),
                 child: Padding(
-                  padding: const EdgeInsetsDirectional.fromSTEB(20.0, 0.0, 0.0, 0.0),
+                  padding: EdgeInsetsDirectional.fromSTEB(20, 0, 0, 0),
                   child: Text(
                     'Learn more',
                     style: FlutterFlowTheme.of(context).bodyMedium.override(
                           fontFamily: 'Inter',
                           color: FlutterFlowTheme.of(context).primary,
-                          fontSize: 16.0,
+                          fontSize: 16,
                           letterSpacing: 0.0,
                           fontWeight: FontWeight.w600,
                         ),
                   ),
                 ),
               ),
-              SizedBox(
-                height: 400.0,
+              Container(
+                height: 400,
                 child: Stack(
                   children: [
                     Align(
-                      alignment: const AlignmentDirectional(1.38, -0.86),
+                      alignment: AlignmentDirectional(1.38, -0.86),
                       child: InkWell(
                         splashColor: Colors.transparent,
                         focusColor: Colors.transparent,
                         hoverColor: Colors.transparent,
                         highlightColor: Colors.transparent,
                         onTap: () async {
-                          context.pushNamed(SetUpWidget.routeName);
+                          context.pushNamed(SetUpVolunteerWidget.routeName);
                         },
                         child: Container(
-                          width: 240.0,
-                          height: 240.0,
+                          width: 240,
+                          height: 240,
                           decoration: BoxDecoration(
-                            color: const Color(0xFF2B72B4),
+                            color: Color(0xFF2B72B4),
                             image: DecorationImage(
                               fit: BoxFit.cover,
                               image: Image.network(
@@ -139,7 +139,7 @@ class _SignUpWidgetState extends State<SignUpWidget> {
                                       fontFamily: 'Inter',
                                       color: FlutterFlowTheme.of(context)
                                           .primaryBackground,
-                                      fontSize: 30.0,
+                                      fontSize: 30,
                                       letterSpacing: 0.0,
                                       fontWeight: FontWeight.w600,
                                     ),
@@ -150,20 +150,20 @@ class _SignUpWidgetState extends State<SignUpWidget> {
                       ),
                     ),
                     Align(
-                      alignment: const AlignmentDirectional(-0.94, 0.98),
+                      alignment: AlignmentDirectional(-0.94, 0.98),
                       child: InkWell(
                         splashColor: Colors.transparent,
                         focusColor: Colors.transparent,
                         hoverColor: Colors.transparent,
                         highlightColor: Colors.transparent,
                         onTap: () async {
-                          context.pushNamed(SetUpWidget.routeName);
+                          context.pushNamed(SetUpOrganizationWidget.routeName);
                         },
                         child: Container(
-                          width: 240.0,
-                          height: 240.0,
+                          width: 240,
+                          height: 240,
                           decoration: BoxDecoration(
-                            color: const Color(0xFF2B72B4),
+                            color: Color(0xFF2B72B4),
                             image: DecorationImage(
                               fit: BoxFit.cover,
                               image: Image.network(
@@ -184,7 +184,7 @@ class _SignUpWidgetState extends State<SignUpWidget> {
                                       fontFamily: 'Inter',
                                       color: FlutterFlowTheme.of(context)
                                           .primaryBackground,
-                                      fontSize: 30.0,
+                                      fontSize: 30,
                                       letterSpacing: 0.0,
                                       fontWeight: FontWeight.w600,
                                     ),

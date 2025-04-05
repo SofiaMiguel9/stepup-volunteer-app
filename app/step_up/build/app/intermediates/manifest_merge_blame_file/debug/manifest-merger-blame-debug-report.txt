@@ -12,8 +12,8 @@
 12         to allow setting breakpoints, to provide hot reload, etc.
 13    -->
 14    <uses-permission android:name="android.permission.INTERNET" />
-14-->D:\FEUP\step_up\step_up\android\app\src\main\AndroidManifest.xml:4:5-66
-14-->D:\FEUP\step_up\step_up\android\app\src\main\AndroidManifest.xml:4:22-64
+14-->D:\FEUP\ESOF\app\step_up\android\app\src\main\AndroidManifest.xml:4:5-66
+14-->D:\FEUP\ESOF\app\step_up\android\app\src\main\AndroidManifest.xml:4:22-64
 15    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
 15-->[com.google.firebase:firebase-auth:23.1.0] C:\Users\tiago\.gradle\caches\transforms-3\9b837250fb79f8bdb0392d98b1fc4087\transformed\jetified-firebase-auth-23.1.0\AndroidManifest.xml:26:5-79
 15-->[com.google.firebase:firebase-auth:23.1.0] C:\Users\tiago\.gradle\caches\transforms-3\9b837250fb79f8bdb0392d98b1fc4087\transformed\jetified-firebase-auth-23.1.0\AndroidManifest.xml:26:22-76
@@ -33,33 +33,33 @@
 22-->[androidx.core:core:1.13.1] C:\Users\tiago\.gradle\caches\transforms-3\814d914b33c4f99a1053fc3dc01d55ea\transformed\core-1.13.1\AndroidManifest.xml:26:22-94
 23
 24    <application
-24-->D:\FEUP\step_up\step_up\android\app\src\main\AndroidManifest.xml:7:5-61:19
+24-->D:\FEUP\ESOF\app\step_up\android\app\src\main\AndroidManifest.xml:7:5-61:19
 25        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
 25-->[androidx.core:core:1.13.1] C:\Users\tiago\.gradle\caches\transforms-3\814d914b33c4f99a1053fc3dc01d55ea\transformed\core-1.13.1\AndroidManifest.xml:28:18-86
 26        android:debuggable="true"
 27        android:extractNativeLibs="false"
 28        android:icon="@mipmap/ic_launcher"
-28-->D:\FEUP\step_up\step_up\android\app\src\main\AndroidManifest.xml:10:9-43
+28-->D:\FEUP\ESOF\app\step_up\android\app\src\main\AndroidManifest.xml:10:9-43
 29        android:label="StepUp"
-29-->D:\FEUP\step_up\step_up\android\app\src\main\AndroidManifest.xml:8:9-31
+29-->D:\FEUP\ESOF\app\step_up\android\app\src\main\AndroidManifest.xml:8:9-31
 30        android:requestLegacyExternalStorage="true" >
-30-->D:\FEUP\step_up\step_up\android\app\src\main\AndroidManifest.xml:11:9-52
+30-->D:\FEUP\ESOF\app\step_up\android\app\src\main\AndroidManifest.xml:11:9-52
 31        <activity
-31-->D:\FEUP\step_up\step_up\android\app\src\main\AndroidManifest.xml:13:9-51:20
+31-->D:\FEUP\ESOF\app\step_up\android\app\src\main\AndroidManifest.xml:13:9-51:20
 32            android:name="com.mycompany.stepup.MainActivity"
-32-->D:\FEUP\step_up\step_up\android\app\src\main\AndroidManifest.xml:14:13-41
+32-->D:\FEUP\ESOF\app\step_up\android\app\src\main\AndroidManifest.xml:14:13-41
 33            android:configChanges="orientation|keyboardHidden|keyboard|screenSize|smallestScreenSize|locale|layoutDirection|fontScale|screenLayout|density|uiMode"
-33-->D:\FEUP\step_up\step_up\android\app\src\main\AndroidManifest.xml:18:13-163
+33-->D:\FEUP\ESOF\app\step_up\android\app\src\main\AndroidManifest.xml:18:13-163
 34            android:exported="true"
-34-->D:\FEUP\step_up\step_up\android\app\src\main\AndroidManifest.xml:15:13-36
+34-->D:\FEUP\ESOF\app\step_up\android\app\src\main\AndroidManifest.xml:15:13-36
 35            android:hardwareAccelerated="true"
-35-->D:\FEUP\step_up\step_up\android\app\src\main\AndroidManifest.xml:19:13-47
+35-->D:\FEUP\ESOF\app\step_up\android\app\src\main\AndroidManifest.xml:19:13-47
 36            android:launchMode="singleTop"
-36-->D:\FEUP\step_up\step_up\android\app\src\main\AndroidManifest.xml:16:13-43
+36-->D:\FEUP\ESOF\app\step_up\android\app\src\main\AndroidManifest.xml:16:13-43
 37            android:theme="@style/LaunchTheme"
-37-->D:\FEUP\step_up\step_up\android\app\src\main\AndroidManifest.xml:17:13-47
+37-->D:\FEUP\ESOF\app\step_up\android\app\src\main\AndroidManifest.xml:17:13-47
 38            android:windowSoftInputMode="adjustResize" >
-38-->D:\FEUP\step_up\step_up\android\app\src\main\AndroidManifest.xml:20:13-55
+38-->D:\FEUP\ESOF\app\step_up\android\app\src\main\AndroidManifest.xml:20:13-55
 39
 40            <!--
 41                 Specifies an Android theme to apply to this Activity as soon as
@@ -68,11 +68,11 @@
 44                 to determine the Window background behind the Flutter UI.
 45            -->
 46            <meta-data
-46-->D:\FEUP\step_up\step_up\android\app\src\main\AndroidManifest.xml:25:13-28:17
+46-->D:\FEUP\ESOF\app\step_up\android\app\src\main\AndroidManifest.xml:25:13-28:17
 47                android:name="io.flutter.embedding.android.NormalTheme"
-47-->D:\FEUP\step_up\step_up\android\app\src\main\AndroidManifest.xml:26:15-70
+47-->D:\FEUP\ESOF\app\step_up\android\app\src\main\AndroidManifest.xml:26:15-70
 48                android:resource="@style/NormalTheme" />
-48-->D:\FEUP\step_up\step_up\android\app\src\main\AndroidManifest.xml:27:15-52
+48-->D:\FEUP\ESOF\app\step_up\android\app\src\main\AndroidManifest.xml:27:15-52
 49            <!--
 50                 Displays an Android View that continues showing the launch screen
 51                 Drawable until Flutter paints its first frame, then this splash
@@ -81,50 +81,50 @@
 54                 Flutter's first frame.
 55            -->
 56            <meta-data
-56-->D:\FEUP\step_up\step_up\android\app\src\main\AndroidManifest.xml:34:13-37:17
+56-->D:\FEUP\ESOF\app\step_up\android\app\src\main\AndroidManifest.xml:34:13-37:17
 57                android:name="io.flutter.embedding.android.SplashScreenDrawable"
-57-->D:\FEUP\step_up\step_up\android\app\src\main\AndroidManifest.xml:35:15-79
+57-->D:\FEUP\ESOF\app\step_up\android\app\src\main\AndroidManifest.xml:35:15-79
 58                android:resource="@drawable/launch_background" />
-58-->D:\FEUP\step_up\step_up\android\app\src\main\AndroidManifest.xml:36:15-61
+58-->D:\FEUP\ESOF\app\step_up\android\app\src\main\AndroidManifest.xml:36:15-61
 59
 60            <intent-filter>
-60-->D:\FEUP\step_up\step_up\android\app\src\main\AndroidManifest.xml:38:13-41:29
+60-->D:\FEUP\ESOF\app\step_up\android\app\src\main\AndroidManifest.xml:38:13-41:29
 61                <action android:name="android.intent.action.MAIN" />
-61-->D:\FEUP\step_up\step_up\android\app\src\main\AndroidManifest.xml:39:17-68
-61-->D:\FEUP\step_up\step_up\android\app\src\main\AndroidManifest.xml:39:25-66
+61-->D:\FEUP\ESOF\app\step_up\android\app\src\main\AndroidManifest.xml:39:17-68
+61-->D:\FEUP\ESOF\app\step_up\android\app\src\main\AndroidManifest.xml:39:25-66
 62
 63                <category android:name="android.intent.category.LAUNCHER" />
-63-->D:\FEUP\step_up\step_up\android\app\src\main\AndroidManifest.xml:40:17-76
-63-->D:\FEUP\step_up\step_up\android\app\src\main\AndroidManifest.xml:40:27-74
+63-->D:\FEUP\ESOF\app\step_up\android\app\src\main\AndroidManifest.xml:40:17-76
+63-->D:\FEUP\ESOF\app\step_up\android\app\src\main\AndroidManifest.xml:40:27-74
 64            </intent-filter>
 65            <!-- Deep linking -->
 66            <meta-data
-66-->D:\FEUP\step_up\step_up\android\app\src\main\AndroidManifest.xml:43:13-90
+66-->D:\FEUP\ESOF\app\step_up\android\app\src\main\AndroidManifest.xml:43:13-90
 67                android:name="flutter_deeplinking_enabled"
-67-->D:\FEUP\step_up\step_up\android\app\src\main\AndroidManifest.xml:43:24-66
+67-->D:\FEUP\ESOF\app\step_up\android\app\src\main\AndroidManifest.xml:43:24-66
 68                android:value="true" />
-68-->D:\FEUP\step_up\step_up\android\app\src\main\AndroidManifest.xml:43:67-87
+68-->D:\FEUP\ESOF\app\step_up\android\app\src\main\AndroidManifest.xml:43:67-87
 69
 70            <intent-filter android:autoVerify="true" >
-70-->D:\FEUP\step_up\step_up\android\app\src\main\AndroidManifest.xml:44:13-49:29
-70-->D:\FEUP\step_up\step_up\android\app\src\main\AndroidManifest.xml:44:28-53
+70-->D:\FEUP\ESOF\app\step_up\android\app\src\main\AndroidManifest.xml:44:13-49:29
+70-->D:\FEUP\ESOF\app\step_up\android\app\src\main\AndroidManifest.xml:44:28-53
 71                <action android:name="android.intent.action.VIEW" />
-71-->D:\FEUP\step_up\step_up\android\app\src\main\AndroidManifest.xml:45:17-69
-71-->D:\FEUP\step_up\step_up\android\app\src\main\AndroidManifest.xml:45:25-66
+71-->D:\FEUP\ESOF\app\step_up\android\app\src\main\AndroidManifest.xml:45:17-69
+71-->D:\FEUP\ESOF\app\step_up\android\app\src\main\AndroidManifest.xml:45:25-66
 72
 73                <category android:name="android.intent.category.DEFAULT" />
-73-->D:\FEUP\step_up\step_up\android\app\src\main\AndroidManifest.xml:46:17-76
-73-->D:\FEUP\step_up\step_up\android\app\src\main\AndroidManifest.xml:46:27-73
+73-->D:\FEUP\ESOF\app\step_up\android\app\src\main\AndroidManifest.xml:46:17-76
+73-->D:\FEUP\ESOF\app\step_up\android\app\src\main\AndroidManifest.xml:46:27-73
 74                <category android:name="android.intent.category.BROWSABLE" />
-74-->D:\FEUP\step_up\step_up\android\app\src\main\AndroidManifest.xml:47:17-78
-74-->D:\FEUP\step_up\step_up\android\app\src\main\AndroidManifest.xml:47:27-75
+74-->D:\FEUP\ESOF\app\step_up\android\app\src\main\AndroidManifest.xml:47:17-78
+74-->D:\FEUP\ESOF\app\step_up\android\app\src\main\AndroidManifest.xml:47:27-75
 75
 76                <data
-76-->D:\FEUP\step_up\step_up\android\app\src\main\AndroidManifest.xml:48:17-75
+76-->D:\FEUP\ESOF\app\step_up\android\app\src\main\AndroidManifest.xml:48:17-75
 77                    android:host="stepup.com"
-77-->D:\FEUP\step_up\step_up\android\app\src\main\AndroidManifest.xml:48:47-72
+77-->D:\FEUP\ESOF\app\step_up\android\app\src\main\AndroidManifest.xml:48:47-72
 78                    android:scheme="stepup" />
-78-->D:\FEUP\step_up\step_up\android\app\src\main\AndroidManifest.xml:48:23-46
+78-->D:\FEUP\ESOF\app\step_up\android\app\src\main\AndroidManifest.xml:48:23-46
 79            </intent-filter>
 80        </activity>
 81
@@ -133,44 +133,44 @@
 84             This is used by the Flutter tool to generate GeneratedPluginRegistrant.java
 85        -->
 86        <meta-data
-86-->D:\FEUP\step_up\step_up\android\app\src\main\AndroidManifest.xml:55:9-57:33
+86-->D:\FEUP\ESOF\app\step_up\android\app\src\main\AndroidManifest.xml:55:9-57:33
 87            android:name="flutterEmbedding"
-87-->D:\FEUP\step_up\step_up\android\app\src\main\AndroidManifest.xml:56:13-44
+87-->D:\FEUP\ESOF\app\step_up\android\app\src\main\AndroidManifest.xml:56:13-44
 88            android:value="2" />
-88-->D:\FEUP\step_up\step_up\android\app\src\main\AndroidManifest.xml:57:13-30
+88-->D:\FEUP\ESOF\app\step_up\android\app\src\main\AndroidManifest.xml:57:13-30
 89
 90        <service
-90-->[:cloud_firestore] D:\FEUP\step_up\step_up\build\cloud_firestore\intermediates\merged_manifest\debug\AndroidManifest.xml:8:9-12:19
+90-->[:cloud_firestore] D:\FEUP\ESOF\app\step_up\build\cloud_firestore\intermediates\merged_manifest\debug\AndroidManifest.xml:8:9-12:19
 91            android:name="com.google.firebase.components.ComponentDiscoveryService"
-91-->[:cloud_firestore] D:\FEUP\step_up\step_up\build\cloud_firestore\intermediates\merged_manifest\debug\AndroidManifest.xml:8:18-89
+91-->[:cloud_firestore] D:\FEUP\ESOF\app\step_up\build\cloud_firestore\intermediates\merged_manifest\debug\AndroidManifest.xml:8:18-89
 92            android:directBootAware="true"
 92-->[com.google.firebase:firebase-common:21.0.0] C:\Users\tiago\.gradle\caches\transforms-3\e63bf042c7912863aab6ac4fe097992a\transformed\jetified-firebase-common-21.0.0\AndroidManifest.xml:32:13-43
 93            android:exported="false" >
 93-->[com.google.firebase:firebase-perf:21.0.2] C:\Users\tiago\.gradle\caches\transforms-3\3c012cb28e40ad5ebf1bf079b631a4f0\transformed\jetified-firebase-perf-21.0.2\AndroidManifest.xml:13:13-37
 94            <meta-data
-94-->[:cloud_firestore] D:\FEUP\step_up\step_up\build\cloud_firestore\intermediates\merged_manifest\debug\AndroidManifest.xml:9:13-11:85
+94-->[:cloud_firestore] D:\FEUP\ESOF\app\step_up\build\cloud_firestore\intermediates\merged_manifest\debug\AndroidManifest.xml:9:13-11:85
 95                android:name="com.google.firebase.components:io.flutter.plugins.firebase.firestore.FlutterFirebaseFirestoreRegistrar"
-95-->[:cloud_firestore] D:\FEUP\step_up\step_up\build\cloud_firestore\intermediates\merged_manifest\debug\AndroidManifest.xml:10:17-134
+95-->[:cloud_firestore] D:\FEUP\ESOF\app\step_up\build\cloud_firestore\intermediates\merged_manifest\debug\AndroidManifest.xml:10:17-134
 96                android:value="com.google.firebase.components.ComponentRegistrar" />
-96-->[:cloud_firestore] D:\FEUP\step_up\step_up\build\cloud_firestore\intermediates\merged_manifest\debug\AndroidManifest.xml:11:17-82
+96-->[:cloud_firestore] D:\FEUP\ESOF\app\step_up\build\cloud_firestore\intermediates\merged_manifest\debug\AndroidManifest.xml:11:17-82
 97            <meta-data
-97-->[:firebase_auth] D:\FEUP\step_up\step_up\build\firebase_auth\intermediates\merged_manifest\debug\AndroidManifest.xml:9:13-11:85
+97-->[:firebase_auth] D:\FEUP\ESOF\app\step_up\build\firebase_auth\intermediates\merged_manifest\debug\AndroidManifest.xml:9:13-11:85
 98                android:name="com.google.firebase.components:io.flutter.plugins.firebase.auth.FlutterFirebaseAuthRegistrar"
-98-->[:firebase_auth] D:\FEUP\step_up\step_up\build\firebase_auth\intermediates\merged_manifest\debug\AndroidManifest.xml:10:17-124
+98-->[:firebase_auth] D:\FEUP\ESOF\app\step_up\build\firebase_auth\intermediates\merged_manifest\debug\AndroidManifest.xml:10:17-124
 99                android:value="com.google.firebase.components.ComponentRegistrar" />
-99-->[:firebase_auth] D:\FEUP\step_up\step_up\build\firebase_auth\intermediates\merged_manifest\debug\AndroidManifest.xml:11:17-82
+99-->[:firebase_auth] D:\FEUP\ESOF\app\step_up\build\firebase_auth\intermediates\merged_manifest\debug\AndroidManifest.xml:11:17-82
 100            <meta-data
-100-->[:firebase_performance] D:\FEUP\step_up\step_up\build\firebase_performance\intermediates\merged_manifest\debug\AndroidManifest.xml:11:13-13:85
+100-->[:firebase_performance] D:\FEUP\ESOF\app\step_up\build\firebase_performance\intermediates\merged_manifest\debug\AndroidManifest.xml:11:13-13:85
 101                android:name="com.google.firebase.components:io.flutter.plugins.firebase.performance.FlutterFirebaseAppRegistrar"
-101-->[:firebase_performance] D:\FEUP\step_up\step_up\build\firebase_performance\intermediates\merged_manifest\debug\AndroidManifest.xml:12:17-130
+101-->[:firebase_performance] D:\FEUP\ESOF\app\step_up\build\firebase_performance\intermediates\merged_manifest\debug\AndroidManifest.xml:12:17-130
 102                android:value="com.google.firebase.components.ComponentRegistrar" />
-102-->[:firebase_performance] D:\FEUP\step_up\step_up\build\firebase_performance\intermediates\merged_manifest\debug\AndroidManifest.xml:13:17-82
+102-->[:firebase_performance] D:\FEUP\ESOF\app\step_up\build\firebase_performance\intermediates\merged_manifest\debug\AndroidManifest.xml:13:17-82
 103            <meta-data
-103-->[:firebase_core] D:\FEUP\step_up\step_up\build\firebase_core\intermediates\merged_manifest\debug\AndroidManifest.xml:9:13-11:85
+103-->[:firebase_core] D:\FEUP\ESOF\app\step_up\build\firebase_core\intermediates\merged_manifest\debug\AndroidManifest.xml:9:13-11:85
 104                android:name="com.google.firebase.components:io.flutter.plugins.firebase.core.FlutterFirebaseCoreRegistrar"
-104-->[:firebase_core] D:\FEUP\step_up\step_up\build\firebase_core\intermediates\merged_manifest\debug\AndroidManifest.xml:10:17-124
+104-->[:firebase_core] D:\FEUP\ESOF\app\step_up\build\firebase_core\intermediates\merged_manifest\debug\AndroidManifest.xml:10:17-124
 105                android:value="com.google.firebase.components.ComponentRegistrar" />
-105-->[:firebase_core] D:\FEUP\step_up\step_up\build\firebase_core\intermediates\merged_manifest\debug\AndroidManifest.xml:11:17-82
+105-->[:firebase_core] D:\FEUP\ESOF\app\step_up\build\firebase_core\intermediates\merged_manifest\debug\AndroidManifest.xml:11:17-82
 106            <meta-data
 106-->[com.google.firebase:firebase-perf:21.0.2] C:\Users\tiago\.gradle\caches\transforms-3\3c012cb28e40ad5ebf1bf079b631a4f0\transformed\jetified-firebase-perf-21.0.2\AndroidManifest.xml:14:13-16:85
 107                android:name="com.google.firebase.components:com.google.firebase.perf.FirebasePerfKtxRegistrar"
@@ -258,13 +258,13 @@
 148        </service>
 149
 150        <activity
-150-->[:url_launcher_android] D:\FEUP\step_up\step_up\build\url_launcher_android\intermediates\merged_manifest\debug\AndroidManifest.xml:8:9-11:74
+150-->[:url_launcher_android] D:\FEUP\ESOF\app\step_up\build\url_launcher_android\intermediates\merged_manifest\debug\AndroidManifest.xml:8:9-11:74
 151            android:name="io.flutter.plugins.urllauncher.WebViewActivity"
-151-->[:url_launcher_android] D:\FEUP\step_up\step_up\build\url_launcher_android\intermediates\merged_manifest\debug\AndroidManifest.xml:9:13-74
+151-->[:url_launcher_android] D:\FEUP\ESOF\app\step_up\build\url_launcher_android\intermediates\merged_manifest\debug\AndroidManifest.xml:9:13-74
 152            android:exported="false"
-152-->[:url_launcher_android] D:\FEUP\step_up\step_up\build\url_launcher_android\intermediates\merged_manifest\debug\AndroidManifest.xml:10:13-37
+152-->[:url_launcher_android] D:\FEUP\ESOF\app\step_up\build\url_launcher_android\intermediates\merged_manifest\debug\AndroidManifest.xml:10:13-37
 153            android:theme="@android:style/Theme.NoTitleBar.Fullscreen" />
-153-->[:url_launcher_android] D:\FEUP\step_up\step_up\build\url_launcher_android\intermediates\merged_manifest\debug\AndroidManifest.xml:11:13-71
+153-->[:url_launcher_android] D:\FEUP\ESOF\app\step_up\build\url_launcher_android\intermediates\merged_manifest\debug\AndroidManifest.xml:11:13-71
 154
 155        <service
 155-->[com.google.firebase:firebase-sessions:2.0.0] C:\Users\tiago\.gradle\caches\transforms-3\e036c7799c6374e6affb119be83f270f\transformed\jetified-firebase-sessions-2.0.0\AndroidManifest.xml:22:9-25:40
@@ -290,23 +290,23 @@
 166            <intent-filter>
 166-->[com.google.firebase:firebase-auth:23.1.0] C:\Users\tiago\.gradle\caches\transforms-3\9b837250fb79f8bdb0392d98b1fc4087\transformed\jetified-firebase-auth-23.1.0\AndroidManifest.xml:35:13-45:29
 167                <action android:name="android.intent.action.VIEW" />
-167-->D:\FEUP\step_up\step_up\android\app\src\main\AndroidManifest.xml:45:17-69
-167-->D:\FEUP\step_up\step_up\android\app\src\main\AndroidManifest.xml:45:25-66
+167-->D:\FEUP\ESOF\app\step_up\android\app\src\main\AndroidManifest.xml:45:17-69
+167-->D:\FEUP\ESOF\app\step_up\android\app\src\main\AndroidManifest.xml:45:25-66
 168
 169                <category android:name="android.intent.category.DEFAULT" />
-169-->D:\FEUP\step_up\step_up\android\app\src\main\AndroidManifest.xml:46:17-76
-169-->D:\FEUP\step_up\step_up\android\app\src\main\AndroidManifest.xml:46:27-73
+169-->D:\FEUP\ESOF\app\step_up\android\app\src\main\AndroidManifest.xml:46:17-76
+169-->D:\FEUP\ESOF\app\step_up\android\app\src\main\AndroidManifest.xml:46:27-73
 170                <category android:name="android.intent.category.BROWSABLE" />
-170-->D:\FEUP\step_up\step_up\android\app\src\main\AndroidManifest.xml:47:17-78
-170-->D:\FEUP\step_up\step_up\android\app\src\main\AndroidManifest.xml:47:27-75
+170-->D:\FEUP\ESOF\app\step_up\android\app\src\main\AndroidManifest.xml:47:17-78
+170-->D:\FEUP\ESOF\app\step_up\android\app\src\main\AndroidManifest.xml:47:27-75
 171
 172                <data
-172-->D:\FEUP\step_up\step_up\android\app\src\main\AndroidManifest.xml:48:17-75
+172-->D:\FEUP\ESOF\app\step_up\android\app\src\main\AndroidManifest.xml:48:17-75
 173                    android:host="firebase.auth"
-173-->D:\FEUP\step_up\step_up\android\app\src\main\AndroidManifest.xml:48:47-72
+173-->D:\FEUP\ESOF\app\step_up\android\app\src\main\AndroidManifest.xml:48:47-72
 174                    android:path="/"
 175                    android:scheme="genericidp" />
-175-->D:\FEUP\step_up\step_up\android\app\src\main\AndroidManifest.xml:48:23-46
+175-->D:\FEUP\ESOF\app\step_up\android\app\src\main\AndroidManifest.xml:48:23-46
 176            </intent-filter>
 177        </activity>
 178        <activity
@@ -324,23 +324,23 @@
 184            <intent-filter>
 184-->[com.google.firebase:firebase-auth:23.1.0] C:\Users\tiago\.gradle\caches\transforms-3\9b837250fb79f8bdb0392d98b1fc4087\transformed\jetified-firebase-auth-23.1.0\AndroidManifest.xml:53:13-63:29
 185                <action android:name="android.intent.action.VIEW" />
-185-->D:\FEUP\step_up\step_up\android\app\src\main\AndroidManifest.xml:45:17-69
-185-->D:\FEUP\step_up\step_up\android\app\src\main\AndroidManifest.xml:45:25-66
+185-->D:\FEUP\ESOF\app\step_up\android\app\src\main\AndroidManifest.xml:45:17-69
+185-->D:\FEUP\ESOF\app\step_up\android\app\src\main\AndroidManifest.xml:45:25-66
 186
 187                <category android:name="android.intent.category.DEFAULT" />
-187-->D:\FEUP\step_up\step_up\android\app\src\main\AndroidManifest.xml:46:17-76
-187-->D:\FEUP\step_up\step_up\android\app\src\main\AndroidManifest.xml:46:27-73
+187-->D:\FEUP\ESOF\app\step_up\android\app\src\main\AndroidManifest.xml:46:17-76
+187-->D:\FEUP\ESOF\app\step_up\android\app\src\main\AndroidManifest.xml:46:27-73
 188                <category android:name="android.intent.category.BROWSABLE" />
-188-->D:\FEUP\step_up\step_up\android\app\src\main\AndroidManifest.xml:47:17-78
-188-->D:\FEUP\step_up\step_up\android\app\src\main\AndroidManifest.xml:47:27-75
+188-->D:\FEUP\ESOF\app\step_up\android\app\src\main\AndroidManifest.xml:47:17-78
+188-->D:\FEUP\ESOF\app\step_up\android\app\src\main\AndroidManifest.xml:47:27-75
 189
 190                <data
-190-->D:\FEUP\step_up\step_up\android\app\src\main\AndroidManifest.xml:48:17-75
+190-->D:\FEUP\ESOF\app\step_up\android\app\src\main\AndroidManifest.xml:48:17-75
 191                    android:host="firebase.auth"
-191-->D:\FEUP\step_up\step_up\android\app\src\main\AndroidManifest.xml:48:47-72
+191-->D:\FEUP\ESOF\app\step_up\android\app\src\main\AndroidManifest.xml:48:47-72
 192                    android:path="/"
 193                    android:scheme="recaptcha" />
-193-->D:\FEUP\step_up\step_up\android\app\src\main\AndroidManifest.xml:48:23-46
+193-->D:\FEUP\ESOF\app\step_up\android\app\src\main\AndroidManifest.xml:48:23-46
 194            </intent-filter>
 195        </activity>
 196

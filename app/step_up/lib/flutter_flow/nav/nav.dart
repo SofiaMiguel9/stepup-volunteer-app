@@ -83,33 +83,38 @@ GoRouter createRouter(AppStateNotifier appStateNotifier) => GoRouter(
       refreshListenable: appStateNotifier,
       navigatorKey: appNavigatorKey,
       errorBuilder: (context, state) =>
-          appStateNotifier.loggedIn ? const InitialWidget() : const SignInWidget(),
+          appStateNotifier.loggedIn ? InitialWidget() : SignInWidget(),
       routes: [
         FFRoute(
           name: '_initialize',
           path: '/',
           builder: (context, _) =>
-              appStateNotifier.loggedIn ? const InitialWidget() : const SignInWidget(),
+              appStateNotifier.loggedIn ? InitialWidget() : SignInWidget(),
         ),
         FFRoute(
           name: SignInWidget.routeName,
           path: SignInWidget.routePath,
-          builder: (context, params) => const SignInWidget(),
+          builder: (context, params) => SignInWidget(),
         ),
         FFRoute(
-          name: SetUpWidget.routeName,
-          path: SetUpWidget.routePath,
-          builder: (context, params) => const SetUpWidget(),
+          name: SetUpVolunteerWidget.routeName,
+          path: SetUpVolunteerWidget.routePath,
+          builder: (context, params) => SetUpVolunteerWidget(),
         ),
         FFRoute(
           name: SignUpWidget.routeName,
           path: SignUpWidget.routePath,
-          builder: (context, params) => const SignUpWidget(),
+          builder: (context, params) => SignUpWidget(),
         ),
         FFRoute(
           name: InitialWidget.routeName,
           path: InitialWidget.routePath,
-          builder: (context, params) => const InitialWidget(),
+          builder: (context, params) => InitialWidget(),
+        ),
+        FFRoute(
+          name: SetUpOrganizationWidget.routeName,
+          path: SetUpOrganizationWidget.routePath,
+          builder: (context, params) => SetUpOrganizationWidget(),
         )
       ].map((r) => r.toRoute(appStateNotifier)).toList(),
     );
@@ -347,7 +352,7 @@ class TransitionInfo {
   final Duration duration;
   final Alignment? alignment;
 
-  static TransitionInfo appDefault() => const TransitionInfo(hasTransition: false);
+  static TransitionInfo appDefault() => TransitionInfo(hasTransition: false);
 }
 
 class RootPageContext {

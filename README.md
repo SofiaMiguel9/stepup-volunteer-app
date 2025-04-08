@@ -260,7 +260,7 @@ First Version:<br>
 #### **Beginning - Sprint 1 Board - 07/04**
 ![StepUp_scrum_board](images/scrum_board_initial_sprint1.png)
 #### **End - Sprint 1 Board**
-![StepUp_scrum_board](images/Captura de ecrã 2025-04-08 105714.png)
+![StepUp_scrum_board](images/sprint1_final.png)
 
 ### Sprint 2
 

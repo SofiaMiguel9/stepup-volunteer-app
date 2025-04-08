@@ -1,2 +1,0 @@
-/home/beneeta/Documents/feup/FEUP_2024-25/2S/Engenharia de Software/2LEIC12T5/app/step_up/android/app/.cxx/Debug/57721z2n/armeabi-v7a/CMakeFiles/edit_cache.dir
-/home/beneeta/Documents/feup/FEUP_2024-25/2S/Engenharia de Software/2LEIC12T5/app/step_up/android/app/.cxx/Debug/57721z2n/armeabi-v7a/CMakeFiles/rebuild_cache.dir

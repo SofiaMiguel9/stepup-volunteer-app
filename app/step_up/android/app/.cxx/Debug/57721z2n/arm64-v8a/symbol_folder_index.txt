@@ -1,1 +1,0 @@
-/home/beneeta/Documents/feup/FEUP_2024-25/2S/Engenharia de Software/2LEIC12T5/app/step_up/build/app/intermediates/cxx/Debug/57721z2n/obj/arm64-v8a

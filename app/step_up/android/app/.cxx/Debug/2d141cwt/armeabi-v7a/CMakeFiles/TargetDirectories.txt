@@ -1,2 +1,0 @@
-D:/FEUP/ESOF/app/step_up/android/app/.cxx/Debug/2d141cwt/armeabi-v7a/CMakeFiles/edit_cache.dir
-D:/FEUP/ESOF/app/step_up/android/app/.cxx/Debug/2d141cwt/armeabi-v7a/CMakeFiles/rebuild_cache.dir

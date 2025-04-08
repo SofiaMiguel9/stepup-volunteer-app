@@ -1,2 +1,0 @@
-D:/FEUP/step_up/step_up/android/app/.cxx/Debug/402o1r6a/armeabi-v7a/CMakeFiles/edit_cache.dir
-D:/FEUP/step_up/step_up/android/app/.cxx/Debug/402o1r6a/armeabi-v7a/CMakeFiles/rebuild_cache.dir

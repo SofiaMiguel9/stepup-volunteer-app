@@ -260,9 +260,37 @@ First Version:<br>
 #### **Beginning - Sprint 1 Board - 07/04**
 ![StepUp_scrum_board](images/scrum_board_initial_sprint1.png)
 #### **End - Sprint 1 Board**
-![StepUp_scrum_board](images/scrum_board_initial_sprint1.png)
+![StepUp_scrum_board](images/scrum_board_final_sprint1.png)
 
 #### **Sprint 1 Retrospectives**
+**What We Did in This Sprint:**<br>
+- Configured the Firestore database for user data. <br>
+- Set up Firestore security rules specifically for the events node. <br>
+- Implemented Firestore queries to fetch and update events in real time. <br>
+- Developed the Edit Event Page, which pre-populates existing event details and updates them in Firestore. <br>
+- Built the New Event Page with a complete form  that saves data to Firestore. <br>
+- Created the Organization Landing Page that lists the current organization’s events and provides navigation to the New and Edit Event Pages. <br>
+
+**What Went Well:**<br>
+- Clearly defined the overall program structure. <br>
+- Successfully built a fully functional Event Management feature (New Event, Organization Landing, and Edit Event screens). <br>
+- Linked the pages smoothly with consistent routing and state management. <br>
+- Firestore integration for fetching and updating events worked as intended. <br>
+
+**What Didn’t Go So Well:** <br>
+- Time management was challenging, and decision-making took longer than expected. <br>
+- Team members found it challenging to break down high-level tasks into clear, actionable steps. <br>
+- There was occasional uncertainty about task distribution. <br>
+
+**What we Learned:**<br>
+- Pair programming is an effective way to overcome technical challenges and clarify tasks. <br>
+- Prompt feedback and open communication are essential for smooth progress. <br>
+
+**What Still Puzzles Us:**<br>
+- Mastering Flutter for more complex application scenarios. <br>
+- Establishing robust testing strategies for Flutter and Firestore integration. <br>
+- Balancing team social dynamics with focused, efficient development. <br>
+- Determining whether a logout option is necessary for our mobile app.<br>
 
 ### Sprint 2
 

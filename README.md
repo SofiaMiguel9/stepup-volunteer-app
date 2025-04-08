@@ -257,6 +257,10 @@ First Version:<br>
 
 ### Sprint 1
 
+#### **Sprint 1 Board - 07/04**
+![StepUp_scrum_board](images/scrum_board_initial_sprint1.png)
+![StepUp_scrum_board](images/scrum_board_final_sprint1.png)
+
 ### Sprint 2
 
 ### Sprint 3

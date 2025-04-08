@@ -1,0 +1,38 @@
+# Flutter and Dart specific files to ignore
+**/build/
+**/.dart_tool/
+**/.packages
+**/pubspec.lock
+
+# IDE specific files to ignore
+# IntelliJ / Android Studio
+app/.idea/
+*.iml
+
+# VS Code
+.vscode/
+
+# MacOS
+.DS_Store
+
+# Windows
+Thumbs.db
+
+.flutter-plugins
+.flutter-plugins-dependencies
+
+app/step_up/android/
+# iOS
+app/step_up/ios/
+
+# Linux
+app/step_up/linux/
+
+# Web
+app/step_up/web/
+
+# Windows
+app/step_up/windows/
+
+# macOS
+app/step_up/macos/

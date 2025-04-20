@@ -15,21 +15,38 @@ void main() {
       await tester.pumpAndSettle();
 
       // 2. Confirm we are on the SearchPage
-      final appBarFinder = find.widgetWithText(AppBar, 'Search');
-      expect(appBarFinder, findsOneWidget);
+      expect(find.text('Search'), findsOneWidget); 
 
-      // 3. Enter text or do other checks...
-      // 4. Find the dropdown by type
+      // 3. Find the dropdown by type
       final dropdownFinder = find.byType(DropdownButtonFormField<String>);
       expect(dropdownFinder, findsOneWidget, reason: 'Dropdown must exist');
 
-      // 5. Tap and select an item
+      // 4. Tap and select an item
       await tester.tap(dropdownFinder);
       await tester.pumpAndSettle();
       await tester.tap(find.text('Environment and Animal Welfare').last);
       await tester.pumpAndSettle();
 
-      // 6. Confirm results...
+      // 5. Confirm results...
+      expect(find.text('Paw Shelter'), findsOneWidget);
+      expect(find.text('Elder Care'), findsOneWidget);
+    });
+
+    testWidgets('Filtra eventos por tipo e verifica resultado', (tester) async {
+      app.main();
+      await tester.pumpAndSettle();
+
+      expect(find.text('Search'), findsOneWidget); // também aqui
+
+      final dropdown = find.byType(DropdownButtonFormField<String>);
+      await tester.tap(dropdown);
+      await tester.pumpAndSettle();
+      await tester.tap(find.text('Education and Youth Support').last);
+      await tester.pumpAndSettle();
+
+      // Verifica que só aparecem resultados relacionados
+      expect(find.text('Youth Center'), findsOneWidget);
+      expect(find.text('Community Care'), findsNothing);
     });
   });
 }

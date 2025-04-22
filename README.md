@@ -292,6 +292,14 @@ First Version:<br>
 - Balancing team social dynamics with focused, efficient development. <br>
 - Determining whether a logout option is necessary for our mobile app.<br>
 
+**Happiness Meter:**<br>
+| Rater ↓ / Rated → | Tiago | Sofia | Beneeta | Camila |
+|-------------------|:-----:|:-----:|:-------:|:------:|
+| **Tiago**         |   —   |       |         |        |
+| **Sofia**         |       |   —   |         |        |
+| **Beneeta**       |       |       |    —    |        |
+| **Camila**        |       |       |         |   —    |
+
 ### Sprint 2
 
 ### Sprint 3

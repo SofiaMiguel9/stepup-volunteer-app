@@ -1,6 +1,7 @@
 import 'package:step_up/auth/firebase_auth/auth_util.dart';
+import 'package:step_up/pages/landing_page_organization/landing_page_organization_widget.dart';
+import 'package:step_up/pages/landing_page_volunteer/landing_page_volunteer_widget.dart';
 
-import '../pages/landing_page_organization/landing_page_organization_widget.dart';
 import 'package:flutter/material.dart';
 export 'initial_model.dart';
 
@@ -107,18 +108,7 @@ class _InitialWidgetState extends State<InitialWidget> {
     if (userType == 'Organization') {
       return const OrganizationLandingPage();
     } else {
-      return Scaffold(
-        appBar: AppBar(
-          title: const Text("Volunteer Page"),
-          centerTitle: true,
-        ),
-        body: const Center(
-          child: Text(
-            "Volunteer Page",
-            style: TextStyle(fontSize: 20, fontWeight: FontWeight.w400),
-          ),
-        ),
-      );
+      return const VolunteerLandingPage();
     }
   }
 }

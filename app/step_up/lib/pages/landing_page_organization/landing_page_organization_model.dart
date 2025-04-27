@@ -3,10 +3,13 @@ import 'package:flutter/foundation.dart';
 import 'package:step_up/auth/firebase_auth/auth_util.dart';
 import 'package:step_up/backend/schema/events_record.dart';
 
+// This model loads events created by the current organization user.
+// It listens to changes in the Firestore collection and updates the UI accordingly.
 class OrgEventsModel extends ChangeNotifier {
   /// The list of events fetched from Firestore.
   List<EventsRecord> events = [];
 
+  // Subscription to updates from Firestore.
   StreamSubscription? _subscription;
 
   OrgEventsModel() {
@@ -19,7 +22,7 @@ class OrgEventsModel extends ChangeNotifier {
       print('currentUserReference: $currentUserReference');
     } // Debug
     final query = EventsRecord.collection
-        .where('orgUserRef', isEqualTo: currentUserReference);
+        .where('user_id', isEqualTo: currentUserReference);
     _subscription = query.snapshots().listen((snapshot) {
       try {
         if (kDebugMode) {

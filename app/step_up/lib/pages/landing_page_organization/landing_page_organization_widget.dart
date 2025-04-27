@@ -1,12 +1,14 @@
 import 'package:flutter/material.dart';
+import 'package:intl/intl.dart';
 import 'package:provider/provider.dart';
 import 'package:step_up/backend/schema/events_record.dart';
 import 'package:step_up/pages/landing_page_organization/edit_event/edit_event_model.dart';
 import 'package:step_up/pages/landing_page_organization/edit_event/edit_event_widget.dart';
+import 'package:step_up/pages/landing_page_organization/landing_page_organization_model.dart';
 import 'package:step_up/pages/landing_page_organization/new_event/new_event_model.dart';
 import 'package:step_up/pages/landing_page_organization/new_event/new_event_widget.dart';
-import 'landing_page_organization_model.dart';
 
+// This widget creates an instance of OrgEventsModel and provides it to the child widget.
 class OrganizationLandingPage extends StatelessWidget {
   const OrganizationLandingPage({super.key});
 
@@ -19,6 +21,11 @@ class OrganizationLandingPage extends StatelessWidget {
   }
 }
 
+// This widget shows the full landing page content for the organization.
+// It includes an AppBar, a list of events, and a floating action button to create a new event.
+// The list of events is built using a ListView.builder, which creates a card for each event.
+// Each card includes an Edit button that opens the EditEventPage when pressed.
+// The floating action button opens the NewEventPage to create a new event.
 class OrganizationLandingPageContent extends StatelessWidget {
   const OrganizationLandingPageContent({super.key});
 
@@ -54,6 +61,7 @@ class OrganizationLandingPageContent extends StatelessWidget {
               },
             ),
       floatingActionButton: FloatingActionButton(
+        key: const ValueKey('fab_new_event'),
         onPressed: () async {
           // Navigate to NewEventPage to create a new event.
           await Navigator.push(
@@ -72,6 +80,9 @@ class OrganizationLandingPageContent extends StatelessWidget {
   }
 }
 
+// This widget shows a card for each event.
+// It includes a thumbnail image, title, type, location, dates, and a description.
+// The card also includes an Edit button that opens the EditEventPage when pressed.
 class EventCard extends StatelessWidget {
   final EventsRecord event;
   final VoidCallback onEditPressed;
@@ -84,97 +95,169 @@ class EventCard extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final Map<String, String> eventTypeImages = {
-      'Healthcare and Elderly Care':
-          'https://img.freepik.com/premium-photo/interracial-elderly-couple-happily-strolling-park-generated-by-ai_251317-1960.jpg?w=996',
-      'Education and Youth Support':
-          'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSH2w8FZMGdOSTFJF_-t_1ijUQzPjg2X1XmBrGguXahH_APv2S9I1rMW_TxcpvpF1ITfRU&usqp=CAU',
-      'Community Services and Welfare':
-          'https://alachuachronicle.com/wp-content/uploads/2025/01/Child-Welfare-Foster-Care-2.jpg',
-      'Emergency and Public Safety':
-          'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR5THQzd6oDgd8VE4Ll5JLHfQAmUznXGLLVNA&s',
-      'Environment and Animal Welfare':
-          'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTAH_RT12F6C6LHrkJivra9BF_CoDcQWE3JZQ&s',
-      'Arts, Culture and Religious':
-          'https://miro.medium.com/v2/resize:fit:960/1*8NSCzeT91w52QfFSpMYaVw.jpeg',
-    };
+    final fmt = DateFormat.yMMMd();
+    final start =
+        event.startDate != null ? fmt.format(event.startDate!) : 'TBD';
+    final end = event.endDate != null ? fmt.format(event.endDate!) : '—';
 
-    final String imageUrl = eventTypeImages[event.eventType] ??
-        'https://dummyimage.com/400x200/cccccc/000000.png&text=No+Image';
+    final assetMap = <String, String>{
+      'Healthcare and Elderly Care':
+          'assets/images/healthcare_elderly_care_mdpi.webp',
+      'Education and Youth Support':
+          'assets/images/education_youth_support_mdpi.webp',
+      'Community Services and Welfare':
+          'assets/images/community_services_mdpi.webp',
+      'Emergency and Public Safety': 'assets/images/public_safety_mdpi.webp',
+      'Environment and Animal Welfare':
+          'assets/images/animal_welfare_mdpi.webp',
+      'Arts, Culture and Religious': 'assets/images/arts_culture_mdpi.webp',
+    };
+    final assetPath = assetMap[event.eventType]!;
+
     final now = DateTime.now();
-    // Determine event status ("OPEN" if the event end date is in the future).
     final isOpen = event.endDate == null || event.endDate!.isAfter(now);
-    final statusLabel = isOpen ? 'OPEN' : 'CLOSED';
+    final bgCol =
+        isOpen ? Colors.green.withOpacity(0.2) : Colors.red.withOpacity(0.2);
+    final fgCol = isOpen ? Colors.green[800]! : Colors.red[800]!;
 
     return Padding(
       padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 8),
       child: Card(
+        clipBehavior: Clip.antiAlias,
         shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(16)),
         elevation: 2,
-        child: Column(
-          crossAxisAlignment: CrossAxisAlignment.stretch,
-          children: [
-            SizedBox(
-              width: 400,
-              height: 200,
-              child: Image.network(
-                imageUrl,
-                fit: BoxFit.cover,
-                errorBuilder: (context, error, stackTrace) {
-                  return const Center(child: Icon(Icons.error));
-                },
-              ),
-            ),
-            // Event details.
-            Padding(
-              padding: const EdgeInsets.all(16.0),
-              child: Column(
-                crossAxisAlignment: CrossAxisAlignment.start,
-                children: [
-                  Text(
-                    event.title,
-                    style: Theme.of(context)
-                        .textTheme
-                        .titleMedium
-                        ?.copyWith(fontWeight: FontWeight.bold),
-                  ),
-                  const SizedBox(height: 4),
-                  Text(
-                    event.eventType,
-                    style: Theme.of(context).textTheme.bodyMedium,
-                  ),
-                  const SizedBox(height: 4),
-                  Row(
+        child: AspectRatio(
+          aspectRatio: 16 / 9,
+          child: Stack(
+            children: [
+              // 1) Background image
+              Image.asset(assetPath, fit: BoxFit.cover, width: double.infinity),
+
+              // 2) Semi‑transparent overlay at bottom
+              Positioned(
+                left: 0,
+                right: 0,
+                bottom: 0,
+                child: Container(
+                  color: Colors.black.withOpacity(0.5),
+                  padding:
+                      const EdgeInsets.symmetric(horizontal: 12, vertical: 8),
+                  child: Column(
+                    mainAxisSize: MainAxisSize.min,
+                    crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
-                      Container(
-                        padding: const EdgeInsets.symmetric(
-                            horizontal: 8, vertical: 4),
-                        decoration: BoxDecoration(
-                          color: isOpen ? Colors.green[100] : Colors.red[100],
-                          borderRadius: BorderRadius.circular(12),
-                        ),
-                        child: Text(
-                          statusLabel,
-                          style: TextStyle(
-                            color: isOpen ? Colors.green[800] : Colors.red[800],
-                            fontWeight: FontWeight.bold,
+                      // Row 1: Title
+                      Text(
+                        event.title,
+                        style: Theme.of(context)
+                            .textTheme
+                            .titleMedium
+                            ?.copyWith(
+                                color: Colors.white,
+                                fontWeight: FontWeight.bold),
+                      ),
+                      const SizedBox(height: 4),
+
+                      // Row 2: Event type
+                      Text(
+                        event.eventType,
+                        style: Theme.of(context)
+                            .textTheme
+                            .bodyMedium
+                            ?.copyWith(color: Colors.white70),
+                      ),
+                      const SizedBox(height: 8),
+
+                      // Row 3: Location
+                      Row(
+                        children: [
+                          const Icon(Icons.location_on,
+                              size: 16, color: Colors.white70),
+                          const SizedBox(width: 4),
+                          Expanded(
+                            child: Text(
+                              event.location,
+                              style: Theme.of(context)
+                                  .textTheme
+                                  .bodySmall
+                                  ?.copyWith(color: Colors.white70),
+                            ),
                           ),
+                        ],
+                      ),
+                      const SizedBox(height: 6),
+
+                      // Row 4: Volunteers + Status
+                      Row(
+                        children: [
+                          const Icon(Icons.group,
+                              size: 16, color: Colors.white70),
+                          const SizedBox(width: 4),
+                          Text(
+                            '${event.volunteersNeeded} needed',
+                            style: Theme.of(context)
+                                .textTheme
+                                .bodySmall
+                                ?.copyWith(color: Colors.white70),
+                          ),
+                          const SizedBox(width: 12),
+                          Container(
+                            padding: const EdgeInsets.symmetric(
+                                horizontal: 8, vertical: 4),
+                            decoration: BoxDecoration(
+                              color: bgCol,
+                              borderRadius: BorderRadius.circular(12),
+                            ),
+                            child: Text(
+                              isOpen ? 'OPEN' : 'CLOSED',
+                              style: Theme.of(context)
+                                  .textTheme
+                                  .bodySmall
+                                  ?.copyWith(
+                                      color: fgCol,
+                                      fontWeight: FontWeight.bold),
+                            ),
+                          ),
+                        ],
+                      ),
+
+                      // Row 5: Dates + Edit button at bottom‑right
+                      Padding(
+                        padding: const EdgeInsets.only(top: 6),
+                        child: Row(
+                          children: [
+                            const Icon(Icons.date_range,
+                                size: 16, color: Colors.white70),
+                            const SizedBox(width: 4),
+                            Text(
+                              '$start – $end',
+                              style: Theme.of(context)
+                                  .textTheme
+                                  .bodySmall
+                                  ?.copyWith(color: Colors.white70),
+                            ),
+                            const Spacer(),
+                            ElevatedButton(
+                              key: ValueKey('button_edit_${event.title}'),
+                              onPressed: onEditPressed,
+                              style: ElevatedButton.styleFrom(
+                                backgroundColor: Colors.white70,
+                                foregroundColor: Colors.black87,
+                                minimumSize: const Size(60, 32),
+                                padding: const EdgeInsets.symmetric(
+                                    horizontal: 12, vertical: 8),
+                              ),
+                              child: const Text('Edit'),
+                            ),
+                          ],
                         ),
                       ),
                     ],
                   ),
-                  const SizedBox(height: 8),
-                  Align(
-                    alignment: Alignment.centerRight,
-                    child: ElevatedButton(
-                      onPressed: onEditPressed,
-                      child: const Text('Edit Event'),
-                    ),
-                  ),
-                ],
+                ),
               ),
-            ),
-          ],
+            ],
+          ),
         ),
       ),
     );

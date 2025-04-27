@@ -1,9 +1,12 @@
 import 'package:cloud_firestore/cloud_firestore.dart';
-import '/backend/schema/util/firestore_util.dart'; 
+import '/backend/schema/util/firestore_util.dart';
 import '/flutter_flow/flutter_flow_util.dart';
 
+// A function type that builds a record from a Firestore snapshot
+// This is used to convert Firestore data into a Dart object.
 typedef RecordBuilder<T> = T Function(DocumentSnapshot snapshot);
 
+// This class is for working with an Event document from and to Firestore.
 class EventsRecord {
   EventsRecord._(
     this.reference,
@@ -12,6 +15,9 @@ class EventsRecord {
     _initializeFields();
   }
 
+  // Reference to the Firestore document
+  // This is used to get the document reference for the event.
+  // It is used to update or delete the document in Firestore. 
   final DocumentReference reference;
   final Map<String, dynamic> snapshotData;
 
@@ -37,27 +43,43 @@ class EventsRecord {
   String _description = '';
   String get description => _description;
 
+  DateTime? _createdDate;
+  DateTime? get createdDate => _createdDate;
+
+  DateTime? _updatedDate;
+  DateTime? get updatedDate => _updatedDate;
+
   // For referencing the org user who created it.
   DocumentReference? _orgUserRef;
   DocumentReference? get orgUserRef => _orgUserRef;
 
   void _initializeFields() {
     _title = snapshotData['title'] ?? '';
-    _eventType = snapshotData['eventType'] ?? '';
+    _eventType = snapshotData['event_type'] ?? '';
     _location = snapshotData['location'] ?? '';
-    _volunteersNeeded = snapshotData['volunteersNeeded'] ?? 0;
-    _startDate = snapshotData['startDate'] == null
+    _volunteersNeeded = snapshotData['number_of_volunteers_needed'] ?? 0;
+    _startDate = snapshotData['start_date'] == null
         ? null
-        : snapshotData['startDate'] is Timestamp
-            ? (snapshotData['startDate'] as Timestamp).toDate()
-            : snapshotData['startDate'] as DateTime?;
-    _endDate = snapshotData['endDate'] == null
+        : snapshotData['start_date'] is Timestamp
+            ? (snapshotData['start_date'] as Timestamp).toDate()
+            : snapshotData['start_date'] as DateTime?;
+    _endDate = snapshotData['end_date'] == null
         ? null
-        : snapshotData['endDate'] is Timestamp
-            ? (snapshotData['endDate'] as Timestamp).toDate()
-            : snapshotData['endDate'] as DateTime?;
+        : snapshotData['end_date'] is Timestamp
+            ? (snapshotData['end_date'] as Timestamp).toDate()
+            : snapshotData['end_date'] as DateTime?;
+    _createdDate = snapshotData['created_date'] == null
+        ? null
+        : snapshotData['created_date'] is Timestamp
+            ? (snapshotData['created_date'] as Timestamp).toDate()
+            : snapshotData['created_date'] as DateTime?;
+    _updatedDate = snapshotData['updated_date'] == null
+        ? null
+        : snapshotData['updated_date'] is Timestamp
+            ? (snapshotData['updated_date'] as Timestamp).toDate()
+            : snapshotData['updated_date'] as DateTime?;
     _description = snapshotData['description'] ?? '';
-    _orgUserRef = snapshotData['orgUserRef'];
+    _orgUserRef = snapshotData['user_id'];
   }
 
   // Collection reference
@@ -82,11 +104,16 @@ class EventsRecord {
       'EventsRecord(reference: ${reference.path}, data: $snapshotData)';
 }
 
+// This function creates the data map needed to add or update an event in Firestore.
+// It takes the event details as parameters and returns a map with the data.
+// The map is formatted to match the Firestore document structure.
 Map<String, dynamic> createEventsRecordData({
   required String title,
   required String eventType,
   required String location,
   required int volunteersNeeded,
+  DateTime? createdDate,
+  DateTime? updatedDate,
   DateTime? startDate,
   DateTime? endDate,
   required String description,
@@ -96,14 +123,16 @@ Map<String, dynamic> createEventsRecordData({
   final firestoreData = mapToFirestore(
     <String, dynamic>{
       'title': title,
-      'eventType': eventType,
+      'event_type': eventType,
       'location': location,
-      'volunteersNeeded': volunteersNeeded,
-      'startDate': startDate,
-      'endDate': endDate,
+      'number_of_volunteers_needed': volunteersNeeded,
+      'start_date': startDate,
+      'end_date': endDate,
       'description': description,
-      'orgUserRef': orgUserRef,
+      'user_id': orgUserRef,
       'status': status,
+      'created_date': createdDate,
+      'updated_date': updatedDate
     }.withoutNulls,
   );
   return firestoreData;

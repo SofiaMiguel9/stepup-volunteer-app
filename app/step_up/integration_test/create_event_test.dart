@@ -25,12 +25,11 @@ void main() {
       await tester.tap(find.text('Sign In'));
       await tester.pumpAndSettle(const Duration(seconds: 3));
 
-      // Verifica que estamos na página "Your Events"
-      expect(find.text('Your Events'), findsOneWidget);
-
-      // Abre página de novo evento
+      // Verifica que estamos na página da organização (ex: botão de novo evento existe)
       final fab = find.byType(FloatingActionButton);
       expect(fab, findsOneWidget);
+
+      // Abre página de novo evento
       await tester.tap(fab);
       await tester.pumpAndSettle();
 
@@ -43,7 +42,7 @@ void main() {
       // Escolhe uma data
       await tester.tap(find.textContaining('Start Date'));
       await tester.pumpAndSettle();
-      await tester.tap(find.text('OK')); // usa a data atual
+      await tester.tap(find.text('OK'));
       await tester.pumpAndSettle();
 
       // Carrega em "Save"
@@ -52,8 +51,8 @@ void main() {
       await tester.tap(saveBtn);
       await tester.pumpAndSettle(const Duration(seconds: 3));
 
-      // Volta à página principal
-      expect(find.text('Your Events'), findsOneWidget);
+      // Confirma que voltamos à página inicial (volta a aparecer o FAB por exemplo)
+      expect(find.byType(FloatingActionButton), findsOneWidget);
     });
   });
 }

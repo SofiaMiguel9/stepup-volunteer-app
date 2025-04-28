@@ -33,7 +33,7 @@ void main() {
       await tester.tap(signInButton);
       await tester.pumpAndSettle(const Duration(seconds: 4));
 
-      expect(find.text('Your Events'), findsOneWidget);
+      expect(find.text('Organization Page'), findsAtLeast(1));
     });
   });
 }

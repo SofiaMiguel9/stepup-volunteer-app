@@ -1,22 +1,16 @@
 import '/auth/firebase_auth/auth_util.dart';
 import '/backend/backend.dart';
-import '/flutter_flow/flutter_flow_drop_down.dart';
 import '/flutter_flow/flutter_flow_theme.dart';
 import '/flutter_flow/flutter_flow_util.dart';
 import '/flutter_flow/flutter_flow_widgets.dart';
+import '/flutter_flow/flutter_flow_drop_down.dart';
 import '/flutter_flow/form_field_controller.dart';
-import 'dart:ui';
-import '/index.dart';
-import 'package:cloud_firestore/cloud_firestore.dart';
 import 'package:flutter/material.dart';
-import 'package:google_fonts/google_fonts.dart';
-import 'package:provider/provider.dart';
-
 import 'set_up_volunteer_model.dart';
 export 'set_up_volunteer_model.dart';
 
 class SetUpVolunteerWidget extends StatefulWidget {
-  const SetUpVolunteerWidget({super.key});
+  const SetUpVolunteerWidget({Key? key}) : super(key: key);
 
   static String routeName = 'SetUpVolunteer';
   static String routePath = '/setUpVolunteer';
@@ -27,42 +21,23 @@ class SetUpVolunteerWidget extends StatefulWidget {
 
 class _SetUpVolunteerWidgetState extends State<SetUpVolunteerWidget> {
   late SetUpVolunteerModel _model;
-
   final scaffoldKey = GlobalKey<ScaffoldState>();
 
   @override
   void initState() {
     super.initState();
     _model = createModel(context, () => SetUpVolunteerModel());
-
-    _model.nameTextController ??= TextEditingController();
-    _model.nameFocusNode ??= FocusNode();
-
-    _model.emailTextController ??= TextEditingController();
-    _model.emailFocusNode ??= FocusNode();
-
-    _model.numberTextController ??= TextEditingController();
-    _model.numberFocusNode ??= FocusNode();
-
-    _model.adressTextController ??= TextEditingController();
-    _model.adressFocusNode ??= FocusNode();
-
-    _model.passwordTextController ??= TextEditingController();
-    _model.passwordFocusNode ??= FocusNode();
-
-    _model.confirmPasswordTextController ??= TextEditingController();
-    _model.confirmPasswordFocusNode ??= FocusNode();
   }
 
   @override
   void dispose() {
     _model.dispose();
-
     super.dispose();
   }
 
   @override
   Widget build(BuildContext context) {
+<<<<<<< Updated upstream
     return GestureDetector(
       onTap: () {
         FocusScope.of(context).unfocus();
@@ -784,9 +759,3 @@ class _SetUpVolunteerWidgetState extends State<SetUpVolunteerWidget> {
                 ],
               ),
             ),
-          ),
-        ),
-      ),
-    );
-  }
-}

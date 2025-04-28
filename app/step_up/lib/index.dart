@@ -6,3 +6,4 @@ export '/sign_up/sign_up_widget.dart' show SignUpWidget;
 export '/initial/initial_widget.dart' show InitialWidget;
 export '/pages/set_up_organization/set_up_organization_widget.dart'
     show SetUpOrganizationWidget;
+export '/pages/user_profile/user_profile_widget.dart' show UserProfileWidget;

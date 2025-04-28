@@ -3,25 +3,18 @@ import '/backend/backend.dart';
 import '/flutter_flow/flutter_flow_theme.dart';
 import '/flutter_flow/flutter_flow_util.dart';
 import '/flutter_flow/flutter_flow_widgets.dart';
-import 'dart:ui';
-import '/index.dart';
-import 'package:cloud_firestore/cloud_firestore.dart';
 import 'package:flutter/material.dart';
-import 'package:google_fonts/google_fonts.dart' as google_fonts;
-import 'package:provider/provider.dart';
-
 import 'set_up_organization_model.dart';
 export 'set_up_organization_model.dart';
 
 class SetUpOrganizationWidget extends StatefulWidget {
-  const SetUpOrganizationWidget({super.key});
+  const SetUpOrganizationWidget({Key? key}) : super(key: key);
 
   static String routeName = 'SetUpOrganization';
   static String routePath = '/setUpOrganization';
 
   @override
-  State<SetUpOrganizationWidget> createState() =>
-      _SetUpOrganizationWidgetState();
+  State<SetUpOrganizationWidget> createState() => _SetUpOrganizationWidgetState();
 }
 
 class _SetUpOrganizationWidgetState extends State<SetUpOrganizationWidget> {
@@ -33,35 +26,17 @@ class _SetUpOrganizationWidgetState extends State<SetUpOrganizationWidget> {
   void initState() {
     super.initState();
     _model = createModel(context, () => SetUpOrganizationModel());
-
-    _model.name2TextController ??= TextEditingController();
-    _model.name2FocusNode ??= FocusNode();
-
-    _model.email2TextController ??= TextEditingController();
-    _model.email2FocusNode ??= FocusNode();
-
-    _model.phoneNumber2TextController ??= TextEditingController();
-    _model.phoneNumber2FocusNode ??= FocusNode();
-
-    _model.adress2TextController ??= TextEditingController();
-    _model.adress2FocusNode ??= FocusNode();
-
-    _model.password2TextController ??= TextEditingController();
-    _model.password2FocusNode ??= FocusNode();
-
-    _model.confirmPassword2TextController ??= TextEditingController();
-    _model.confirmPassword2FocusNode ??= FocusNode();
   }
 
   @override
   void dispose() {
     _model.dispose();
-
     super.dispose();
   }
 
   @override
   Widget build(BuildContext context) {
+<<<<<<< Updated upstream
     return GestureDetector(
       onTap: () {
         FocusScope.of(context).unfocus();
@@ -725,6 +700,84 @@ class _SetUpOrganizationWidgetState extends State<SetUpOrganizationWidget> {
                 ],
               ),
             ),
+=======
+    return Scaffold(
+      key: scaffoldKey,
+      backgroundColor: FlutterFlowTheme.of(context).primaryBackground,
+      body: SafeArea(
+        child: Padding(
+          padding: const EdgeInsets.all(20.0),
+          child: Column(
+            children: [
+              TextFormField(
+                controller: _model.name2TextController,
+                decoration: InputDecoration(labelText: 'Name'),
+              ),
+              TextFormField(
+                controller: _model.email2TextController,
+                decoration: InputDecoration(labelText: 'Email'),
+              ),
+              TextFormField(
+                controller: _model.phoneNumber2TextController,
+                decoration: InputDecoration(labelText: 'Phone Number'),
+              ),
+              TextFormField(
+                controller: _model.adress2TextController,
+                decoration: InputDecoration(labelText: 'Address'),
+              ),
+              TextFormField(
+                controller: _model.password2TextController,
+                obscureText: !_model.password2Visibility,
+                decoration: InputDecoration(labelText: 'Password'),
+              ),
+              TextFormField(
+                controller: _model.confirmPassword2TextController,
+                obscureText: !_model.confirmPassword2Visibility,
+                decoration: InputDecoration(labelText: 'Confirm Password'),
+              ),
+              const SizedBox(height: 20),
+              FFButtonWidget(
+                onPressed: () async {
+                  GoRouter.of(context).prepareAuthEvent();
+
+                  if (_model.password2TextController.text != _model.confirmPassword2TextController.text) {
+                    ScaffoldMessenger.of(context).showSnackBar(
+                      const SnackBar(content: Text("Passwords don't match!")),
+                    );
+                    return;
+                  }
+
+                  final user = await authManager.createAccountWithEmail(
+                    context,
+                    _model.email2TextController.text,
+                    _model.password2TextController.text,
+                  );
+                  if (user == null) return;
+
+                  await currentUserReference!.update(createUsersRecordData(
+                    name: _model.name2TextController.text,
+                    phoneNumber: _model.phoneNumber2TextController.text,
+                    address: _model.adress2TextController.text,
+                    userType: 'Organization',
+                  ));
+
+                  if (mounted) {
+                    context.goNamedAuth('InitialWidget', mounted);
+                  }
+                },
+                text: 'Sign Up',
+                options: FFButtonOptions(
+                  width: double.infinity,
+                  height: 50,
+                  color: FlutterFlowTheme.of(context).primary,
+                  textStyle: FlutterFlowTheme.of(context).titleSmall.override(
+                        fontFamily: 'Inter',
+                        color: Colors.white,
+                      ),
+                  borderRadius: BorderRadius.circular(8),
+                ),
+              )
+            ],
           ),
         ),
       ),

@@ -292,11 +292,40 @@ First Version:<br>
 - Balancing team social dynamics with focused, efficient development. <br>
 - Determining whether a logout option is necessary for our mobile app.<br>
 
+**Happiness Meter:**<br>
+| Rater ↓ / Rated → | Tiago | Sofia | Beneeta | Camila |
+|-------------------|:-----:|:-----:|:-------:|:------:|
+| **Tiago**         |   —   |       |         |        |
+| **Sofia**         |       |   —   |         |        |
+| **Beneeta**       |       |       |    —    |        |
+| **Camila**        |       |       |         |   —    |
+
 ### Sprint 2
+#### **Beginning - 28/04**
+![sprint2_beginning_scrum_board](images/sprint2_beginning_scrum_board.png)
+#### **End**
+
+#### **Acceptance Test**
+![sprint2_acceptance_test](images/sprint2_acceptance_test.png)
+
+#### **Retrospectives**
+
+**Happiness Meter:**<br>
+| Rater ↓ / Rated → | Tiago | Sofia | Beneeta | Camila |
+|-------------------|:-----:|:-----:|:-------:|:------:|
+| **Tiago**         |   —   |       |         |        |
+| **Sofia**         |       |   —   |         |        |
+| **Beneeta**       |       |       |    —    |        |
+| **Camila**        |       |       |         |   —    |
+<br>
+
 
 ### Sprint 3
 
 ### Sprint 4
 
 ### Final Release
+
+
+
 

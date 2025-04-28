@@ -384,7 +384,7 @@ void fixStatusBarOniOS16AndBelow(BuildContext context) {
 }
 
 extension ColorOpacityExt on Color {
-  Color applyAlpha(double val) => withValues(alpha: val);
+  Color applyAlpha(double opacity) => withOpacity(opacity);
 }
 
 String roundTo(double value, int decimalPoints) {

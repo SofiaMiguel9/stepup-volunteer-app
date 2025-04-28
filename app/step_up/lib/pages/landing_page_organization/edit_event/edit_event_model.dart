@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:step_up/backend/schema/events_record.dart';
 
+// This model is used for editing an existing event.
 class EditEventModel extends ChangeNotifier {
   final EventsRecord eventRecord;
 
@@ -11,6 +12,7 @@ class EditEventModel extends ChangeNotifier {
   late String eventType;
   DateTime? startDate;
   DateTime? endDate;
+  DateTime? createdDate;
 
   EditEventModel({required this.eventRecord}) {
     titleController = TextEditingController(text: eventRecord.title);
@@ -22,6 +24,7 @@ class EditEventModel extends ChangeNotifier {
     eventType = eventRecord.eventType;
     startDate = eventRecord.startDate;
     endDate = eventRecord.endDate;
+    createdDate = eventRecord.createdDate;
   }
 
   @override
@@ -37,15 +40,15 @@ class EditEventModel extends ChangeNotifier {
   Future<void> updateEvent() async {
     final volunteersNeeded = int.tryParse(volunteersController.text) ?? 0;
     final updatedData = createEventsRecordData(
-      title: titleController.text.trim(),
-      eventType: eventType,
-      location: locationController.text.trim(),
-      volunteersNeeded: volunteersNeeded,
-      startDate: startDate,
-      endDate: endDate,
-      description: descriptionController.text.trim(),
-      orgUserRef: eventRecord.orgUserRef,
-    );
+        title: titleController.text.trim(),
+        eventType: eventType,
+        location: locationController.text.trim(),
+        volunteersNeeded: volunteersNeeded,
+        startDate: startDate,
+        endDate: endDate,
+        description: descriptionController.text.trim(),
+        orgUserRef: eventRecord.orgUserRef,
+        updatedDate: DateTime.now());
     await eventRecord.reference.update(updatedData);
   }
 }

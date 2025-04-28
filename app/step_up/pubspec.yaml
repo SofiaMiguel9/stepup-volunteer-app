@@ -2,7 +2,7 @@ name: step_up
 description: A new Flutter project.
 
 # The following line prevents the package from being accidentally published to
-# pub.dev using `pub publish`. This is preferred for private packages.
+# pub.dev using pub publish. This is preferred for private packages.
 publish_to: 'none' # Remove this line if you wish to publish to pub.dev
 
 # The following defines the version and build number for your application.
@@ -34,7 +34,7 @@ dependencies:
   cloud_firestore: 5.5.0
   cloud_firestore_platform_interface: 6.5.0
   cloud_firestore_web: 4.3.4
-  collection: 1.19.1
+  collection: ^1.18.0
   dropdown_button2: 2.3.9
   firebase_auth: 5.3.3
   firebase_auth_platform_interface: 7.4.9
@@ -49,7 +49,7 @@ dependencies:
   flutter_cache_manager: 3.4.1
   font_awesome_flutter: 10.7.0
   from_css_color: 2.0.0
-  go_router: 12.1.3
+  go_router: 15.1.1
   google_fonts: 6.1.0
   google_sign_in: 6.2.1
   google_sign_in_android: 6.1.30
@@ -106,6 +106,11 @@ dev_dependencies:
     sdk: flutter
   integration_test:
     sdk: flutter
+  flutter_driver:
+    sdk: flutter
+  mockito: ^5.4.0 
+  flutter_gherkin: ^2.0.0 
+  gherkin: ^2.0.2
 
 # For information on the generic Dart part of this file, see the
 # following page: https://dart.dev/tools/pub/pubspec
@@ -155,4 +160,3 @@ flutter:
   #
   # For details regarding fonts from package dependencies,
   # see https://flutter.dev/custom-fonts/#from-packages
-

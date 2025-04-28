@@ -301,14 +301,14 @@ First Version:<br>
 | **Camila**        |       |       |         |   —    |
 
 ### Sprint 2
-#### **Beginning - Sprint 1 Board - 28/04**
+#### **Beginning - 28/04**
 ![sprint2_beginning_scrum_board](images/sprint2_beginning_scrum_board.png)
-#### **End - Sprint 1 Board**
+#### **End**
 
 #### **Acceptance Test**
 ![sprint2_acceptance_test](images/sprint2_acceptance_test.png)
 
-#### **Sprint 1 Retrospectives**
+#### **Retrospectives**
 
 **Happiness Meter:**<br>
 | Rater ↓ / Rated → | Tiago | Sofia | Beneeta | Camila |

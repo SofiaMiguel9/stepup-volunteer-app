@@ -301,10 +301,31 @@ First Version:<br>
 | **Camila**        |       |       |         |   —    |
 
 ### Sprint 2
+#### **Beginning - Sprint 1 Board - 28/04**
+![sprint2_beginning_scrum_board](images/sprint2_beginning_scrum_board.png)
+#### **End - Sprint 1 Board**
+
+#### **Acceptance Test**
+![sprint2_acceptance_test](images/sprint2_acceptance_test.png)
+
+#### **Sprint 1 Retrospectives**
+
+**Happiness Meter:**<br>
+| Rater ↓ / Rated → | Tiago | Sofia | Beneeta | Camila |
+|-------------------|:-----:|:-----:|:-------:|:------:|
+| **Tiago**         |   —   |       |         |        |
+| **Sofia**         |       |   —   |         |        |
+| **Beneeta**       |       |       |    —    |        |
+| **Camila**        |       |       |         |   —    |
+<br>
+
 
 ### Sprint 3
 
 ### Sprint 4
 
 ### Final Release
+
+
+
 

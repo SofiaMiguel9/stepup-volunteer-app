@@ -262,7 +262,8 @@ First Version:<br>
 #### **End - Sprint 1 Board**
 ![StepUp_scrum_board](images/scrum_board_final_sprint1.png)
 
-#### **Sprint 1 Retrospectives**
+#### **Sprint 1 Retrospective**
+
 **What We Did in This Sprint:**<br>
 - Configured the Firestore database for user data. <br>
 - Set up Firestore security rules specifically for the events node. <br>
@@ -308,7 +309,39 @@ First Version:<br>
 #### **Acceptance Test**
 ![sprint2_acceptance_test](images/sprint2_acceptance_test.png)
 
-#### **Retrospectives**
+#### **Sprint 2 Retrospective**
+
+**What We Did in This Sprint:**<br>
+- Configured Firestore security rules for the Applications node. <br>
+- Edited Event Page restricted editable fields. <br>
+- Event Creation: Implemented restrictions on date picker fields. <br>
+- Volunteer Landing Page: Created and Added a search feature to filter events and to apply them. <br>
+- Developed integration tests: Verified event creation/editing, Organization landing page and Volunteer landing page. <br>
+- Removed login page bugs. <br>
+- Implemented the organization profile page, volunteer profile page, user profile page and edit page. <br>
+
+**What Went Well:**<br>
+- Implementation of the pages. <br>
+- Well distribution of tasks. <br>
+- Better clarification on what everyone should do during the sprint. <br>
+- Improved communication among the group comparing to previous sprint. <br>
+
+**What Didn’t Go So Well:** <br>
+- Testing took longer than anticipated. <br>
+- Could not run successfully Gherkin test. <br>
+- Solving the authentication problem that occurred due to modifications of the Firestore rules. <br>
+- Technical issues were only fixed at the last minute. <br>
+- Not every team member took part actively. <br>
+- Sharing ideas and feedback with one another consistently throughout the sprint in order to improve both the functionality and aesthetics of the app, while also strengthening the group’s collaboration. <br>
+- Pair programming. <br>
+
+**What we Learned:**<br>
+- Pushing to GitHub without completing tests can cause extra work downstream. <br>
+
+**What Still Puzzles Us:**<br>
+- How to balance friendly team interactions with focused, efficient work. <br>
+- How to build reliable tests for a Flutter app that integrates with Firestore. <br>
+- How to cleanly separate business logic from UI code for better maintainability. <br>
 
 **Happiness Meter:**<br>
 | Rater ↓ / Rated → | Tiago | Sofia | Beneeta | Camila |

@@ -296,7 +296,7 @@ First Version:<br>
 **Happiness Meter:**<br>
 | Rater ↓ / Rated → | Tiago | Sofia | Beneeta | Camila |
 |-------------------|:-----:|:-----:|:-------:|:------:|
-| **Tiago**         |   —   |   😊    |    😊     |   😊     |
+| **Tiago**         |   —   |   😊    |    ⭐️     |   😊     |
 | **Sofia**         |   😊    |   —   |   😊      |     😒   |
 | **Beneeta**       |   😊  |  😒   |    —    |   😒  |
 | **Camila**        |  ⭐️  |   😒   |   😊    |   —    |
@@ -346,7 +346,7 @@ First Version:<br>
 **Happiness Meter:**<br>
 | Rater ↓ / Rated → | Tiago | Sofia | Beneeta | Camila |
 |-------------------|:-----:|:-----:|:-------:|:------:|
-| **Tiago**         |   —   |   😊    |    😊     |     😊   |
+| **Tiago**         |   —   |   😊    |    ⭐️     |     😊   |
 | **Sofia**         |   😊    |   —   |   😊      |    😒    |
 | **Beneeta**       |  😊  |   😊  |    —    |   🤔  |
 | **Camila**        |  ⭐️  |   😊  |   😊   |   —    |

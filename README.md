@@ -297,7 +297,7 @@ First Version:<br>
 | Rater ↓ / Rated → | Tiago | Sofia | Beneeta | Camila |
 |-------------------|:-----:|:-----:|:-------:|:------:|
 | **Tiago**         |   —   |       |         |        |
-| **Sofia**         |       |   —   |         |        |
+| **Sofia**         |   😊    |   —   |   😊      |     😒   |
 | **Beneeta**       |   😊  |  😒   |    —    |   😒  |
 | **Camila**        |  ⭐️  |   😒   |   😊    |   —    |
 
@@ -305,7 +305,7 @@ First Version:<br>
 #### **Beginning - 28/04**
 ![sprint2_beginning_scrum_board](images/sprint2_beginning_scrum_board.png)
 #### **End**
-
+![sprint2_end_scrum_board](images/sprint2_end_scrum_board.png)
 #### **Acceptance Test**
 ![sprint2_acceptance_test](images/sprint2_acceptance_test.png)
 
@@ -347,7 +347,7 @@ First Version:<br>
 | Rater ↓ / Rated → | Tiago | Sofia | Beneeta | Camila |
 |-------------------|:-----:|:-----:|:-------:|:------:|
 | **Tiago**         |   —   |       |         |        |
-| **Sofia**         |       |   —   |         |        |
+| **Sofia**         |   😊    |   —   |   😊      |    😒    |
 | **Beneeta**       |  😊  |   😊  |    —    |   🤔  |
 | **Camila**        |  ⭐️  |   😊  |   😊   |   —    |
 <br>

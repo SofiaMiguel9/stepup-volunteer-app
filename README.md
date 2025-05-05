@@ -293,6 +293,7 @@ First Version:<br>
 - Balancing team social dynamics with focused, efficient development. <br>
 - Determining whether a logout option is necessary for our mobile app.<br>
 
+<!--
 **Happiness Meter:**<br>
 | Rater ↓ / Rated → | Tiago | Sofia | Beneeta | Camila |
 |-------------------|:-----:|:-----:|:-------:|:------:|
@@ -342,7 +343,7 @@ First Version:<br>
 - How to balance friendly team interactions with focused, efficient work. <br>
 - How to build reliable tests for a Flutter app that integrates with Firestore. <br>
 - How to cleanly separate business logic from UI code for better maintainability. <br>
-
+<!--
 **Happiness Meter:**<br>
 | Rater ↓ / Rated → | Tiago | Sofia | Beneeta | Camila |
 |-------------------|:-----:|:-----:|:-------:|:------:|
@@ -351,14 +352,15 @@ First Version:<br>
 | **Beneeta**       |  😊  |   😊  |    —    |   🤔  |
 | **Camila**        |  ⭐️  |   😊  |   😊   |   —    |
 <br>
+-->
 **Happiness Meter:**<br>
 ![Happiness_meter](images/Happiness_meter.png)
 
 
 ### Sprint 3
-
+<!--
 ### Sprint 4
-
+-->
 ### Final Release
 
 

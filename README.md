@@ -351,6 +351,8 @@ First Version:<br>
 | **Beneeta**       |  😊  |   😊  |    —    |   🤔  |
 | **Camila**        |  ⭐️  |   😊  |   😊   |   —    |
 <br>
+**Happiness Meter:**<br>
+![Happiness_meter](images/Happiness_meter.png)
 
 
 ### Sprint 3

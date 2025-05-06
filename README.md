@@ -292,7 +292,6 @@ First Version:<br>
 - Establishing robust testing strategies for Flutter and Firestore integration. <br>
 - Balancing team social dynamics with focused, efficient development. <br>
 - Determining whether a logout option is necessary for our mobile app.<br>
-
 <!--
 **Happiness Meter:**<br>
 | Rater ↓ / Rated → | Tiago | Sofia | Beneeta | Camila |
@@ -301,7 +300,7 @@ First Version:<br>
 | **Sofia**         |   😊    |   —   |   😊      |     😒   |
 | **Beneeta**       |   😊  |  😒   |    —    |   😒  |
 | **Camila**        |  ⭐️  |   😒   |   😊    |   —    |
-
+-->
 ### Sprint 2
 #### **Beginning - 28/04**
 ![sprint2_beginning_scrum_board](images/sprint2_beginning_scrum_board.png)
@@ -358,9 +357,9 @@ First Version:<br>
 
 
 ### Sprint 3
-<!--
+
 ### Sprint 4
--->
+
 ### Final Release
 
 

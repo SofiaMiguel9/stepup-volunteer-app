@@ -71,12 +71,12 @@ class _SetUpVolunteerWidgetState extends State<SetUpVolunteerWidget> {
         key: scaffoldKey,
         backgroundColor: FlutterFlowTheme.of(context).primaryBackground,
         appBar: PreferredSize(
-          preferredSize: Size.fromHeight(50.0),
+          preferredSize: const Size.fromHeight(50.0),
           child: AppBar(
-            backgroundColor: Color(0xFF2B72B4),
+            backgroundColor: const Color(0xFF2B72B4),
             automaticallyImplyLeading: true,
             leading: Padding(
-              padding: EdgeInsetsDirectional.fromSTEB(5.0, 0.0, 0.0, 0.0),
+              padding: const EdgeInsetsDirectional.fromSTEB(5.0, 0.0, 0.0, 0.0),
               child: InkWell(
                 splashColor: Colors.transparent,
                 focusColor: Colors.transparent,
@@ -122,7 +122,7 @@ class _SetUpVolunteerWidgetState extends State<SetUpVolunteerWidget> {
                         FlutterFlowTheme.of(context).bodyMedium.fontStyle,
                   ),
             ),
-            actions: [],
+            actions: const [],
             centerTitle: true,
             elevation: 0.0,
           ),
@@ -130,7 +130,7 @@ class _SetUpVolunteerWidgetState extends State<SetUpVolunteerWidget> {
         body: SafeArea(
           top: true,
           child: Align(
-            alignment: AlignmentDirectional(0.0, 0.0),
+            alignment: const AlignmentDirectional(0.0, 0.0),
             child: SingleChildScrollView(
               child: Column(
                 mainAxisSize: MainAxisSize.max,
@@ -138,10 +138,10 @@ class _SetUpVolunteerWidgetState extends State<SetUpVolunteerWidget> {
                 crossAxisAlignment: CrossAxisAlignment.center,
                 children: [
                   Align(
-                    alignment: AlignmentDirectional(-1.0, -1.0),
+                    alignment: const AlignmentDirectional(-1.0, -1.0),
                     child: Padding(
                       padding:
-                          EdgeInsetsDirectional.fromSTEB(50.0, 20.0, 0.0, 10.0),
+                          const EdgeInsetsDirectional.fromSTEB(50.0, 20.0, 0.0, 10.0),
                       child: Text(
                         'Name',
                         style: FlutterFlowTheme.of(context).bodyMedium.override(
@@ -163,8 +163,8 @@ class _SetUpVolunteerWidgetState extends State<SetUpVolunteerWidget> {
                   ),
                   Padding(
                     padding:
-                        EdgeInsetsDirectional.fromSTEB(0.0, 0.0, 0.0, 15.0),
-                    child: Container(
+                        const EdgeInsetsDirectional.fromSTEB(0.0, 0.0, 0.0, 15.0),
+                    child: SizedBox(
                       width: 300.0,
                       child: TextFormField(
                         controller: _model.nameTextController,
@@ -210,14 +210,14 @@ class _SetUpVolunteerWidgetState extends State<SetUpVolunteerWidget> {
                                         .fontStyle,
                                   ),
                           enabledBorder: OutlineInputBorder(
-                            borderSide: BorderSide(
+                            borderSide: const BorderSide(
                               color: Color(0x00000000),
                               width: 1.0,
                             ),
                             borderRadius: BorderRadius.circular(8.0),
                           ),
                           focusedBorder: OutlineInputBorder(
-                            borderSide: BorderSide(
+                            borderSide: const BorderSide(
                               color: Color(0x00000000),
                               width: 1.0,
                             ),
@@ -266,10 +266,10 @@ class _SetUpVolunteerWidgetState extends State<SetUpVolunteerWidget> {
                     ),
                   ),
                   Align(
-                    alignment: AlignmentDirectional(-1.0, -1.0),
+                    alignment: const AlignmentDirectional(-1.0, -1.0),
                     child: Padding(
                       padding:
-                          EdgeInsetsDirectional.fromSTEB(50.0, 0.0, 0.0, 10.0),
+                          const EdgeInsetsDirectional.fromSTEB(50.0, 0.0, 0.0, 10.0),
                       child: Text(
                         'Email',
                         style: FlutterFlowTheme.of(context).bodyMedium.override(
@@ -291,8 +291,8 @@ class _SetUpVolunteerWidgetState extends State<SetUpVolunteerWidget> {
                   ),
                   Padding(
                     padding:
-                        EdgeInsetsDirectional.fromSTEB(0.0, 0.0, 0.0, 15.0),
-                    child: Container(
+                        const EdgeInsetsDirectional.fromSTEB(0.0, 0.0, 0.0, 15.0),
+                    child: SizedBox(
                       width: 300.0,
                       child: TextFormField(
                         controller: _model.emailTextController,
@@ -338,14 +338,14 @@ class _SetUpVolunteerWidgetState extends State<SetUpVolunteerWidget> {
                                         .fontStyle,
                                   ),
                           enabledBorder: OutlineInputBorder(
-                            borderSide: BorderSide(
+                            borderSide: const BorderSide(
                               color: Color(0x00000000),
                               width: 1.0,
                             ),
                             borderRadius: BorderRadius.circular(8.0),
                           ),
                           focusedBorder: OutlineInputBorder(
-                            borderSide: BorderSide(
+                            borderSide: const BorderSide(
                               color: Color(0x00000000),
                               width: 1.0,
                             ),
@@ -394,10 +394,10 @@ class _SetUpVolunteerWidgetState extends State<SetUpVolunteerWidget> {
                     ),
                   ),
                   Align(
-                    alignment: AlignmentDirectional(-1.0, -1.0),
+                    alignment: const AlignmentDirectional(-1.0, -1.0),
                     child: Padding(
                       padding:
-                          EdgeInsetsDirectional.fromSTEB(50.0, 0.0, 0.0, 10.0),
+                          const EdgeInsetsDirectional.fromSTEB(50.0, 0.0, 0.0, 10.0),
                       child: Text(
                         'Phone Number',
                         style: FlutterFlowTheme.of(context).bodyMedium.override(
@@ -419,8 +419,8 @@ class _SetUpVolunteerWidgetState extends State<SetUpVolunteerWidget> {
                   ),
                   Padding(
                     padding:
-                        EdgeInsetsDirectional.fromSTEB(0.0, 0.0, 0.0, 15.0),
-                    child: Container(
+                        const EdgeInsetsDirectional.fromSTEB(0.0, 0.0, 0.0, 15.0),
+                    child: SizedBox(
                       width: 300.0,
                       child: TextFormField(
                         controller: _model.numberTextController,
@@ -467,14 +467,14 @@ class _SetUpVolunteerWidgetState extends State<SetUpVolunteerWidget> {
                                         .fontStyle,
                                   ),
                           enabledBorder: OutlineInputBorder(
-                            borderSide: BorderSide(
+                            borderSide: const BorderSide(
                               color: Color(0x00000000),
                               width: 1.0,
                             ),
                             borderRadius: BorderRadius.circular(8.0),
                           ),
                           focusedBorder: OutlineInputBorder(
-                            borderSide: BorderSide(
+                            borderSide: const BorderSide(
                               color: Color(0x00000000),
                               width: 1.0,
                             ),
@@ -523,10 +523,10 @@ class _SetUpVolunteerWidgetState extends State<SetUpVolunteerWidget> {
                     ),
                   ),
                   Align(
-                    alignment: AlignmentDirectional(-1.0, -1.0),
+                    alignment: const AlignmentDirectional(-1.0, -1.0),
                     child: Padding(
                       padding:
-                          EdgeInsetsDirectional.fromSTEB(50.0, 0.0, 0.0, 10.0),
+                          const EdgeInsetsDirectional.fromSTEB(50.0, 0.0, 0.0, 10.0),
                       child: Text(
                         'Areas of interest',
                         style: FlutterFlowTheme.of(context).bodyMedium.override(
@@ -548,11 +548,11 @@ class _SetUpVolunteerWidgetState extends State<SetUpVolunteerWidget> {
                   ),
                   Padding(
                     padding:
-                        EdgeInsetsDirectional.fromSTEB(0.0, 0.0, 0.0, 15.0),
+                        const EdgeInsetsDirectional.fromSTEB(0.0, 0.0, 0.0, 15.0),
                     child: FlutterFlowDropDown<String>(
                       controller: _model.dropDownValueController ??=
                           FormFieldController<String>(null),
-                      options: [
+                      options: const [
                         'Healthcare and Elderly Care',
                         'Education and Youth Support',
                         'Community Services and Welfare',
@@ -591,7 +591,7 @@ class _SetUpVolunteerWidgetState extends State<SetUpVolunteerWidget> {
                       borderWidth: 0.0,
                       borderRadius: 8.0,
                       margin:
-                          EdgeInsetsDirectional.fromSTEB(12.0, 0.0, 12.0, 0.0),
+                          const EdgeInsetsDirectional.fromSTEB(12.0, 0.0, 12.0, 0.0),
                       hidesUnderline: true,
                       isOverButton: false,
                       isSearchable: false,
@@ -599,10 +599,10 @@ class _SetUpVolunteerWidgetState extends State<SetUpVolunteerWidget> {
                     ),
                   ),
                   Align(
-                    alignment: AlignmentDirectional(-1.0, -1.0),
+                    alignment: const AlignmentDirectional(-1.0, -1.0),
                     child: Padding(
                       padding:
-                          EdgeInsetsDirectional.fromSTEB(50.0, 0.0, 0.0, 10.0),
+                          const EdgeInsetsDirectional.fromSTEB(50.0, 0.0, 0.0, 10.0),
                       child: Text(
                         'Address',
                         style: FlutterFlowTheme.of(context).bodyMedium.override(
@@ -624,8 +624,8 @@ class _SetUpVolunteerWidgetState extends State<SetUpVolunteerWidget> {
                   ),
                   Padding(
                     padding:
-                        EdgeInsetsDirectional.fromSTEB(0.0, 0.0, 0.0, 15.0),
-                    child: Container(
+                        const EdgeInsetsDirectional.fromSTEB(0.0, 0.0, 0.0, 15.0),
+                    child: SizedBox(
                       width: 300.0,
                       child: TextFormField(
                         controller: _model.adressTextController,
@@ -671,14 +671,14 @@ class _SetUpVolunteerWidgetState extends State<SetUpVolunteerWidget> {
                                         .fontStyle,
                                   ),
                           enabledBorder: OutlineInputBorder(
-                            borderSide: BorderSide(
+                            borderSide: const BorderSide(
                               color: Color(0x00000000),
                               width: 1.0,
                             ),
                             borderRadius: BorderRadius.circular(8.0),
                           ),
                           focusedBorder: OutlineInputBorder(
-                            borderSide: BorderSide(
+                            borderSide: const BorderSide(
                               color: Color(0x00000000),
                               width: 1.0,
                             ),
@@ -726,10 +726,10 @@ class _SetUpVolunteerWidgetState extends State<SetUpVolunteerWidget> {
                     ),
                   ),
                   Align(
-                    alignment: AlignmentDirectional(-1.0, -1.0),
+                    alignment: const AlignmentDirectional(-1.0, -1.0),
                     child: Padding(
                       padding:
-                          EdgeInsetsDirectional.fromSTEB(50.0, 0.0, 0.0, 10.0),
+                          const EdgeInsetsDirectional.fromSTEB(50.0, 0.0, 0.0, 10.0),
                       child: Text(
                         'Password',
                         style: FlutterFlowTheme.of(context).bodyMedium.override(
@@ -751,8 +751,8 @@ class _SetUpVolunteerWidgetState extends State<SetUpVolunteerWidget> {
                   ),
                   Padding(
                     padding:
-                        EdgeInsetsDirectional.fromSTEB(0.0, 0.0, 0.0, 15.0),
-                    child: Container(
+                        const EdgeInsetsDirectional.fromSTEB(0.0, 0.0, 0.0, 15.0),
+                    child: SizedBox(
                       width: 300.0,
                       child: TextFormField(
                         controller: _model.passwordTextController,
@@ -798,14 +798,14 @@ class _SetUpVolunteerWidgetState extends State<SetUpVolunteerWidget> {
                                         .fontStyle,
                                   ),
                           enabledBorder: OutlineInputBorder(
-                            borderSide: BorderSide(
+                            borderSide: const BorderSide(
                               color: Color(0x00000000),
                               width: 1.0,
                             ),
                             borderRadius: BorderRadius.circular(8.0),
                           ),
                           focusedBorder: OutlineInputBorder(
-                            borderSide: BorderSide(
+                            borderSide: const BorderSide(
                               color: Color(0x00000000),
                               width: 1.0,
                             ),
@@ -866,10 +866,10 @@ class _SetUpVolunteerWidgetState extends State<SetUpVolunteerWidget> {
                     ),
                   ),
                   Align(
-                    alignment: AlignmentDirectional(-1.0, -1.0),
+                    alignment: const AlignmentDirectional(-1.0, -1.0),
                     child: Padding(
                       padding:
-                          EdgeInsetsDirectional.fromSTEB(50.0, 0.0, 0.0, 10.0),
+                          const EdgeInsetsDirectional.fromSTEB(50.0, 0.0, 0.0, 10.0),
                       child: Text(
                         'Confirm Password',
                         style: FlutterFlowTheme.of(context).bodyMedium.override(
@@ -891,8 +891,8 @@ class _SetUpVolunteerWidgetState extends State<SetUpVolunteerWidget> {
                   ),
                   Padding(
                     padding:
-                        EdgeInsetsDirectional.fromSTEB(0.0, 0.0, 0.0, 20.0),
-                    child: Container(
+                        const EdgeInsetsDirectional.fromSTEB(0.0, 0.0, 0.0, 20.0),
+                    child: SizedBox(
                       width: 300.0,
                       child: TextFormField(
                         controller: _model.confirmPasswordTextController,
@@ -938,14 +938,14 @@ class _SetUpVolunteerWidgetState extends State<SetUpVolunteerWidget> {
                                         .fontStyle,
                                   ),
                           enabledBorder: OutlineInputBorder(
-                            borderSide: BorderSide(
+                            borderSide: const BorderSide(
                               color: Color(0x00000000),
                               width: 1.0,
                             ),
                             borderRadius: BorderRadius.circular(8.0),
                           ),
                           focusedBorder: OutlineInputBorder(
-                            borderSide: BorderSide(
+                            borderSide: const BorderSide(
                               color: Color(0x00000000),
                               width: 1.0,
                             ),
@@ -1012,7 +1012,7 @@ class _SetUpVolunteerWidgetState extends State<SetUpVolunteerWidget> {
                       if (_model.passwordTextController.text !=
                           _model.confirmPasswordTextController.text) {
                         ScaffoldMessenger.of(context).showSnackBar(
-                          SnackBar(
+                          const SnackBar(
                             content: Text(
                               'Passwords don\'t match!',
                             ),
@@ -1046,10 +1046,10 @@ class _SetUpVolunteerWidgetState extends State<SetUpVolunteerWidget> {
                       width: 350.0,
                       height: 40.0,
                       padding:
-                          EdgeInsetsDirectional.fromSTEB(16.0, 0.0, 16.0, 0.0),
+                          const EdgeInsetsDirectional.fromSTEB(16.0, 0.0, 16.0, 0.0),
                       iconPadding:
-                          EdgeInsetsDirectional.fromSTEB(0.0, 0.0, 0.0, 0.0),
-                      color: Color(0xFF2B72B4),
+                          const EdgeInsetsDirectional.fromSTEB(0.0, 0.0, 0.0, 0.0),
+                      color: const Color(0xFF2B72B4),
                       textStyle:
                           FlutterFlowTheme.of(context).titleSmall.override(
                                 font: GoogleFonts.interTight(
@@ -1079,7 +1079,7 @@ class _SetUpVolunteerWidgetState extends State<SetUpVolunteerWidget> {
                     crossAxisAlignment: CrossAxisAlignment.center,
                     children: [
                       Align(
-                        alignment: AlignmentDirectional(0.0, 0.0),
+                        alignment: const AlignmentDirectional(0.0, 0.0),
                         child: Text(
                           'Already have account?',
                           style:
@@ -1106,11 +1106,11 @@ class _SetUpVolunteerWidgetState extends State<SetUpVolunteerWidget> {
                         text: 'Sign in',
                         options: FFButtonOptions(
                           height: 40.0,
-                          padding: EdgeInsetsDirectional.fromSTEB(
+                          padding: const EdgeInsetsDirectional.fromSTEB(
                               16.0, 0.0, 16.0, 0.0),
-                          iconPadding: EdgeInsetsDirectional.fromSTEB(
+                          iconPadding: const EdgeInsetsDirectional.fromSTEB(
                               0.0, 0.0, 0.0, 0.0),
-                          color: Color(0xFFF1F4F8),
+                          color: const Color(0xFFF1F4F8),
                           textStyle:
                               FlutterFlowTheme.of(context).titleSmall.override(
                                     font: GoogleFonts.interTight(
@@ -1119,7 +1119,7 @@ class _SetUpVolunteerWidgetState extends State<SetUpVolunteerWidget> {
                                           .titleSmall
                                           .fontStyle,
                                     ),
-                                    color: Color(0xFF2B72B4),
+                                    color: const Color(0xFF2B72B4),
                                     letterSpacing: 0.0,
                                     fontWeight: FontWeight.w500,
                                     fontStyle: FlutterFlowTheme.of(context)

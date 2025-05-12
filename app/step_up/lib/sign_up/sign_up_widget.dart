@@ -55,10 +55,10 @@ class _SignUpWidgetState extends State<SignUpWidget> {
             crossAxisAlignment: CrossAxisAlignment.center,
             children: [
               Align(
-                alignment: AlignmentDirectional(-1.0, -1.0),
+                alignment: const AlignmentDirectional(-1.0, -1.0),
                 child: Padding(
                   padding:
-                      EdgeInsetsDirectional.fromSTEB(20.0, 80.0, 0.0, 20.0),
+                      const EdgeInsetsDirectional.fromSTEB(20.0, 80.0, 0.0, 20.0),
                   child: Text(
                     'Get Started',
                     textAlign: TextAlign.start,
@@ -79,7 +79,7 @@ class _SignUpWidgetState extends State<SignUpWidget> {
                 ),
               ),
               Padding(
-                padding: EdgeInsetsDirectional.fromSTEB(20.0, 0.0, 0.0, 0.0),
+                padding: const EdgeInsetsDirectional.fromSTEB(20.0, 0.0, 0.0, 0.0),
                 child: Text(
                   'Are you joining as a volunteer or an orgarnization?',
                   textAlign: TextAlign.start,
@@ -98,9 +98,9 @@ class _SignUpWidgetState extends State<SignUpWidget> {
                 ),
               ),
               Align(
-                alignment: AlignmentDirectional(-1.0, 0.0),
+                alignment: const AlignmentDirectional(-1.0, 0.0),
                 child: Padding(
-                  padding: EdgeInsetsDirectional.fromSTEB(20.0, 0.0, 0.0, 0.0),
+                  padding: const EdgeInsetsDirectional.fromSTEB(20.0, 0.0, 0.0, 0.0),
                   child: Text(
                     'Learn more',
                     style: FlutterFlowTheme.of(context).bodyMedium.override(
@@ -120,12 +120,12 @@ class _SignUpWidgetState extends State<SignUpWidget> {
                   ),
                 ),
               ),
-              Container(
+              SizedBox(
                 height: 400.0,
                 child: Stack(
                   children: [
                     Align(
-                      alignment: AlignmentDirectional(1.38, -0.86),
+                      alignment: const AlignmentDirectional(1.38, -0.86),
                       child: InkWell(
                         splashColor: Colors.transparent,
                         focusColor: Colors.transparent,
@@ -138,7 +138,7 @@ class _SignUpWidgetState extends State<SignUpWidget> {
                           width: 240.0,
                           height: 240.0,
                           decoration: BoxDecoration(
-                            color: Color(0xFF2B72B4),
+                            color: const Color(0xFF2B72B4),
                             image: DecorationImage(
                               fit: BoxFit.cover,
                               image: Image.network(
@@ -178,7 +178,7 @@ class _SignUpWidgetState extends State<SignUpWidget> {
                       ),
                     ),
                     Align(
-                      alignment: AlignmentDirectional(-0.94, 0.98),
+                      alignment: const AlignmentDirectional(-0.94, 0.98),
                       child: InkWell(
                         splashColor: Colors.transparent,
                         focusColor: Colors.transparent,
@@ -191,7 +191,7 @@ class _SignUpWidgetState extends State<SignUpWidget> {
                           width: 240.0,
                           height: 240.0,
                           decoration: BoxDecoration(
-                            color: Color(0xFF2B72B4),
+                            color: const Color(0xFF2B72B4),
                             image: DecorationImage(
                               fit: BoxFit.cover,
                               image: Image.network(

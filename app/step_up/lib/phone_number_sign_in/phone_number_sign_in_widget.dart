@@ -71,7 +71,7 @@ class _PhoneNumberSignInWidgetState extends State<PhoneNumberSignInWidget> {
                 ),
               ),
               Padding(
-                padding: EdgeInsetsDirectional.fromSTEB(0.0, 35.0, 200.0, 50.0),
+                padding: const EdgeInsetsDirectional.fromSTEB(0.0, 35.0, 200.0, 50.0),
                 child: Text(
                   'KindForce',
                   style: FlutterFlowTheme.of(context).bodyMedium.override(
@@ -89,9 +89,9 @@ class _PhoneNumberSignInWidgetState extends State<PhoneNumberSignInWidget> {
                 ),
               ),
               Align(
-                alignment: AlignmentDirectional(-1.0, -1.0),
+                alignment: const AlignmentDirectional(-1.0, -1.0),
                 child: Padding(
-                  padding: EdgeInsetsDirectional.fromSTEB(50.0, 0.0, 0.0, 10.0),
+                  padding: const EdgeInsetsDirectional.fromSTEB(50.0, 0.0, 0.0, 10.0),
                   child: Text(
                     'Phone Number',
                     style: FlutterFlowTheme.of(context).bodyMedium.override(
@@ -111,8 +111,8 @@ class _PhoneNumberSignInWidgetState extends State<PhoneNumberSignInWidget> {
                 ),
               ),
               Padding(
-                padding: EdgeInsetsDirectional.fromSTEB(0.0, 0.0, 0.0, 50.0),
-                child: Container(
+                padding: const EdgeInsetsDirectional.fromSTEB(0.0, 0.0, 0.0, 50.0),
+                child: SizedBox(
                   width: 300.0,
                   child: TextFormField(
                     controller: _model.textController,
@@ -159,14 +159,14 @@ class _PhoneNumberSignInWidgetState extends State<PhoneNumberSignInWidget> {
                                     .fontStyle,
                               ),
                       enabledBorder: OutlineInputBorder(
-                        borderSide: BorderSide(
+                        borderSide: const BorderSide(
                           color: Color(0x00000000),
                           width: 1.0,
                         ),
                         borderRadius: BorderRadius.circular(8.0),
                       ),
                       focusedBorder: OutlineInputBorder(
-                        borderSide: BorderSide(
+                        borderSide: const BorderSide(
                           color: Color(0x00000000),
                           width: 1.0,
                         ),
@@ -215,11 +215,10 @@ class _PhoneNumberSignInWidgetState extends State<PhoneNumberSignInWidget> {
               FFButtonWidget(
                 onPressed: () async {
                   final phoneNumberVal = _model.textController.text;
-                  if (phoneNumberVal == null ||
-                      phoneNumberVal.isEmpty ||
+                  if (phoneNumberVal.isEmpty ||
                       !phoneNumberVal.startsWith('+')) {
                     ScaffoldMessenger.of(context).showSnackBar(
-                      SnackBar(
+                      const SnackBar(
                         content: Text(
                             'Phone Number is required and has to start with +.'),
                       ),
@@ -242,10 +241,10 @@ class _PhoneNumberSignInWidgetState extends State<PhoneNumberSignInWidget> {
                 options: FFButtonOptions(
                   width: 350.0,
                   height: 40.0,
-                  padding: EdgeInsetsDirectional.fromSTEB(16.0, 0.0, 16.0, 0.0),
+                  padding: const EdgeInsetsDirectional.fromSTEB(16.0, 0.0, 16.0, 0.0),
                   iconPadding:
-                      EdgeInsetsDirectional.fromSTEB(0.0, 0.0, 0.0, 0.0),
-                  color: Color(0xFF2B72B4),
+                      const EdgeInsetsDirectional.fromSTEB(0.0, 0.0, 0.0, 0.0),
+                  color: const Color(0xFF2B72B4),
                   textStyle: FlutterFlowTheme.of(context).titleSmall.override(
                         font: GoogleFonts.interTight(
                           fontWeight: FlutterFlowTheme.of(context)
@@ -266,7 +265,7 @@ class _PhoneNumberSignInWidgetState extends State<PhoneNumberSignInWidget> {
                 ),
               ),
               Padding(
-                padding: EdgeInsetsDirectional.fromSTEB(0.0, 10.0, 0.0, 10.0),
+                padding: const EdgeInsetsDirectional.fromSTEB(0.0, 10.0, 0.0, 10.0),
                 child: Row(
                   mainAxisSize: MainAxisSize.max,
                   mainAxisAlignment: MainAxisAlignment.center,
@@ -274,14 +273,14 @@ class _PhoneNumberSignInWidgetState extends State<PhoneNumberSignInWidget> {
                     Container(
                       width: 140.0,
                       height: 2.0,
-                      decoration: BoxDecoration(
+                      decoration: const BoxDecoration(
                         color: Color(0xFFCCCCCC),
                       ),
                     ),
                     Align(
-                      alignment: AlignmentDirectional(-1.0, -1.0),
+                      alignment: const AlignmentDirectional(-1.0, -1.0),
                       child: Padding(
-                        padding: EdgeInsetsDirectional.fromSTEB(
+                        padding: const EdgeInsetsDirectional.fromSTEB(
                             10.0, 0.0, 10.0, 0.0),
                         child: Text(
                           'Or',
@@ -293,7 +292,7 @@ class _PhoneNumberSignInWidgetState extends State<PhoneNumberSignInWidget> {
                                           .bodyMedium
                                           .fontStyle,
                                     ),
-                                    color: Color(0xFFCCCCCC),
+                                    color: const Color(0xFFCCCCCC),
                                     fontSize: 18.0,
                                     letterSpacing: 0.0,
                                     fontWeight: FontWeight.w500,
@@ -307,7 +306,7 @@ class _PhoneNumberSignInWidgetState extends State<PhoneNumberSignInWidget> {
                     Container(
                       width: 140.0,
                       height: 2.0,
-                      decoration: BoxDecoration(
+                      decoration: const BoxDecoration(
                         color: Color(0xFFCCCCCC),
                       ),
                     ),
@@ -322,9 +321,9 @@ class _PhoneNumberSignInWidgetState extends State<PhoneNumberSignInWidget> {
                 options: FFButtonOptions(
                   width: 350.0,
                   height: 40.0,
-                  padding: EdgeInsetsDirectional.fromSTEB(16.0, 0.0, 16.0, 0.0),
+                  padding: const EdgeInsetsDirectional.fromSTEB(16.0, 0.0, 16.0, 0.0),
                   iconPadding:
-                      EdgeInsetsDirectional.fromSTEB(0.0, 0.0, 0.0, 0.0),
+                      const EdgeInsetsDirectional.fromSTEB(0.0, 0.0, 0.0, 0.0),
                   color: FlutterFlowTheme.of(context).primaryText,
                   textStyle: FlutterFlowTheme.of(context).titleSmall.override(
                         font: GoogleFonts.interTight(

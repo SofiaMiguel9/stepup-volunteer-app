@@ -3,7 +3,6 @@ import 'package:flutter/material.dart';
 import '/flutter_flow/flutter_flow_theme.dart';
 import '/flutter_flow/flutter_flow_widgets.dart';
 import '/flutter_flow/flutter_flow_util.dart';
-import '/pages/landing_page_organization/landing_page_organization_widget.dart';
 
 export 'initial_model.dart';
 

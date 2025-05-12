@@ -60,9 +60,9 @@ class _SMSCodeVerificationWidgetState extends State<SMSCodeVerificationWidget> {
             mainAxisAlignment: MainAxisAlignment.start,
             children: [
               Align(
-                alignment: AlignmentDirectional(-1.0, -1.0),
+                alignment: const AlignmentDirectional(-1.0, -1.0),
                 child: Padding(
-                  padding: EdgeInsetsDirectional.fromSTEB(10.0, 30.0, 0.0, 0.0),
+                  padding: const EdgeInsetsDirectional.fromSTEB(10.0, 30.0, 0.0, 0.0),
                   child: FlutterFlowIconButton(
                     borderRadius: 100.0,
                     buttonSize: 40.0,
@@ -83,9 +83,9 @@ class _SMSCodeVerificationWidgetState extends State<SMSCodeVerificationWidget> {
                 color: FlutterFlowTheme.of(context).alternate,
               ),
               Align(
-                alignment: AlignmentDirectional(0.0, -1.0),
+                alignment: const AlignmentDirectional(0.0, -1.0),
                 child: Padding(
-                  padding: EdgeInsetsDirectional.fromSTEB(0.0, 30.0, 0.0, 10.0),
+                  padding: const EdgeInsetsDirectional.fromSTEB(0.0, 30.0, 0.0, 10.0),
                   child: Text(
                     'Verification Code',
                     style: FlutterFlowTheme.of(context).bodyMedium.override(
@@ -105,7 +105,7 @@ class _SMSCodeVerificationWidgetState extends State<SMSCodeVerificationWidget> {
                 ),
               ),
               Padding(
-                padding: EdgeInsetsDirectional.fromSTEB(0.0, 0.0, 0.0, 10.0),
+                padding: const EdgeInsetsDirectional.fromSTEB(0.0, 0.0, 0.0, 10.0),
                 child: Text(
                   'We sent you a text message',
                   style: FlutterFlowTheme.of(context).bodyMedium.override(
@@ -126,8 +126,8 @@ class _SMSCodeVerificationWidgetState extends State<SMSCodeVerificationWidget> {
                 ),
               ),
               Padding(
-                padding: EdgeInsetsDirectional.fromSTEB(0.0, 0.0, 0.0, 25.0),
-                child: Container(
+                padding: const EdgeInsetsDirectional.fromSTEB(0.0, 0.0, 0.0, 25.0),
+                child: SizedBox(
                   width: 300.0,
                   child: TextFormField(
                     controller: _model.textController,
@@ -173,14 +173,14 @@ class _SMSCodeVerificationWidgetState extends State<SMSCodeVerificationWidget> {
                                     .fontStyle,
                               ),
                       enabledBorder: OutlineInputBorder(
-                        borderSide: BorderSide(
+                        borderSide: const BorderSide(
                           color: Color(0x00000000),
                           width: 1.0,
                         ),
                         borderRadius: BorderRadius.circular(8.0),
                       ),
                       focusedBorder: OutlineInputBorder(
-                        borderSide: BorderSide(
+                        borderSide: const BorderSide(
                           color: Color(0x00000000),
                           width: 1.0,
                         ),
@@ -230,9 +230,9 @@ class _SMSCodeVerificationWidgetState extends State<SMSCodeVerificationWidget> {
                 onPressed: () async {
                   GoRouter.of(context).prepareAuthEvent();
                   final smsCodeVal = _model.textController.text;
-                  if (smsCodeVal == null || smsCodeVal.isEmpty) {
+                  if (smsCodeVal.isEmpty) {
                     ScaffoldMessenger.of(context).showSnackBar(
-                      SnackBar(
+                      const SnackBar(
                         content: Text('Enter SMS verification code.'),
                       ),
                     );
@@ -252,10 +252,10 @@ class _SMSCodeVerificationWidgetState extends State<SMSCodeVerificationWidget> {
                 options: FFButtonOptions(
                   width: 350.0,
                   height: 40.0,
-                  padding: EdgeInsetsDirectional.fromSTEB(16.0, 0.0, 16.0, 0.0),
+                  padding: const EdgeInsetsDirectional.fromSTEB(16.0, 0.0, 16.0, 0.0),
                   iconPadding:
-                      EdgeInsetsDirectional.fromSTEB(0.0, 0.0, 0.0, 0.0),
-                  color: Color(0xFF2B72B4),
+                      const EdgeInsetsDirectional.fromSTEB(0.0, 0.0, 0.0, 0.0),
+                  color: const Color(0xFF2B72B4),
                   textStyle: FlutterFlowTheme.of(context).titleSmall.override(
                         font: GoogleFonts.interTight(
                           fontWeight: FlutterFlowTheme.of(context)

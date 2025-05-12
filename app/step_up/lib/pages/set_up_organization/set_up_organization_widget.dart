@@ -70,12 +70,12 @@ class _SetUpOrganizationWidgetState extends State<SetUpOrganizationWidget> {
         key: scaffoldKey,
         backgroundColor: FlutterFlowTheme.of(context).primaryBackground,
         appBar: PreferredSize(
-          preferredSize: Size.fromHeight(50.0),
+          preferredSize: const Size.fromHeight(50.0),
           child: AppBar(
-            backgroundColor: Color(0xFF2B72B4),
+            backgroundColor: const Color(0xFF2B72B4),
             automaticallyImplyLeading: true,
             leading: Padding(
-              padding: EdgeInsetsDirectional.fromSTEB(5.0, 0.0, 0.0, 0.0),
+              padding: const EdgeInsetsDirectional.fromSTEB(5.0, 0.0, 0.0, 0.0),
               child: InkWell(
                 splashColor: Colors.transparent,
                 focusColor: Colors.transparent,
@@ -121,7 +121,7 @@ class _SetUpOrganizationWidgetState extends State<SetUpOrganizationWidget> {
                         FlutterFlowTheme.of(context).bodyMedium.fontStyle,
                   ),
             ),
-            actions: [],
+            actions: const [],
             centerTitle: true,
             elevation: 0.0,
           ),
@@ -129,7 +129,7 @@ class _SetUpOrganizationWidgetState extends State<SetUpOrganizationWidget> {
         body: SafeArea(
           top: true,
           child: Align(
-            alignment: AlignmentDirectional(0.0, 0.0),
+            alignment: const AlignmentDirectional(0.0, 0.0),
             child: SingleChildScrollView(
               child: Column(
                 mainAxisSize: MainAxisSize.max,
@@ -137,10 +137,10 @@ class _SetUpOrganizationWidgetState extends State<SetUpOrganizationWidget> {
                 crossAxisAlignment: CrossAxisAlignment.center,
                 children: [
                   Align(
-                    alignment: AlignmentDirectional(-1.0, -1.0),
+                    alignment: const AlignmentDirectional(-1.0, -1.0),
                     child: Padding(
                       padding:
-                          EdgeInsetsDirectional.fromSTEB(50.0, 20.0, 0.0, 10.0),
+                          const EdgeInsetsDirectional.fromSTEB(50.0, 20.0, 0.0, 10.0),
                       child: Text(
                         'Name',
                         style: FlutterFlowTheme.of(context).bodyMedium.override(
@@ -162,8 +162,8 @@ class _SetUpOrganizationWidgetState extends State<SetUpOrganizationWidget> {
                   ),
                   Padding(
                     padding:
-                        EdgeInsetsDirectional.fromSTEB(0.0, 0.0, 0.0, 15.0),
-                    child: Container(
+                        const EdgeInsetsDirectional.fromSTEB(0.0, 0.0, 0.0, 15.0),
+                    child: SizedBox(
                       width: 300.0,
                       child: TextFormField(
                         controller: _model.name2TextController,
@@ -209,14 +209,14 @@ class _SetUpOrganizationWidgetState extends State<SetUpOrganizationWidget> {
                                         .fontStyle,
                                   ),
                           enabledBorder: OutlineInputBorder(
-                            borderSide: BorderSide(
+                            borderSide: const BorderSide(
                               color: Color(0x00000000),
                               width: 1.0,
                             ),
                             borderRadius: BorderRadius.circular(8.0),
                           ),
                           focusedBorder: OutlineInputBorder(
-                            borderSide: BorderSide(
+                            borderSide: const BorderSide(
                               color: Color(0x00000000),
                               width: 1.0,
                             ),
@@ -265,10 +265,10 @@ class _SetUpOrganizationWidgetState extends State<SetUpOrganizationWidget> {
                     ),
                   ),
                   Align(
-                    alignment: AlignmentDirectional(-1.0, -1.0),
+                    alignment: const AlignmentDirectional(-1.0, -1.0),
                     child: Padding(
                       padding:
-                          EdgeInsetsDirectional.fromSTEB(50.0, 0.0, 0.0, 10.0),
+                          const EdgeInsetsDirectional.fromSTEB(50.0, 0.0, 0.0, 10.0),
                       child: Text(
                         'Email',
                         style: FlutterFlowTheme.of(context).bodyMedium.override(
@@ -290,8 +290,8 @@ class _SetUpOrganizationWidgetState extends State<SetUpOrganizationWidget> {
                   ),
                   Padding(
                     padding:
-                        EdgeInsetsDirectional.fromSTEB(0.0, 0.0, 0.0, 15.0),
-                    child: Container(
+                        const EdgeInsetsDirectional.fromSTEB(0.0, 0.0, 0.0, 15.0),
+                    child: SizedBox(
                       width: 300.0,
                       child: TextFormField(
                         controller: _model.email2TextController,
@@ -337,14 +337,14 @@ class _SetUpOrganizationWidgetState extends State<SetUpOrganizationWidget> {
                                         .fontStyle,
                                   ),
                           enabledBorder: OutlineInputBorder(
-                            borderSide: BorderSide(
+                            borderSide: const BorderSide(
                               color: Color(0x00000000),
                               width: 1.0,
                             ),
                             borderRadius: BorderRadius.circular(8.0),
                           ),
                           focusedBorder: OutlineInputBorder(
-                            borderSide: BorderSide(
+                            borderSide: const BorderSide(
                               color: Color(0x00000000),
                               width: 1.0,
                             ),
@@ -393,10 +393,10 @@ class _SetUpOrganizationWidgetState extends State<SetUpOrganizationWidget> {
                     ),
                   ),
                   Align(
-                    alignment: AlignmentDirectional(-1.0, -1.0),
+                    alignment: const AlignmentDirectional(-1.0, -1.0),
                     child: Padding(
                       padding:
-                          EdgeInsetsDirectional.fromSTEB(50.0, 0.0, 0.0, 10.0),
+                          const EdgeInsetsDirectional.fromSTEB(50.0, 0.0, 0.0, 10.0),
                       child: Text(
                         'Phone Number',
                         style: FlutterFlowTheme.of(context).bodyMedium.override(
@@ -418,8 +418,8 @@ class _SetUpOrganizationWidgetState extends State<SetUpOrganizationWidget> {
                   ),
                   Padding(
                     padding:
-                        EdgeInsetsDirectional.fromSTEB(0.0, 0.0, 0.0, 15.0),
-                    child: Container(
+                        const EdgeInsetsDirectional.fromSTEB(0.0, 0.0, 0.0, 15.0),
+                    child: SizedBox(
                       width: 300.0,
                       child: TextFormField(
                         controller: _model.phoneNumber2TextController,
@@ -466,14 +466,14 @@ class _SetUpOrganizationWidgetState extends State<SetUpOrganizationWidget> {
                                         .fontStyle,
                                   ),
                           enabledBorder: OutlineInputBorder(
-                            borderSide: BorderSide(
+                            borderSide: const BorderSide(
                               color: Color(0x00000000),
                               width: 1.0,
                             ),
                             borderRadius: BorderRadius.circular(8.0),
                           ),
                           focusedBorder: OutlineInputBorder(
-                            borderSide: BorderSide(
+                            borderSide: const BorderSide(
                               color: Color(0x00000000),
                               width: 1.0,
                             ),
@@ -522,10 +522,10 @@ class _SetUpOrganizationWidgetState extends State<SetUpOrganizationWidget> {
                     ),
                   ),
                   Align(
-                    alignment: AlignmentDirectional(-1.0, -1.0),
+                    alignment: const AlignmentDirectional(-1.0, -1.0),
                     child: Padding(
                       padding:
-                          EdgeInsetsDirectional.fromSTEB(50.0, 0.0, 0.0, 10.0),
+                          const EdgeInsetsDirectional.fromSTEB(50.0, 0.0, 0.0, 10.0),
                       child: Text(
                         'Address',
                         style: FlutterFlowTheme.of(context).bodyMedium.override(
@@ -547,8 +547,8 @@ class _SetUpOrganizationWidgetState extends State<SetUpOrganizationWidget> {
                   ),
                   Padding(
                     padding:
-                        EdgeInsetsDirectional.fromSTEB(0.0, 0.0, 0.0, 15.0),
-                    child: Container(
+                        const EdgeInsetsDirectional.fromSTEB(0.0, 0.0, 0.0, 15.0),
+                    child: SizedBox(
                       width: 300.0,
                       child: TextFormField(
                         controller: _model.adress2TextController,
@@ -594,14 +594,14 @@ class _SetUpOrganizationWidgetState extends State<SetUpOrganizationWidget> {
                                         .fontStyle,
                                   ),
                           enabledBorder: OutlineInputBorder(
-                            borderSide: BorderSide(
+                            borderSide: const BorderSide(
                               color: Color(0x00000000),
                               width: 1.0,
                             ),
                             borderRadius: BorderRadius.circular(8.0),
                           ),
                           focusedBorder: OutlineInputBorder(
-                            borderSide: BorderSide(
+                            borderSide: const BorderSide(
                               color: Color(0x00000000),
                               width: 1.0,
                             ),
@@ -649,10 +649,10 @@ class _SetUpOrganizationWidgetState extends State<SetUpOrganizationWidget> {
                     ),
                   ),
                   Align(
-                    alignment: AlignmentDirectional(-1.0, -1.0),
+                    alignment: const AlignmentDirectional(-1.0, -1.0),
                     child: Padding(
                       padding:
-                          EdgeInsetsDirectional.fromSTEB(50.0, 0.0, 0.0, 10.0),
+                          const EdgeInsetsDirectional.fromSTEB(50.0, 0.0, 0.0, 10.0),
                       child: Text(
                         'Password',
                         style: FlutterFlowTheme.of(context).bodyMedium.override(
@@ -674,8 +674,8 @@ class _SetUpOrganizationWidgetState extends State<SetUpOrganizationWidget> {
                   ),
                   Padding(
                     padding:
-                        EdgeInsetsDirectional.fromSTEB(0.0, 0.0, 0.0, 15.0),
-                    child: Container(
+                        const EdgeInsetsDirectional.fromSTEB(0.0, 0.0, 0.0, 15.0),
+                    child: SizedBox(
                       width: 300.0,
                       child: TextFormField(
                         controller: _model.password2TextController,
@@ -721,14 +721,14 @@ class _SetUpOrganizationWidgetState extends State<SetUpOrganizationWidget> {
                                         .fontStyle,
                                   ),
                           enabledBorder: OutlineInputBorder(
-                            borderSide: BorderSide(
+                            borderSide: const BorderSide(
                               color: Color(0x00000000),
                               width: 1.0,
                             ),
                             borderRadius: BorderRadius.circular(8.0),
                           ),
                           focusedBorder: OutlineInputBorder(
-                            borderSide: BorderSide(
+                            borderSide: const BorderSide(
                               color: Color(0x00000000),
                               width: 1.0,
                             ),
@@ -789,10 +789,10 @@ class _SetUpOrganizationWidgetState extends State<SetUpOrganizationWidget> {
                     ),
                   ),
                   Align(
-                    alignment: AlignmentDirectional(-1.0, -1.0),
+                    alignment: const AlignmentDirectional(-1.0, -1.0),
                     child: Padding(
                       padding:
-                          EdgeInsetsDirectional.fromSTEB(50.0, 0.0, 0.0, 10.0),
+                          const EdgeInsetsDirectional.fromSTEB(50.0, 0.0, 0.0, 10.0),
                       child: Text(
                         'Confirm Password',
                         style: FlutterFlowTheme.of(context).bodyMedium.override(
@@ -814,8 +814,8 @@ class _SetUpOrganizationWidgetState extends State<SetUpOrganizationWidget> {
                   ),
                   Padding(
                     padding:
-                        EdgeInsetsDirectional.fromSTEB(0.0, 0.0, 0.0, 50.0),
-                    child: Container(
+                        const EdgeInsetsDirectional.fromSTEB(0.0, 0.0, 0.0, 50.0),
+                    child: SizedBox(
                       width: 300.0,
                       child: TextFormField(
                         controller: _model.confirmPassword2TextController,
@@ -861,14 +861,14 @@ class _SetUpOrganizationWidgetState extends State<SetUpOrganizationWidget> {
                                         .fontStyle,
                                   ),
                           enabledBorder: OutlineInputBorder(
-                            borderSide: BorderSide(
+                            borderSide: const BorderSide(
                               color: Color(0x00000000),
                               width: 1.0,
                             ),
                             borderRadius: BorderRadius.circular(8.0),
                           ),
                           focusedBorder: OutlineInputBorder(
-                            borderSide: BorderSide(
+                            borderSide: const BorderSide(
                               color: Color(0x00000000),
                               width: 1.0,
                             ),
@@ -935,7 +935,7 @@ class _SetUpOrganizationWidgetState extends State<SetUpOrganizationWidget> {
                       if (_model.password2TextController.text !=
                           _model.confirmPassword2TextController.text) {
                         ScaffoldMessenger.of(context).showSnackBar(
-                          SnackBar(
+                          const SnackBar(
                             content: Text(
                               'Passwords don\'t match!',
                             ),
@@ -968,10 +968,10 @@ class _SetUpOrganizationWidgetState extends State<SetUpOrganizationWidget> {
                       width: 350.0,
                       height: 40.0,
                       padding:
-                          EdgeInsetsDirectional.fromSTEB(16.0, 0.0, 16.0, 0.0),
+                          const EdgeInsetsDirectional.fromSTEB(16.0, 0.0, 16.0, 0.0),
                       iconPadding:
-                          EdgeInsetsDirectional.fromSTEB(0.0, 0.0, 0.0, 0.0),
-                      color: Color(0xFF2B72B4),
+                          const EdgeInsetsDirectional.fromSTEB(0.0, 0.0, 0.0, 0.0),
+                      color: const Color(0xFF2B72B4),
                       textStyle:
                           FlutterFlowTheme.of(context).titleSmall.override(
                                 font: GoogleFonts.interTight(
@@ -1001,7 +1001,7 @@ class _SetUpOrganizationWidgetState extends State<SetUpOrganizationWidget> {
                     crossAxisAlignment: CrossAxisAlignment.center,
                     children: [
                       Align(
-                        alignment: AlignmentDirectional(0.0, 0.0),
+                        alignment: const AlignmentDirectional(0.0, 0.0),
                         child: Text(
                           'Already have account?',
                           style:
@@ -1028,11 +1028,11 @@ class _SetUpOrganizationWidgetState extends State<SetUpOrganizationWidget> {
                         text: 'Sign in',
                         options: FFButtonOptions(
                           height: 40.0,
-                          padding: EdgeInsetsDirectional.fromSTEB(
+                          padding: const EdgeInsetsDirectional.fromSTEB(
                               16.0, 0.0, 16.0, 0.0),
-                          iconPadding: EdgeInsetsDirectional.fromSTEB(
+                          iconPadding: const EdgeInsetsDirectional.fromSTEB(
                               0.0, 0.0, 0.0, 0.0),
-                          color: Color(0xFFF1F4F8),
+                          color: const Color(0xFFF1F4F8),
                           textStyle:
                               FlutterFlowTheme.of(context).titleSmall.override(
                                     font: GoogleFonts.interTight(
@@ -1041,7 +1041,7 @@ class _SetUpOrganizationWidgetState extends State<SetUpOrganizationWidget> {
                                           .titleSmall
                                           .fontStyle,
                                     ),
-                                    color: Color(0xFF2B72B4),
+                                    color: const Color(0xFF2B72B4),
                                     letterSpacing: 0.0,
                                     fontWeight: FontWeight.w500,
                                     fontStyle: FlutterFlowTheme.of(context)

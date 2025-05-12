@@ -16,6 +16,12 @@ import '/flutter_flow/flutter_flow_util.dart';
 import 'serialization_util.dart';
 
 import '/index.dart';
+import '/organization_profile/organization_profile_widget.dart';
+import '/organization_profile_page_edit/organization_profile_page_edit_widget.dart';
+import '/volunteer_profile/volunteer_profile_widget.dart';
+import '/volunteer_profile_page_edit/volunteer_profile_page_edit_widget.dart';
+import '/phone_number_sign_in/phone_number_sign_in_widget.dart';
+import '/s_m_s_code_verification/s_m_s_code_verification_widget.dart';
 
 export 'package:go_router/go_router.dart';
 export 'serialization_util.dart';
@@ -78,87 +84,77 @@ class AppStateNotifier extends ChangeNotifier {
 }
 
 GoRouter createRouter(AppStateNotifier appStateNotifier) => GoRouter(
-      initialLocation: '/',
-      debugLogDiagnostics: true,
-      refreshListenable: appStateNotifier,
-      navigatorKey: appNavigatorKey,
-      errorBuilder: (context, state) =>
-          appStateNotifier.loggedIn ? NavBarPage() : SignInWidget(),
-      routes: [
-        FFRoute(
-          name: '_initialize',
-          path: '/',
-          builder: (context, _) =>
-              appStateNotifier.loggedIn ? NavBarPage() : SignInWidget(),
-        ),
-        FFRoute(
-          name: SignInWidget.routeName,
-          path: SignInWidget.routePath,
-          builder: (context, params) => SignInWidget(),
-        ),
-        FFRoute(
-          name: SetUpVolunteerWidget.routeName,
-          path: SetUpVolunteerWidget.routePath,
-          builder: (context, params) => SetUpVolunteerWidget(),
-        ),
-        FFRoute(
-          name: SignUpWidget.routeName,
-          path: SignUpWidget.routePath,
-          builder: (context, params) => SignUpWidget(),
-        ),
-        FFRoute(
-          name: InitialWidget.routeName,
-          path: InitialWidget.routePath,
-          builder: (context, params) => params.isEmpty
-              ? NavBarPage(initialPage: 'Initial')
-              : InitialWidget(),
-        ),
-        FFRoute(
-          name: SetUpOrganizationWidget.routeName,
-          path: SetUpOrganizationWidget.routePath,
-          builder: (context, params) => SetUpOrganizationWidget(),
-        ),
-        FFRoute(
-          name: VolunteerProfilePageEditWidget.routeName,
-          path: VolunteerProfilePageEditWidget.routePath,
-          builder: (context, params) => VolunteerProfilePageEditWidget(),
-        ),
-        FFRoute(
-          name: OrganizationProfileWidget.routeName,
-          path: OrganizationProfileWidget.routePath,
-          builder: (context, params) => params.isEmpty
-              ? NavBarPage(initialPage: 'OrganizationProfile')
-              : OrganizationProfileWidget(),
-        ),
-        FFRoute(
-          name: VolunteerProfileWidget.routeName,
-          path: VolunteerProfileWidget.routePath,
-          builder: (context, params) => params.isEmpty
-              ? NavBarPage(initialPage: 'VolunteerProfile')
-              : VolunteerProfileWidget(),
-        ),
-        FFRoute(
-          name: FirstPageWidget.routeName,
-          path: FirstPageWidget.routePath,
-          builder: (context, params) => FirstPageWidget(),
-        ),
-        FFRoute(
-          name: OrganizationProfilePageEditWidget.routeName,
-          path: OrganizationProfilePageEditWidget.routePath,
-          builder: (context, params) => OrganizationProfilePageEditWidget(),
-        ),
-        FFRoute(
-          name: PhoneNumberSignInWidget.routeName,
-          path: PhoneNumberSignInWidget.routePath,
-          builder: (context, params) => PhoneNumberSignInWidget(),
-        ),
-        FFRoute(
-          name: SMSCodeVerificationWidget.routeName,
-          path: SMSCodeVerificationWidget.routePath,
-          builder: (context, params) => SMSCodeVerificationWidget(),
-        )
-      ].map((r) => r.toRoute(appStateNotifier)).toList(),
-    );
+  initialLocation: '/',
+  debugLogDiagnostics: true,
+  refreshListenable: appStateNotifier,
+  navigatorKey: appNavigatorKey,
+  errorBuilder: (context, state) =>
+      appStateNotifier.loggedIn ? const InitialWidget() : const SignInWidget(),
+  routes: [
+    FFRoute(
+      name: '_initialize',
+      path: '/',
+      builder: (context, _) =>
+          appStateNotifier.loggedIn ? const InitialWidget() : const SignInWidget(),
+    ),
+    FFRoute(
+      name: SignInWidget.routeName,
+      path: SignInWidget.routePath,
+      builder: (context, params) => const SignInWidget(),
+    ),
+    FFRoute(
+      name: SetUpVolunteerWidget.routeName,
+      path: SetUpVolunteerWidget.routePath,
+      builder: (context, params) => const SetUpVolunteerWidget(),
+    ),
+    FFRoute(
+      name: SignUpWidget.routeName,
+      path: SignUpWidget.routePath,
+      builder: (context, params) => const SignUpWidget(),
+    ),
+    FFRoute(
+      name: InitialWidget.routeName,
+      path: InitialWidget.routePath,
+      builder: (context, params) => const InitialWidget(),
+    ),
+    FFRoute(
+      name: SetUpOrganizationWidget.routeName,
+      path: SetUpOrganizationWidget.routePath,
+      builder: (context, params) => const SetUpOrganizationWidget(),
+    ),
+    FFRoute(
+      name: VolunteerProfilePageEditWidget.routeName,
+      path: VolunteerProfilePageEditWidget.routePath,
+      builder: (context, params) => VolunteerProfilePageEditWidget(),
+    ),
+    FFRoute(
+      name: OrganizationProfileWidget.routeName,
+      path: OrganizationProfileWidget.routePath,
+      builder: (context, params) => const OrganizationProfileWidget(),
+    ),
+    FFRoute(
+      name: VolunteerProfileWidget.routeName,
+      path: VolunteerProfileWidget.routePath,
+      builder: (context, params) => const VolunteerProfileWidget(),
+    ),
+    FFRoute(
+      name: OrganizationProfilePageEditWidget.routeName,
+      path: OrganizationProfilePageEditWidget.routePath,
+      builder: (context, params) => const OrganizationProfilePageEditWidget(),
+    ),
+    FFRoute(
+      name: PhoneNumberSignInWidget.routeName,
+      path: PhoneNumberSignInWidget.routePath,
+      builder: (context, params) => PhoneNumberSignInWidget(),
+    ),
+    FFRoute(
+      name: SMSCodeVerificationWidget.routeName,
+      path: SMSCodeVerificationWidget.routePath,
+      builder: (context, params) => SMSCodeVerificationWidget(),
+    ),
+  ].map((r) => r.toRoute(appStateNotifier)).toList(),
+);
+
 
 extension NavParamExtensions on Map<String, String?> {
   Map<String, String> get withoutNulls => Map.fromEntries(
@@ -393,7 +389,7 @@ class TransitionInfo {
   final Duration duration;
   final Alignment? alignment;
 
-  static TransitionInfo appDefault() => TransitionInfo(hasTransition: false);
+  static TransitionInfo appDefault() => const TransitionInfo(hasTransition: false);
 }
 
 class RootPageContext {

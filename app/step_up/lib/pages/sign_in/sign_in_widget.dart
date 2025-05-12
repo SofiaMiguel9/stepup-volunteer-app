@@ -2,10 +2,11 @@ import '/auth/firebase_auth/auth_util.dart';
 import '/flutter_flow/flutter_flow_theme.dart';
 import '/flutter_flow/flutter_flow_util.dart';
 import '/flutter_flow/flutter_flow_widgets.dart';
+import 'dart:ui';
 import '/index.dart';
 import 'package:flutter/material.dart';
 import 'package:google_fonts/google_fonts.dart';
-import '/phone_number_sign_in/phone_number_sign_in_widget.dart';
+import 'package:provider/provider.dart';
 import 'sign_in_model.dart';
 export 'sign_in_model.dart';
 
@@ -73,7 +74,7 @@ class _SignInWidgetState extends State<SignInWidget> {
                 ),
               ),
               Padding(
-                padding: const EdgeInsetsDirectional.fromSTEB(0.0, 35.0, 200.0, 50.0),
+                padding: EdgeInsetsDirectional.fromSTEB(0.0, 35.0, 200.0, 50.0),
                 child: Text(
                   'KindForce',
                   style: FlutterFlowTheme.of(context).bodyMedium.override(
@@ -91,9 +92,9 @@ class _SignInWidgetState extends State<SignInWidget> {
                 ),
               ),
               Align(
-                alignment: const AlignmentDirectional(-1.0, -1.0),
+                alignment: AlignmentDirectional(-1.0, -1.0),
                 child: Padding(
-                  padding: const EdgeInsetsDirectional.fromSTEB(50.0, 0.0, 0.0, 10.0),
+                  padding: EdgeInsetsDirectional.fromSTEB(50.0, 0.0, 0.0, 10.0),
                   child: Text(
                     'Email',
                     style: FlutterFlowTheme.of(context).bodyLarge.override(
@@ -113,8 +114,8 @@ class _SignInWidgetState extends State<SignInWidget> {
                 ),
               ),
               Padding(
-                padding: const EdgeInsetsDirectional.fromSTEB(0.0, 0.0, 0.0, 25.0),
-                child: SizedBox(
+                padding: EdgeInsetsDirectional.fromSTEB(0.0, 0.0, 0.0, 25.0),
+                child: Container(
                   width: 300.0,
                   child: TextFormField(
                     controller: _model.emailTextController,
@@ -160,14 +161,14 @@ class _SignInWidgetState extends State<SignInWidget> {
                                     .fontStyle,
                               ),
                       enabledBorder: OutlineInputBorder(
-                        borderSide: const BorderSide(
+                        borderSide: BorderSide(
                           color: Color(0x00000000),
                           width: 1.0,
                         ),
                         borderRadius: BorderRadius.circular(8.0),
                       ),
                       focusedBorder: OutlineInputBorder(
-                        borderSide: const BorderSide(
+                        borderSide: BorderSide(
                           color: Color(0x00000000),
                           width: 1.0,
                         ),
@@ -214,9 +215,9 @@ class _SignInWidgetState extends State<SignInWidget> {
                 ),
               ),
               Align(
-                alignment: const AlignmentDirectional(-1.0, -1.0),
+                alignment: AlignmentDirectional(-1.0, -1.0),
                 child: Padding(
-                  padding: const EdgeInsetsDirectional.fromSTEB(50.0, 0.0, 0.0, 10.0),
+                  padding: EdgeInsetsDirectional.fromSTEB(50.0, 0.0, 0.0, 10.0),
                   child: Text(
                     'Password',
                     style: FlutterFlowTheme.of(context).bodyLarge.override(
@@ -236,8 +237,8 @@ class _SignInWidgetState extends State<SignInWidget> {
                 ),
               ),
               Padding(
-                padding: const EdgeInsetsDirectional.fromSTEB(0.0, 0.0, 0.0, 10.0),
-                child: SizedBox(
+                padding: EdgeInsetsDirectional.fromSTEB(0.0, 0.0, 0.0, 10.0),
+                child: Container(
                   width: 300.0,
                   child: TextFormField(
                     controller: _model.passwordTextController,
@@ -283,14 +284,14 @@ class _SignInWidgetState extends State<SignInWidget> {
                                     .fontStyle,
                               ),
                       enabledBorder: OutlineInputBorder(
-                        borderSide: const BorderSide(
+                        borderSide: BorderSide(
                           color: Color(0x00000000),
                           width: 1.0,
                         ),
                         borderRadius: BorderRadius.circular(8.0),
                       ),
                       focusedBorder: OutlineInputBorder(
-                        borderSide: const BorderSide(
+                        borderSide: BorderSide(
                           color: Color(0x00000000),
                           width: 1.0,
                         ),
@@ -314,7 +315,7 @@ class _SignInWidgetState extends State<SignInWidget> {
                       fillColor:
                           FlutterFlowTheme.of(context).secondaryBackground,
                       contentPadding:
-                          const EdgeInsetsDirectional.fromSTEB(0.0, 30.0, 0.0, 0.0),
+                          EdgeInsetsDirectional.fromSTEB(0.0, 30.0, 0.0, 0.0),
                       suffixIcon: InkWell(
                         onTap: () => safeSetState(
                           () => _model.passwordVisibility =
@@ -352,14 +353,14 @@ class _SignInWidgetState extends State<SignInWidget> {
                 ),
               ),
               Align(
-                alignment: const AlignmentDirectional(-1.0, 0.0),
+                alignment: AlignmentDirectional(-1.0, 0.0),
                 child: Padding(
-                  padding: const EdgeInsetsDirectional.fromSTEB(40.0, 0.0, 0.0, 90.0),
+                  padding: EdgeInsetsDirectional.fromSTEB(40.0, 0.0, 0.0, 90.0),
                   child: FFButtonWidget(
                     onPressed: () async {
                       if (_model.emailTextController.text.isEmpty) {
                         ScaffoldMessenger.of(context).showSnackBar(
-                          const SnackBar(
+                          SnackBar(
                             content: Text(
                               'Email required!',
                             ),
@@ -376,10 +377,10 @@ class _SignInWidgetState extends State<SignInWidget> {
                     options: FFButtonOptions(
                       height: 25.0,
                       padding:
-                          const EdgeInsetsDirectional.fromSTEB(16.0, 0.0, 16.0, 0.0),
+                          EdgeInsetsDirectional.fromSTEB(16.0, 0.0, 16.0, 0.0),
                       iconPadding:
-                          const EdgeInsetsDirectional.fromSTEB(0.0, 0.0, 0.0, 0.0),
-                      color: const Color(0xFFF1F4F8),
+                          EdgeInsetsDirectional.fromSTEB(0.0, 0.0, 0.0, 0.0),
+                      color: Color(0xFFF1F4F8),
                       textStyle:
                           FlutterFlowTheme.of(context).titleSmall.override(
                                 font: GoogleFonts.interTight(
@@ -388,7 +389,7 @@ class _SignInWidgetState extends State<SignInWidget> {
                                       .titleSmall
                                       .fontStyle,
                                 ),
-                                color: const Color(0xFF2B72B4),
+                                color: Color(0xFF2B72B4),
                                 letterSpacing: 0.0,
                                 fontWeight: FontWeight.w500,
                                 fontStyle: FlutterFlowTheme.of(context)
@@ -420,10 +421,10 @@ class _SignInWidgetState extends State<SignInWidget> {
                 options: FFButtonOptions(
                   width: 350.0,
                   height: 40.0,
-                  padding: const EdgeInsetsDirectional.fromSTEB(16.0, 0.0, 16.0, 0.0),
+                  padding: EdgeInsetsDirectional.fromSTEB(16.0, 0.0, 16.0, 0.0),
                   iconPadding:
-                      const EdgeInsetsDirectional.fromSTEB(0.0, 0.0, 0.0, 0.0),
-                  color: const Color(0xFF2B72B4),
+                      EdgeInsetsDirectional.fromSTEB(0.0, 0.0, 0.0, 0.0),
+                  color: Color(0xFF2B72B4),
                   textStyle: FlutterFlowTheme.of(context).titleSmall.override(
                         font: GoogleFonts.interTight(
                           fontWeight: FlutterFlowTheme.of(context)
@@ -444,7 +445,7 @@ class _SignInWidgetState extends State<SignInWidget> {
                 ),
               ),
               Padding(
-                padding: const EdgeInsetsDirectional.fromSTEB(0.0, 10.0, 0.0, 10.0),
+                padding: EdgeInsetsDirectional.fromSTEB(0.0, 10.0, 0.0, 10.0),
                 child: Row(
                   mainAxisSize: MainAxisSize.max,
                   mainAxisAlignment: MainAxisAlignment.center,
@@ -452,14 +453,14 @@ class _SignInWidgetState extends State<SignInWidget> {
                     Container(
                       width: 140.0,
                       height: 2.0,
-                      decoration: const BoxDecoration(
+                      decoration: BoxDecoration(
                         color: Color(0xFFCCCCCC),
                       ),
                     ),
                     Align(
-                      alignment: const AlignmentDirectional(-1.0, -1.0),
+                      alignment: AlignmentDirectional(-1.0, -1.0),
                       child: Padding(
-                        padding: const EdgeInsetsDirectional.fromSTEB(
+                        padding: EdgeInsetsDirectional.fromSTEB(
                             10.0, 0.0, 10.0, 0.0),
                         child: Text(
                           'Or',
@@ -471,7 +472,7 @@ class _SignInWidgetState extends State<SignInWidget> {
                                           .bodyMedium
                                           .fontStyle,
                                     ),
-                                    color: const Color(0xFFCCCCCC),
+                                    color: Color(0xFFCCCCCC),
                                     fontSize: 18.0,
                                     letterSpacing: 0.0,
                                     fontWeight: FontWeight.w500,
@@ -485,7 +486,7 @@ class _SignInWidgetState extends State<SignInWidget> {
                     Container(
                       width: 140.0,
                       height: 2.0,
-                      decoration: const BoxDecoration(
+                      decoration: BoxDecoration(
                         color: Color(0xFFCCCCCC),
                       ),
                     ),
@@ -500,9 +501,9 @@ class _SignInWidgetState extends State<SignInWidget> {
                 options: FFButtonOptions(
                   width: 350.0,
                   height: 40.0,
-                  padding: const EdgeInsetsDirectional.fromSTEB(16.0, 0.0, 16.0, 0.0),
+                  padding: EdgeInsetsDirectional.fromSTEB(16.0, 0.0, 16.0, 0.0),
                   iconPadding:
-                      const EdgeInsetsDirectional.fromSTEB(0.0, 0.0, 0.0, 0.0),
+                      EdgeInsetsDirectional.fromSTEB(0.0, 0.0, 0.0, 0.0),
                   color: FlutterFlowTheme.of(context).primaryText,
                   textStyle: FlutterFlowTheme.of(context).titleSmall.override(
                         font: GoogleFonts.interTight(
@@ -529,7 +530,7 @@ class _SignInWidgetState extends State<SignInWidget> {
                 crossAxisAlignment: CrossAxisAlignment.center,
                 children: [
                   Align(
-                    alignment: const AlignmentDirectional(0.0, 0.0),
+                    alignment: AlignmentDirectional(0.0, 0.0),
                     child: Text(
                       'Don\'t have account?',
                       style: FlutterFlowTheme.of(context).bodyMedium.override(
@@ -556,10 +557,10 @@ class _SignInWidgetState extends State<SignInWidget> {
                     options: FFButtonOptions(
                       height: 40.0,
                       padding:
-                          const EdgeInsetsDirectional.fromSTEB(16.0, 0.0, 16.0, 0.0),
+                          EdgeInsetsDirectional.fromSTEB(16.0, 0.0, 16.0, 0.0),
                       iconPadding:
-                          const EdgeInsetsDirectional.fromSTEB(0.0, 0.0, 0.0, 0.0),
-                      color: const Color(0xFFF1F4F8),
+                          EdgeInsetsDirectional.fromSTEB(0.0, 0.0, 0.0, 0.0),
+                      color: Color(0xFFF1F4F8),
                       textStyle:
                           FlutterFlowTheme.of(context).titleSmall.override(
                                 font: GoogleFonts.interTight(
@@ -568,7 +569,7 @@ class _SignInWidgetState extends State<SignInWidget> {
                                       .titleSmall
                                       .fontStyle,
                                 ),
-                                color: const Color(0xFF2B72B4),
+                                color: Color(0xFF2B72B4),
                                 letterSpacing: 0.0,
                                 fontWeight: FontWeight.w500,
                                 fontStyle: FlutterFlowTheme.of(context)

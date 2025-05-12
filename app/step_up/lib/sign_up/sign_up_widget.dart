@@ -1,8 +1,11 @@
 import '/flutter_flow/flutter_flow_theme.dart';
 import '/flutter_flow/flutter_flow_util.dart';
+import '/flutter_flow/flutter_flow_widgets.dart';
+import 'dart:ui';
 import '/index.dart';
 import 'package:flutter/material.dart';
 import 'package:google_fonts/google_fonts.dart';
+import 'package:provider/provider.dart';
 import 'sign_up_model.dart';
 export 'sign_up_model.dart';
 
@@ -52,10 +55,10 @@ class _SignUpWidgetState extends State<SignUpWidget> {
             crossAxisAlignment: CrossAxisAlignment.center,
             children: [
               Align(
-                alignment: const AlignmentDirectional(-1.0, -1.0),
+                alignment: AlignmentDirectional(-1.0, -1.0),
                 child: Padding(
                   padding:
-                      const EdgeInsetsDirectional.fromSTEB(20.0, 80.0, 0.0, 20.0),
+                      EdgeInsetsDirectional.fromSTEB(20.0, 80.0, 0.0, 20.0),
                   child: Text(
                     'Get Started',
                     textAlign: TextAlign.start,
@@ -76,7 +79,7 @@ class _SignUpWidgetState extends State<SignUpWidget> {
                 ),
               ),
               Padding(
-                padding: const EdgeInsetsDirectional.fromSTEB(20.0, 0.0, 0.0, 0.0),
+                padding: EdgeInsetsDirectional.fromSTEB(20.0, 0.0, 0.0, 0.0),
                 child: Text(
                   'Are you joining as a volunteer or an orgarnization?',
                   textAlign: TextAlign.start,
@@ -95,9 +98,9 @@ class _SignUpWidgetState extends State<SignUpWidget> {
                 ),
               ),
               Align(
-                alignment: const AlignmentDirectional(-1.0, 0.0),
+                alignment: AlignmentDirectional(-1.0, 0.0),
                 child: Padding(
-                  padding: const EdgeInsetsDirectional.fromSTEB(20.0, 0.0, 0.0, 0.0),
+                  padding: EdgeInsetsDirectional.fromSTEB(20.0, 0.0, 0.0, 0.0),
                   child: Text(
                     'Learn more',
                     style: FlutterFlowTheme.of(context).bodyMedium.override(
@@ -117,12 +120,12 @@ class _SignUpWidgetState extends State<SignUpWidget> {
                   ),
                 ),
               ),
-              SizedBox(
+              Container(
                 height: 400.0,
                 child: Stack(
                   children: [
                     Align(
-                      alignment: const AlignmentDirectional(1.38, -0.86),
+                      alignment: AlignmentDirectional(1.38, -0.86),
                       child: InkWell(
                         splashColor: Colors.transparent,
                         focusColor: Colors.transparent,
@@ -135,7 +138,7 @@ class _SignUpWidgetState extends State<SignUpWidget> {
                           width: 240.0,
                           height: 240.0,
                           decoration: BoxDecoration(
-                            color: const Color(0xFF2B72B4),
+                            color: Color(0xFF2B72B4),
                             image: DecorationImage(
                               fit: BoxFit.cover,
                               image: Image.network(
@@ -175,7 +178,7 @@ class _SignUpWidgetState extends State<SignUpWidget> {
                       ),
                     ),
                     Align(
-                      alignment: const AlignmentDirectional(-0.94, 0.98),
+                      alignment: AlignmentDirectional(-0.94, 0.98),
                       child: InkWell(
                         splashColor: Colors.transparent,
                         focusColor: Colors.transparent,
@@ -188,7 +191,7 @@ class _SignUpWidgetState extends State<SignUpWidget> {
                           width: 240.0,
                           height: 240.0,
                           decoration: BoxDecoration(
-                            color: const Color(0xFF2B72B4),
+                            color: Color(0xFF2B72B4),
                             image: DecorationImage(
                               fit: BoxFit.cover,
                               image: Image.network(

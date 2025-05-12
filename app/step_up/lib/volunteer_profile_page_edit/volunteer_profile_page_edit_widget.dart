@@ -4,9 +4,12 @@ import '/flutter_flow/flutter_flow_icon_button.dart';
 import '/flutter_flow/flutter_flow_theme.dart';
 import '/flutter_flow/flutter_flow_util.dart';
 import '/flutter_flow/flutter_flow_widgets.dart';
+import 'dart:ui';
+import '/index.dart';
+import 'package:cloud_firestore/cloud_firestore.dart';
 import 'package:flutter/material.dart';
 import 'package:google_fonts/google_fonts.dart';
-import '/volunteer_profile/volunteer_profile_widget.dart';
+import 'package:provider/provider.dart';
 import 'volunteer_profile_page_edit_model.dart';
 export 'volunteer_profile_page_edit_model.dart';
 
@@ -60,7 +63,7 @@ class _VolunteerProfilePageEditWidgetState
         body: SafeArea(
           top: true,
           child: Align(
-            alignment: const AlignmentDirectional(0.0, -1.0),
+            alignment: AlignmentDirectional(0.0, -1.0),
             child: SingleChildScrollView(
               child: Column(
                 mainAxisSize: MainAxisSize.max,
@@ -68,12 +71,12 @@ class _VolunteerProfilePageEditWidgetState
                 children: [
                   Padding(
                     padding:
-                        const EdgeInsetsDirectional.fromSTEB(0.0, 30.0, 0.0, 0.0),
+                        EdgeInsetsDirectional.fromSTEB(0.0, 30.0, 0.0, 0.0),
                     child: Row(
                       mainAxisSize: MainAxisSize.max,
                       children: [
                         Padding(
-                          padding: const EdgeInsetsDirectional.fromSTEB(
+                          padding: EdgeInsetsDirectional.fromSTEB(
                               10.0, 0.0, 0.0, 0.0),
                           child: FlutterFlowIconButton(
                             borderRadius: 100.0,
@@ -91,7 +94,7 @@ class _VolunteerProfilePageEditWidgetState
                           ),
                         ),
                         Padding(
-                          padding: const EdgeInsetsDirectional.fromSTEB(
+                          padding: EdgeInsetsDirectional.fromSTEB(
                               20.0, 0.0, 0.0, 0.0),
                           child: Text(
                             'Edit Profile',
@@ -122,7 +125,7 @@ class _VolunteerProfilePageEditWidgetState
                   ),
                   Padding(
                     padding:
-                        const EdgeInsetsDirectional.fromSTEB(50.0, 30.0, 0.0, 10.0),
+                        EdgeInsetsDirectional.fromSTEB(50.0, 30.0, 0.0, 10.0),
                     child: Text(
                       'Name',
                       style: FlutterFlowTheme.of(context).bodyMedium.override(
@@ -143,9 +146,9 @@ class _VolunteerProfilePageEditWidgetState
                   ),
                   Padding(
                     padding:
-                        const EdgeInsetsDirectional.fromSTEB(50.0, 0.0, 0.0, 20.0),
+                        EdgeInsetsDirectional.fromSTEB(50.0, 0.0, 0.0, 20.0),
                     child: AuthUserStreamWidget(
-                      builder: (context) => SizedBox(
+                      builder: (context) => Container(
                         width: 300.0,
                         child: TextFormField(
                           controller: _model.textController1,
@@ -194,14 +197,14 @@ class _VolunteerProfilePageEditWidgetState
                                       .fontStyle,
                                 ),
                             enabledBorder: OutlineInputBorder(
-                              borderSide: const BorderSide(
+                              borderSide: BorderSide(
                                 color: Color(0x00000000),
                                 width: 1.0,
                               ),
                               borderRadius: BorderRadius.circular(8.0),
                             ),
                             focusedBorder: OutlineInputBorder(
-                              borderSide: const BorderSide(
+                              borderSide: BorderSide(
                                 color: Color(0x00000000),
                                 width: 1.0,
                               ),
@@ -252,7 +255,7 @@ class _VolunteerProfilePageEditWidgetState
                   ),
                   Padding(
                     padding:
-                        const EdgeInsetsDirectional.fromSTEB(50.0, 0.0, 0.0, 10.0),
+                        EdgeInsetsDirectional.fromSTEB(50.0, 0.0, 0.0, 10.0),
                     child: Text(
                       'Phone number',
                       style: FlutterFlowTheme.of(context).bodyMedium.override(
@@ -273,9 +276,9 @@ class _VolunteerProfilePageEditWidgetState
                   ),
                   Padding(
                     padding:
-                        const EdgeInsetsDirectional.fromSTEB(50.0, 0.0, 0.0, 20.0),
+                        EdgeInsetsDirectional.fromSTEB(50.0, 0.0, 0.0, 20.0),
                     child: AuthUserStreamWidget(
-                      builder: (context) => SizedBox(
+                      builder: (context) => Container(
                         width: 300.0,
                         child: TextFormField(
                           controller: _model.textController2,
@@ -324,14 +327,14 @@ class _VolunteerProfilePageEditWidgetState
                                       .fontStyle,
                                 ),
                             enabledBorder: OutlineInputBorder(
-                              borderSide: const BorderSide(
+                              borderSide: BorderSide(
                                 color: Color(0x00000000),
                                 width: 1.0,
                               ),
                               borderRadius: BorderRadius.circular(8.0),
                             ),
                             focusedBorder: OutlineInputBorder(
-                              borderSide: const BorderSide(
+                              borderSide: BorderSide(
                                 color: Color(0x00000000),
                                 width: 1.0,
                               ),
@@ -381,10 +384,10 @@ class _VolunteerProfilePageEditWidgetState
                     ),
                   ),
                   Align(
-                    alignment: const AlignmentDirectional(0.0, 0.0),
+                    alignment: AlignmentDirectional(0.0, 0.0),
                     child: Padding(
                       padding:
-                          const EdgeInsetsDirectional.fromSTEB(0.0, 30.0, 0.0, 0.0),
+                          EdgeInsetsDirectional.fromSTEB(0.0, 30.0, 0.0, 0.0),
                       child: FFButtonWidget(
                         onPressed: () async {
                           await currentUserReference!
@@ -397,11 +400,11 @@ class _VolunteerProfilePageEditWidgetState
                         options: FFButtonOptions(
                           width: 280.0,
                           height: 40.0,
-                          padding: const EdgeInsetsDirectional.fromSTEB(
+                          padding: EdgeInsetsDirectional.fromSTEB(
                               16.0, 0.0, 16.0, 0.0),
-                          iconPadding: const EdgeInsetsDirectional.fromSTEB(
+                          iconPadding: EdgeInsetsDirectional.fromSTEB(
                               0.0, 0.0, 0.0, 0.0),
-                          color: const Color(0xFF2B72B4),
+                          color: Color(0xFF2B72B4),
                           textStyle:
                               FlutterFlowTheme.of(context).titleSmall.override(
                                     font: GoogleFonts.interTight(

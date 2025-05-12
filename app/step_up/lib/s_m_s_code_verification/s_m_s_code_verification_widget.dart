@@ -3,10 +3,11 @@ import '/flutter_flow/flutter_flow_icon_button.dart';
 import '/flutter_flow/flutter_flow_theme.dart';
 import '/flutter_flow/flutter_flow_util.dart';
 import '/flutter_flow/flutter_flow_widgets.dart';
+import 'dart:ui';
 import '/index.dart';
 import 'package:flutter/material.dart';
 import 'package:google_fonts/google_fonts.dart';
-import '/phone_number_sign_in/phone_number_sign_in_widget.dart';
+import 'package:provider/provider.dart';
 import 's_m_s_code_verification_model.dart';
 export 's_m_s_code_verification_model.dart';
 
@@ -58,9 +59,9 @@ class _SMSCodeVerificationWidgetState extends State<SMSCodeVerificationWidget> {
             mainAxisAlignment: MainAxisAlignment.start,
             children: [
               Align(
-                alignment: const AlignmentDirectional(-1.0, -1.0),
+                alignment: AlignmentDirectional(-1.0, -1.0),
                 child: Padding(
-                  padding: const EdgeInsetsDirectional.fromSTEB(10.0, 30.0, 0.0, 0.0),
+                  padding: EdgeInsetsDirectional.fromSTEB(10.0, 30.0, 0.0, 0.0),
                   child: FlutterFlowIconButton(
                     borderRadius: 100.0,
                     buttonSize: 40.0,
@@ -81,9 +82,9 @@ class _SMSCodeVerificationWidgetState extends State<SMSCodeVerificationWidget> {
                 color: FlutterFlowTheme.of(context).alternate,
               ),
               Align(
-                alignment: const AlignmentDirectional(0.0, -1.0),
+                alignment: AlignmentDirectional(0.0, -1.0),
                 child: Padding(
-                  padding: const EdgeInsetsDirectional.fromSTEB(0.0, 30.0, 0.0, 10.0),
+                  padding: EdgeInsetsDirectional.fromSTEB(0.0, 30.0, 0.0, 10.0),
                   child: Text(
                     'Verification Code',
                     style: FlutterFlowTheme.of(context).bodyMedium.override(
@@ -103,7 +104,7 @@ class _SMSCodeVerificationWidgetState extends State<SMSCodeVerificationWidget> {
                 ),
               ),
               Padding(
-                padding: const EdgeInsetsDirectional.fromSTEB(0.0, 0.0, 0.0, 10.0),
+                padding: EdgeInsetsDirectional.fromSTEB(0.0, 0.0, 0.0, 10.0),
                 child: Text(
                   'We sent you a text message',
                   style: FlutterFlowTheme.of(context).bodyMedium.override(
@@ -124,8 +125,8 @@ class _SMSCodeVerificationWidgetState extends State<SMSCodeVerificationWidget> {
                 ),
               ),
               Padding(
-                padding: const EdgeInsetsDirectional.fromSTEB(0.0, 0.0, 0.0, 25.0),
-                child: SizedBox(
+                padding: EdgeInsetsDirectional.fromSTEB(0.0, 0.0, 0.0, 25.0),
+                child: Container(
                   width: 300.0,
                   child: TextFormField(
                     controller: _model.textController,
@@ -171,14 +172,14 @@ class _SMSCodeVerificationWidgetState extends State<SMSCodeVerificationWidget> {
                                     .fontStyle,
                               ),
                       enabledBorder: OutlineInputBorder(
-                        borderSide: const BorderSide(
+                        borderSide: BorderSide(
                           color: Color(0x00000000),
                           width: 1.0,
                         ),
                         borderRadius: BorderRadius.circular(8.0),
                       ),
                       focusedBorder: OutlineInputBorder(
-                        borderSide: const BorderSide(
+                        borderSide: BorderSide(
                           color: Color(0x00000000),
                           width: 1.0,
                         ),
@@ -228,9 +229,9 @@ class _SMSCodeVerificationWidgetState extends State<SMSCodeVerificationWidget> {
                 onPressed: () async {
                   GoRouter.of(context).prepareAuthEvent();
                   final smsCodeVal = _model.textController.text;
-                  if (smsCodeVal.isEmpty) {
+                  if (smsCodeVal == null || smsCodeVal.isEmpty) {
                     ScaffoldMessenger.of(context).showSnackBar(
-                      const SnackBar(
+                      SnackBar(
                         content: Text('Enter SMS verification code.'),
                       ),
                     );
@@ -250,10 +251,10 @@ class _SMSCodeVerificationWidgetState extends State<SMSCodeVerificationWidget> {
                 options: FFButtonOptions(
                   width: 350.0,
                   height: 40.0,
-                  padding: const EdgeInsetsDirectional.fromSTEB(16.0, 0.0, 16.0, 0.0),
+                  padding: EdgeInsetsDirectional.fromSTEB(16.0, 0.0, 16.0, 0.0),
                   iconPadding:
-                      const EdgeInsetsDirectional.fromSTEB(0.0, 0.0, 0.0, 0.0),
-                  color: const Color(0xFF2B72B4),
+                      EdgeInsetsDirectional.fromSTEB(0.0, 0.0, 0.0, 0.0),
+                  color: Color(0xFF2B72B4),
                   textStyle: FlutterFlowTheme.of(context).titleSmall.override(
                         font: GoogleFonts.interTight(
                           fontWeight: FlutterFlowTheme.of(context)

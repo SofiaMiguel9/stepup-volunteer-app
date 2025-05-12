@@ -2,10 +2,11 @@ import '/auth/firebase_auth/auth_util.dart';
 import '/flutter_flow/flutter_flow_theme.dart';
 import '/flutter_flow/flutter_flow_util.dart';
 import '/flutter_flow/flutter_flow_widgets.dart';
+import 'dart:ui';
 import '/index.dart';
 import 'package:flutter/material.dart';
 import 'package:google_fonts/google_fonts.dart';
-import '/volunteer_profile_page_edit/volunteer_profile_page_edit_widget.dart';
+import 'package:provider/provider.dart';
 import 'volunteer_profile_model.dart';
 export 'volunteer_profile_model.dart';
 
@@ -51,7 +52,7 @@ class _VolunteerProfileWidgetState extends State<VolunteerProfileWidget> {
           backgroundColor: FlutterFlowTheme.of(context).primaryBackground,
           automaticallyImplyLeading: false,
           title: Padding(
-            padding: const EdgeInsetsDirectional.fromSTEB(10.0, 0.0, 0.0, 0.0),
+            padding: EdgeInsetsDirectional.fromSTEB(10.0, 0.0, 0.0, 0.0),
             child: Text(
               'Your Profile',
               style: FlutterFlowTheme.of(context).headlineMedium.override(
@@ -69,7 +70,7 @@ class _VolunteerProfileWidgetState extends State<VolunteerProfileWidget> {
                   ),
             ),
           ),
-          actions: const [],
+          actions: [],
           centerTitle: false,
           elevation: 2.0,
         ),
@@ -80,15 +81,15 @@ class _VolunteerProfileWidgetState extends State<VolunteerProfileWidget> {
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
               Align(
-                alignment: const AlignmentDirectional(0.0, -1.0),
+                alignment: AlignmentDirectional(0.0, -1.0),
                 child: Padding(
-                  padding: const EdgeInsetsDirectional.fromSTEB(0.0, 50.0, 0.0, 50.0),
+                  padding: EdgeInsetsDirectional.fromSTEB(0.0, 50.0, 0.0, 50.0),
                   child: Column(
                     mainAxisSize: MainAxisSize.max,
                     children: [
                       Padding(
                         padding:
-                            const EdgeInsetsDirectional.fromSTEB(0.0, 0.0, 0.0, 15.0),
+                            EdgeInsetsDirectional.fromSTEB(0.0, 0.0, 0.0, 15.0),
                         child: AuthUserStreamWidget(
                           builder: (context) => Text(
                             valueOrDefault(currentUserDocument?.name, ''),
@@ -119,11 +120,11 @@ class _VolunteerProfileWidgetState extends State<VolunteerProfileWidget> {
                         text: 'Edit Profile',
                         options: FFButtonOptions(
                           height: 30.0,
-                          padding: const EdgeInsetsDirectional.fromSTEB(
+                          padding: EdgeInsetsDirectional.fromSTEB(
                               16.0, 0.0, 16.0, 0.0),
-                          iconPadding: const EdgeInsetsDirectional.fromSTEB(
+                          iconPadding: EdgeInsetsDirectional.fromSTEB(
                               0.0, 0.0, 0.0, 0.0),
-                          color: const Color(0xFF2B72B4),
+                          color: Color(0xFF2B72B4),
                           textStyle:
                               FlutterFlowTheme.of(context).titleSmall.override(
                                     font: GoogleFonts.interTight(
@@ -148,7 +149,7 @@ class _VolunteerProfileWidgetState extends State<VolunteerProfileWidget> {
                 ),
               ),
               Padding(
-                padding: const EdgeInsetsDirectional.fromSTEB(50.0, 0.0, 0.0, 5.0),
+                padding: EdgeInsetsDirectional.fromSTEB(50.0, 0.0, 0.0, 5.0),
                 child: Text(
                   'Email',
                   style: FlutterFlowTheme.of(context).bodyMedium.override(
@@ -166,7 +167,7 @@ class _VolunteerProfileWidgetState extends State<VolunteerProfileWidget> {
                 ),
               ),
               Padding(
-                padding: const EdgeInsetsDirectional.fromSTEB(50.0, 0.0, 0.0, 25.0),
+                padding: EdgeInsetsDirectional.fromSTEB(50.0, 0.0, 0.0, 25.0),
                 child: Text(
                   currentUserEmail,
                   style: FlutterFlowTheme.of(context).bodyMedium.override(
@@ -184,7 +185,7 @@ class _VolunteerProfileWidgetState extends State<VolunteerProfileWidget> {
                 ),
               ),
               Padding(
-                padding: const EdgeInsetsDirectional.fromSTEB(50.0, 0.0, 0.0, 5.0),
+                padding: EdgeInsetsDirectional.fromSTEB(50.0, 0.0, 0.0, 5.0),
                 child: Text(
                   'Phone Number',
                   style: FlutterFlowTheme.of(context).bodyMedium.override(
@@ -202,7 +203,7 @@ class _VolunteerProfileWidgetState extends State<VolunteerProfileWidget> {
                 ),
               ),
               Padding(
-                padding: const EdgeInsetsDirectional.fromSTEB(50.0, 0.0, 0.0, 25.0),
+                padding: EdgeInsetsDirectional.fromSTEB(50.0, 0.0, 0.0, 25.0),
                 child: AuthUserStreamWidget(
                   builder: (context) => Text(
                     currentPhoneNumber,
@@ -223,7 +224,7 @@ class _VolunteerProfileWidgetState extends State<VolunteerProfileWidget> {
                 ),
               ),
               Padding(
-                padding: const EdgeInsetsDirectional.fromSTEB(50.0, 0.0, 0.0, 0.0),
+                padding: EdgeInsetsDirectional.fromSTEB(50.0, 0.0, 0.0, 0.0),
                 child: InkWell(
                   splashColor: Colors.transparent,
                   focusColor: Colors.transparent,

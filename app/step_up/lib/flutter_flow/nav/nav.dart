@@ -125,7 +125,7 @@ GoRouter createRouter(AppStateNotifier appStateNotifier) => GoRouter(
     FFRoute(
       name: VolunteerProfilePageEditWidget.routeName,
       path: VolunteerProfilePageEditWidget.routePath,
-      builder: (context, params) => VolunteerProfilePageEditWidget(),
+      builder: (context, params) => const VolunteerProfilePageEditWidget(),
     ),
     FFRoute(
       name: OrganizationProfileWidget.routeName,
@@ -145,12 +145,12 @@ GoRouter createRouter(AppStateNotifier appStateNotifier) => GoRouter(
     FFRoute(
       name: PhoneNumberSignInWidget.routeName,
       path: PhoneNumberSignInWidget.routePath,
-      builder: (context, params) => PhoneNumberSignInWidget(),
+      builder: (context, params) => const PhoneNumberSignInWidget(),
     ),
     FFRoute(
       name: SMSCodeVerificationWidget.routeName,
       path: SMSCodeVerificationWidget.routePath,
-      builder: (context, params) => SMSCodeVerificationWidget(),
+      builder: (context, params) => const SMSCodeVerificationWidget(),
     ),
   ].map((r) => r.toRoute(appStateNotifier)).toList(),
 );

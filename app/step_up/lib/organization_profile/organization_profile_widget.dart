@@ -8,7 +8,6 @@ import 'package:flutter/material.dart';
 import 'package:google_fonts/google_fonts.dart';
 import 'package:provider/provider.dart';
 import 'organization_profile_model.dart';
-import '/organization_profile_page_edit/organization_profile_page_edit_widget.dart';
 export 'organization_profile_model.dart';
 
 class OrganizationProfileWidget extends StatefulWidget {

@@ -6,4 +6,16 @@ export '/sign_up/sign_up_widget.dart' show SignUpWidget;
 export '/initial/initial_widget.dart' show InitialWidget;
 export '/pages/set_up_organization/set_up_organization_widget.dart'
     show SetUpOrganizationWidget;
-export '/pages/user_profile/user_profile_widget.dart' show UserProfileWidget;
+export '/volunteer_profile_page_edit/volunteer_profile_page_edit_widget.dart'
+    show VolunteerProfilePageEditWidget;
+export '/organization_profile/organization_profile_widget.dart'
+    show OrganizationProfileWidget;
+export '/volunteer_profile/volunteer_profile_widget.dart'
+    show VolunteerProfileWidget;
+export '/pages/first_page/first_page_widget.dart' show FirstPageWidget;
+export '/organization_profile_page_edit/organization_profile_page_edit_widget.dart'
+    show OrganizationProfilePageEditWidget;
+export '/phone_number_sign_in/phone_number_sign_in_widget.dart'
+    show PhoneNumberSignInWidget;
+export '/s_m_s_code_verification/s_m_s_code_verification_widget.dart'
+    show SMSCodeVerificationWidget;

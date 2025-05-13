@@ -71,6 +71,11 @@ class UsersRecord extends FirestoreRecord {
   String get areassOfInterest => _areassOfInterest ?? '';
   bool hasAreassOfInterest() => _areassOfInterest != null;
 
+  // "website" field.
+  String? _website;
+  String get website => _website ?? '';
+  bool hasWebsite() => _website != null;
+
   void _initializeFields() {
     _email = snapshotData['email'] as String?;
     _password = snapshotData['password'] as String?;
@@ -83,6 +88,7 @@ class UsersRecord extends FirestoreRecord {
     _phoneNumber = snapshotData['phone_number'] as String?;
     _userType = snapshotData['user_type'] as String?;
     _areassOfInterest = snapshotData['areass_of_interest'] as String?;
+    _website = snapshotData['website'] as String?;
   }
 
   static CollectionReference get collection =>
@@ -130,6 +136,7 @@ Map<String, dynamic> createUsersRecordData({
   String? phoneNumber,
   String? userType,
   String? areassOfInterest,
+  String? website,
 }) {
   final firestoreData = mapToFirestore(
     <String, dynamic>{
@@ -144,6 +151,7 @@ Map<String, dynamic> createUsersRecordData({
       'phone_number': phoneNumber,
       'user_type': userType,
       'areass_of_interest': areassOfInterest,
+      'website': website,
     }.withoutNulls,
   );
 
@@ -165,7 +173,8 @@ class UsersRecordDocumentEquality implements Equality<UsersRecord> {
         e1?.photoUrl == e2?.photoUrl &&
         e1?.phoneNumber == e2?.phoneNumber &&
         e1?.userType == e2?.userType &&
-        e1?.areassOfInterest == e2?.areassOfInterest;
+        e1?.areassOfInterest == e2?.areassOfInterest &&
+        e1?.website == e2?.website;
   }
 
   @override
@@ -180,7 +189,8 @@ class UsersRecordDocumentEquality implements Equality<UsersRecord> {
         e?.photoUrl,
         e?.phoneNumber,
         e?.userType,
-        e?.areassOfInterest
+        e?.areassOfInterest,
+        e?.website
       ]);
 
   @override

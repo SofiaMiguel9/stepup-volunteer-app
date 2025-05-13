@@ -3,16 +3,18 @@ import 'package:step_up/flutter_flow/flutter_flow_theme.dart';
 import 'package:step_up/flutter_flow/flutter_flow_util.dart';
 
 class LandingPageOrganizationWidget extends StatefulWidget {
-  const LandingPageOrganizationWidget({Key? key}) : super(key: key);
+  const LandingPageOrganizationWidget({super.key});
 
   static String routeName = 'OrganizationPage';
   static String routePath = '/organization';
->>>>>>> Stashed changes
 
   @override
-  State<LandingPageOrganizationWidget> createState() => _LandingPageOrganizationWidgetState();
+  State<LandingPageOrganizationWidget> createState() =>
+      _LandingPageOrganizationWidgetState();
 }
 
+class _LandingPageOrganizationWidgetState
+    extends State<LandingPageOrganizationWidget> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
@@ -33,15 +35,14 @@ class LandingPageOrganizationWidget extends StatefulWidget {
         child: Text(
           'No events yet.',
           style: FlutterFlowTheme.of(context).bodyMedium,
->>>>>>> Stashed changes
         ),
       ),
       floatingActionButton: FloatingActionButton(
         onPressed: () {
-          context.pushNamed('NewEvent'); // Certifica-te que esta rota existe!
+          context.pushNamed('NewEvent'); 
         },
-        child: const Icon(Icons.add),
         backgroundColor: FlutterFlowTheme.of(context).primary,
+        child: const Icon(Icons.add),
       ),
     );
   }

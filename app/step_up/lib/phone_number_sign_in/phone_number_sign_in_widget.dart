@@ -7,7 +7,6 @@ import '/index.dart';
 import 'package:flutter/material.dart';
 import 'package:google_fonts/google_fonts.dart';
 import 'package:provider/provider.dart';
-import '/s_m_s_code_verification/s_m_s_code_verification_widget.dart';
 import 'phone_number_sign_in_model.dart';
 export 'phone_number_sign_in_model.dart';
 

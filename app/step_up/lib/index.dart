@@ -15,7 +15,4 @@ export '/volunteer_profile/volunteer_profile_widget.dart'
 export '/pages/first_page/first_page_widget.dart' show FirstPageWidget;
 export '/organization_profile_page_edit/organization_profile_page_edit_widget.dart'
     show OrganizationProfilePageEditWidget;
-export '/phone_number_sign_in/phone_number_sign_in_widget.dart'
-    show PhoneNumberSignInWidget;
-export '/s_m_s_code_verification/s_m_s_code_verification_widget.dart'
-    show SMSCodeVerificationWidget;
+export '/pages/landing_page_volunteer/landing_page_volunteer_widget.dart' show LandingPageVolunteerContent;

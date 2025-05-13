@@ -147,16 +147,6 @@ GoRouter createRouter(AppStateNotifier appStateNotifier) => GoRouter(
           path: OrganizationProfilePageEditWidget.routePath,
           builder: (context, params) => OrganizationProfilePageEditWidget(),
         ),
-        FFRoute(
-          name: PhoneNumberSignInWidget.routeName,
-          path: PhoneNumberSignInWidget.routePath,
-          builder: (context, params) => PhoneNumberSignInWidget(),
-        ),
-        FFRoute(
-          name: SMSCodeVerificationWidget.routeName,
-          path: SMSCodeVerificationWidget.routePath,
-          builder: (context, params) => SMSCodeVerificationWidget(),
-        )
       ].map((r) => r.toRoute(appStateNotifier)).toList(),
     );
 

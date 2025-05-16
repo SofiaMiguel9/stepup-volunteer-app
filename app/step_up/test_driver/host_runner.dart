@@ -1,4 +1,3 @@
-// THIS FILE RUNS ON THE HOST COMPUTER.  
 import 'package:gherkin/gherkin.dart';
 import 'package:flutter_gherkin/flutter_gherkin.dart';
 import 'steps/host_steps.dart';          // UI-only steps (pure Dart)

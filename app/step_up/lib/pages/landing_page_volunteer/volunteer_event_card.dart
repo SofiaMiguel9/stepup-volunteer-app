@@ -136,7 +136,7 @@ class VolunteerEventCard extends StatelessWidget {
       'Arts, Culture and Religious': 'assets/images/arts_culture_mdpi.webp',
     };
 
-    final assetPath = assetMap[event.eventType]!;
+    final assetPath = assetMap[event.eventType] ?? 'assets/images/default.webp';
 
     return GestureDetector(
       onTap: () => _showDetails(context),

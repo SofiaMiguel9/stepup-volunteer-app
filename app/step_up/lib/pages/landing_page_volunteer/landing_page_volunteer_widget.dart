@@ -50,7 +50,7 @@ class LandingPageVolunteerContent extends StatelessWidget {
                     style: TextStyle(
                       fontSize: 16,
                       fontWeight: FontWeight.bold,
-                      color: Colors.white,
+                      color: Colors.grey,
                     ),
                   ),
                 ),
@@ -63,6 +63,7 @@ class LandingPageVolunteerContent extends StatelessWidget {
                   },
                   decoration: InputDecoration(
                     hintText: 'Enter keywords...',
+                    hintStyle: const TextStyle(color: Colors.grey, fontStyle: FontStyle.italic),
                     filled: true,
                     fillColor: Colors.white,
                     enabledBorder: OutlineInputBorder(
@@ -86,7 +87,7 @@ class LandingPageVolunteerContent extends StatelessWidget {
                     style: TextStyle(
                       fontSize: 16,
                       fontWeight: FontWeight.bold,
-                      color: Colors.white,
+                      color: Colors.grey,
                     ),
                   ),
                 ),
@@ -97,6 +98,7 @@ class LandingPageVolunteerContent extends StatelessWidget {
                   value: model.selectedEventType,
                   decoration: InputDecoration(
                     hintText: 'Select an event type',
+                    hintStyle: const TextStyle(color: Colors.grey, fontStyle: FontStyle.italic),
                     floatingLabelBehavior: FloatingLabelBehavior.always,
                     filled: true,
                     fillColor: Colors.white,
@@ -114,7 +116,7 @@ class LandingPageVolunteerContent extends StatelessWidget {
                   items: const [
                     DropdownMenuItem<String>(
                       value: null,
-                      child: Text('All Event Types'),
+                      child: Text('All Event Types', style: TextStyle(color: Colors.grey, fontStyle: FontStyle.italic),),
                     ),
                     DropdownMenuItem<String>(
                       value: 'Healthcare and Elderly Care',

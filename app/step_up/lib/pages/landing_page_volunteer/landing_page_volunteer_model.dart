@@ -1,4 +1,5 @@
 import 'dart:async';
+import 'package:cloud_firestore/cloud_firestore.dart';
 import 'package:flutter/foundation.dart';
 import 'package:step_up/backend/schema/events_record.dart';
 
@@ -30,6 +31,20 @@ class LandingPageVolunteerModel extends ChangeNotifier {
     // Query: fetch all events with status "open".
     final query = EventsRecord.collection.where('status', isEqualTo: 'open');
     _subscription = query.snapshots().listen((snapshot) {
+      final now = DateTime.now();
+      // 1) Auto‐close logic
+      for (final doc in snapshot.docs) {
+        final data = doc.data() as Map<String, dynamic>;
+        final int needed = data['number_of_volunteers_needed'] as int? ?? 0;
+        final Timestamp? ts = data['end_date'] as Timestamp?;
+        final bool ended = ts != null && ts.toDate().isBefore(now);
+        final String status = data['status'] as String? ?? 'open';
+
+        if ((needed <= 0 || ended) && status != 'closed') {
+          doc.reference.update({'status': 'closed'});
+        }
+      }
+
       if (kDebugMode) {
         print(
             'Volunteer Model: Snapshot received with ${snapshot.docs.length} docs');

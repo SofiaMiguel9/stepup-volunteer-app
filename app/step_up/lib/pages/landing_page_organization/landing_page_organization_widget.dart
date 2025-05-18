@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:intl/intl.dart';
 import 'package:provider/provider.dart';
 import 'package:step_up/backend/schema/events_record.dart';
+import 'package:step_up/pages/landing_page_organization/applications_list.dart';
 import 'package:step_up/pages/landing_page_organization/edit_event/edit_event_model.dart';
 import 'package:step_up/pages/landing_page_organization/edit_event/edit_event_widget.dart';
 import 'package:step_up/pages/landing_page_organization/landing_page_organization_model.dart';
@@ -243,11 +244,30 @@ class EventCard extends StatelessWidget {
                               style: ElevatedButton.styleFrom(
                                 backgroundColor: Colors.white70,
                                 foregroundColor: Colors.black87,
-                                minimumSize: const Size(60, 32),
+                                minimumSize: const Size(48, 32),
                                 padding: const EdgeInsets.symmetric(
                                     horizontal: 12, vertical: 8),
                               ),
                               child: const Text('Edit'),
+                            ),
+                            ElevatedButton(
+                              onPressed: () {
+                                Navigator.push(
+                                  context,
+                                  MaterialPageRoute(
+                                    builder: (_) =>
+                                        ApplicationsListPage(event: event),
+                                  ),
+                                );
+                              },
+                              style: ElevatedButton.styleFrom(
+                                backgroundColor: Colors.white70,
+                                foregroundColor: Colors.black87,
+                                minimumSize: const Size(48, 32),
+                                padding: const EdgeInsets.symmetric(
+                                    horizontal: 12, vertical: 8),
+                              ),
+                              child: const Text('View Applications'),
                             ),
                           ],
                         ),

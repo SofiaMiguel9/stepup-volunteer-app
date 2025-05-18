@@ -496,7 +496,7 @@ class _ChangeEmailWidgetState extends State<ChangeEmailWidget> {
                   alignment: AlignmentDirectional(0, 0),
                   child: FFButtonWidget(
                     onPressed: () async {
-                      // Verificação de campos vazios
+
                       if (_model.textController1.text.isEmpty ||
                           _model.textController2.text.isEmpty ||
                           _model.textController3.text.isEmpty) {
@@ -509,7 +509,7 @@ class _ChangeEmailWidgetState extends State<ChangeEmailWidget> {
                       }
 
                       try {
-                        // Obter o usuário nativo do Firebase
+
                         final User? firebaseUser = FirebaseAuth.instance.currentUser;
                         
                         if (firebaseUser == null) {
@@ -538,29 +538,13 @@ class _ChangeEmailWidgetState extends State<ChangeEmailWidget> {
                         await firebaseUser.reauthenticateWithCredential(credential);
 
                         await firebaseUser.verifyBeforeUpdateEmail(_model.textController3.text);
-                        ScaffoldMessenger.of(context).showSnackBar(
-                          SnackBar(
-                            content: Text('Email de verificação enviado! Confirme o novo email e faça logout/login para atualizar.'),
-                          ),
-                        );
-
-                        final user = FirebaseAuth.instance.currentUser;
-                        final newEmail = user?.email;
-
-                      if (user != null && newEmail != null) {
-                        await FirebaseFirestore.instance
-                            .collection('users')
-                            .doc(user.uid)
-                            .update({'email': newEmail});
-                      }
-
 
                         if (context.mounted) {
                           ScaffoldMessenger.of(context).showSnackBar(
-                            SnackBar(content: Text('Verification link sent to new email')),
+                            SnackBar(content: Text('Verification email sent! Please confirm the new email and log out/in to update.')),
                           );
                           
-                          context.pushNamed(OrganizationProfilePageEditWidget.routeName);
+                          context.pushNamed(OrganizationProfileWidget.routeName);
                         }
                       } on FirebaseAuthException catch (e) {
                         String errorMessage = 'Error changing email';

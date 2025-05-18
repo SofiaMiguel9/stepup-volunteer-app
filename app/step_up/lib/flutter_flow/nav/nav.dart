@@ -147,6 +147,11 @@ GoRouter createRouter(AppStateNotifier appStateNotifier) => GoRouter(
           path: OrganizationProfilePageEditWidget.routePath,
           builder: (context, params) => OrganizationProfilePageEditWidget(),
         ),
+        FFRoute(
+          name: ChangeEmailWidget.routeName,
+          path: ChangeEmailWidget.routePath,
+          builder: (context, params) => ChangeEmailWidget(),
+        )
       ].map((r) => r.toRoute(appStateNotifier)).toList(),
     );
 

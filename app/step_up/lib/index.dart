@@ -16,3 +16,5 @@ export '/pages/first_page/first_page_widget.dart' show FirstPageWidget;
 export '/organization_profile_page_edit/organization_profile_page_edit_widget.dart'
     show OrganizationProfilePageEditWidget;
 export '/pages/landing_page_volunteer/landing_page_volunteer_widget.dart' show LandingPageVolunteerContent;
+export '/organization_profile_page_edit/change_email_widget.dart' show ChangeEmailWidget;
+

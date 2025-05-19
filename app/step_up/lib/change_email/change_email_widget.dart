@@ -84,8 +84,15 @@ class _ChangeEmailWidgetState extends State<ChangeEmailWidget> {
                             size: 24,
                           ),
                           onPressed: () async {
-                            context.pushNamed(
-                                OrganizationProfilePageEditWidget.routeName);
+                            if (valueOrDefault(
+                                    currentUserDocument?.userType, '') ==
+                                'Volunteer') {
+                              context.pushNamed(
+                                  VolunteerProfilePageEditWidget.routeName);
+                            } else {
+                              context.pushNamed(
+                                  OrganizationProfilePageEditWidget.routeName);
+                            }
                           },
                         ),
                       ),
@@ -544,7 +551,15 @@ class _ChangeEmailWidgetState extends State<ChangeEmailWidget> {
                             SnackBar(content: Text('Verification email sent! Please confirm the new email and log out/in to update.')),
                           );
                           
-                          context.pushNamed(OrganizationProfileWidget.routeName);
+                          if (valueOrDefault(
+                                    currentUserDocument?.userType, '') ==
+                                'Volunteer') {
+                              context.pushNamed(
+                                  VolunteerProfileWidget.routeName);
+                            } else {
+                              context.pushNamed(
+                                  OrganizationProfileWidget.routeName);
+                            }
                         }
                       } on FirebaseAuthException catch (e) {
                         String errorMessage = 'Error changing email';

@@ -1,13 +1,12 @@
 import 'package:flutter/gestures.dart';
 import 'package:flutter/material.dart';
-
+import 'history_page/history_page_widget.dart';
 import 'package:flutter_localizations/flutter_localizations.dart';
 import 'package:flutter_web_plugins/url_strategy.dart';
 import 'package:firebase_core/firebase_core.dart';
 import 'auth/firebase_auth/firebase_user_provider.dart';
 import 'auth/firebase_auth/auth_util.dart';
 import 'pages/landing_page_organization/landing_page_organization_widget.dart';
-
 import 'backend/firebase/firebase_config.dart';
 import '/flutter_flow/flutter_flow_theme.dart';
 import 'flutter_flow/flutter_flow_util.dart';
@@ -145,9 +144,9 @@ class _NavBarPageState extends State<NavBarPage> {
 
     final tabs = {
       'Events': isOrg
-          ? const LandingPageOrganizationWidget()
+          ? const OrganizationLandingPage()
           : const VolunteerLandingPage(),
-      'History': const SizedBox(), // ainda sem implementação
+      'History': const HistoryPageWidget(),
       'Profile': isOrg
           ? const OrganizationProfileWidget()
           : const VolunteerProfileWidget(),
@@ -177,15 +176,15 @@ class _NavBarPageState extends State<NavBarPage> {
         items: [
           FloatingNavbarItem(
             icon: Icons.event_note_outlined,
-            title: 'Eventos',
+            title: 'Events',
           ),
           FloatingNavbarItem(
             icon: Icons.favorite_border,
-            title: 'Histórico',
+            title: 'History',
           ),
           FloatingNavbarItem(
             icon: Icons.person_outline,
-            title: 'Perfil',
+            title: 'Profile',
           ),
         ],
       ),

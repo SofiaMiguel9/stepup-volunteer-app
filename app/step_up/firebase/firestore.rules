@@ -1,11 +1,76 @@
 rules_version = '2';
+
 service cloud.firestore {
   match /databases/{database}/documents {
-    match /users/{document} {
-      allow create: if request.auth != null;
-      allow read: if request.auth.uid == document;
-      allow write: if false;
+    match /users/{userId} {
+      allow create: if request.auth != null && request.auth.uid == userId;
+      allow read: if request.auth != null;
+      allow update, delete: if request.auth != null && request.auth.uid == userId;
+    }
+    
+    match /events/{eventId} {
+      // Allow read if the authenticated user's UID is the orgUserRef id.
+      allow read: if request.auth != null && request.auth.uid == resource.data.orgUserRef.id;
+      
+      // Allow creation only if the logged‐in user's UID is the new event’s orgUserRef.
+      allow create: if request.auth != null
+                    && request.auth.uid == request.resource.data.orgUserRef.id;
+      
+      // Allow update only if:
+      // 1. The user is authenticated,
+      // 2. The logged‐in user's UID is the current event’s orgUserRef, and
+      // 3. The orgUserRef field is not modified.
+      allow update: if request.auth != null
+                    && request.auth.uid == resource.data.orgUserRef.id
+                    && request.resource.data.orgUserRef == resource.data.orgUserRef;
+      
+      // Not allow to delete:
       allow delete: if false;
     }
+    
+    match /applications/{applicationId} {
+    	// Allow to create only if:
+      // - The user is authenticated.
+      // - The new document’s user_id field is a reference to the current user's document.
+      allow create: if request.auth != null
+          // Verify that user_id in the new application points to the current user's document.
+          && request.resource.data.user_id == firestore.document('/users/' + request.auth.uid);
+          
+      // Allow to read if the user is authenticated and:
+      // - The user is the owner 
+      // - Or they are an admin 
+      allow read: if request.auth != null &&
+          (resource.data.user_id == firestore.document('/users/' + request.auth.uid)
+            || request.auth.token.admin == true);
+            
+      // Allow to updates if:
+      // - The user is authenticated,
+      // - They are the owner of the application, and
+      // - They do not change the user_id field.
+      allow update: if request.auth != null
+          && resource.data.user_id == firestore.document('/users/' + request.auth.uid)
+          && request.resource.data.user_id == resource.data.user_id;
+
+      // Allow deletion only for admins.
+      allow delete: if request.auth != null && request.auth.token.admin == true;
+    }
+
+    match /{document=**} {
+      allow read, write: if request.auth.token.email.matches("firebase@flutterflow.io");
+    }
+
+
+    // This rule allows anyone with your Firestore database reference to view, edit,
+    // and delete all data in your Firestore database. It is useful for getting
+    // started, but it is configured to expire after 30 days because it
+    // leaves your app open to attackers. At that time, all client
+    // requests to your Firestore database will be denied.
+    //
+    // Make sure to write security rules for your app before that time, or else
+    // all client requests to your Firestore database will be denied until you Update
+    // your rules
+     match /{document=**} {
+       allow read, write: if request.time < timestamp.date(2026, 4, 21);
+     }
   }
 }

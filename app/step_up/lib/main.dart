@@ -15,6 +15,10 @@ import 'package:google_fonts/google_fonts.dart';
 import 'package:floating_bottom_navigation_bar/floating_bottom_navigation_bar.dart';
 import 'flutter_flow/nav/nav.dart';
 import 'index.dart';
+import 'pages/landing_page_volunteer/landing_page_volunteer_widget.dart';
+import '/volunteer_profile/volunteer_profile_widget.dart';
+import '/organization_profile/organization_profile_widget.dart';
+
 
 void main() async {
   WidgetsFlutterBinding.ensureInitialized();

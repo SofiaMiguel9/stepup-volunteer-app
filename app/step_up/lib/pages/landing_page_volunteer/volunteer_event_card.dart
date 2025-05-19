@@ -1,3 +1,4 @@
+import 'package:cloud_firestore/cloud_firestore.dart';
 import 'package:flutter/material.dart';
 import 'package:intl/intl.dart';
 import 'package:step_up/backend/schema/events_record.dart';
@@ -61,6 +62,36 @@ class VolunteerEventCard extends StatelessWidget {
                     .textTheme
                     .bodySmall
                     ?.copyWith(fontStyle: FontStyle.italic),
+              ),
+              const SizedBox(height: 8),
+              // **Organization name**
+              FutureBuilder<DocumentSnapshot>(
+                future: event.orgUserRef?.get(),
+                builder: (ctx, orgSnap) {
+                  String orgName = 'Unknown organization';
+                  if (orgSnap.connectionState == ConnectionState.waiting) {
+                    orgName = 'Loading organization…';
+                  } else if (orgSnap.hasError) {
+                    orgName = 'Organization info unavailable';
+                  } else if (orgSnap.hasData &&
+                      orgSnap.data!.data() is Map<String, dynamic>) {
+                    final data = orgSnap.data!.data()! as Map<String, dynamic>;
+                    orgName = data['full_name'] ??
+                        data['displayName'] ??
+                        data['name'] ??
+                        'Unknown organization';
+                  }
+                  return Row(
+                    children: [
+                      const Icon(Icons.business, size: 20),
+                      const SizedBox(width: 4),
+                      Text(
+                        orgName,
+                        style: Theme.of(context).textTheme.bodyMedium,
+                      ),
+                    ],
+                  );
+                },
               ),
               const Divider(height: 24),
               // Location row
@@ -136,7 +167,7 @@ class VolunteerEventCard extends StatelessWidget {
       'Arts, Culture and Religious': 'assets/images/arts_culture_mdpi.webp',
     };
 
-    final assetPath = assetMap[event.eventType]!;
+    final assetPath = assetMap[event.eventType] ?? 'assets/images/default.webp';
 
     return GestureDetector(
       onTap: () => _showDetails(context),

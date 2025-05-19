@@ -10,6 +10,7 @@ import 'package:cloud_firestore/cloud_firestore.dart';
 import 'package:flutter/material.dart';
 import 'package:google_fonts/google_fonts.dart';
 import 'package:provider/provider.dart';
+
 import 'organization_profile_page_edit_model.dart';
 export 'organization_profile_page_edit_model.dart';
 
@@ -71,29 +72,27 @@ class _OrganizationProfilePageEditWidgetState
         body: SafeArea(
           top: true,
           child: Align(
-            alignment: AlignmentDirectional(0.0, -1.0),
+            alignment: AlignmentDirectional(0, -1),
             child: SingleChildScrollView(
               child: Column(
                 mainAxisSize: MainAxisSize.max,
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
                   Padding(
-                    padding:
-                        EdgeInsetsDirectional.fromSTEB(0.0, 30.0, 0.0, 0.0),
+                    padding: EdgeInsetsDirectional.fromSTEB(0, 30, 0, 0),
                     child: Row(
                       mainAxisSize: MainAxisSize.max,
                       children: [
                         Padding(
-                          padding: EdgeInsetsDirectional.fromSTEB(
-                              10.0, 0.0, 0.0, 0.0),
+                          padding: EdgeInsetsDirectional.fromSTEB(10, 0, 0, 0),
                           child: FlutterFlowIconButton(
-                            borderRadius: 100.0,
-                            buttonSize: 40.0,
+                            borderRadius: 100,
+                            buttonSize: 40,
                             fillColor: FlutterFlowTheme.of(context).alternate,
                             icon: Icon(
                               Icons.arrow_back,
                               color: FlutterFlowTheme.of(context).secondaryText,
-                              size: 24.0,
+                              size: 24,
                             ),
                             onPressed: () async {
                               context.pushNamed(
@@ -102,8 +101,7 @@ class _OrganizationProfilePageEditWidgetState
                           ),
                         ),
                         Padding(
-                          padding: EdgeInsetsDirectional.fromSTEB(
-                              20.0, 0.0, 0.0, 0.0),
+                          padding: EdgeInsetsDirectional.fromSTEB(20, 0, 0, 0),
                           child: Text(
                             'Edit Profile',
                             style: FlutterFlowTheme.of(context)
@@ -115,7 +113,7 @@ class _OrganizationProfilePageEditWidgetState
                                         .bodyMedium
                                         .fontStyle,
                                   ),
-                                  fontSize: 25.0,
+                                  fontSize: 25,
                                   letterSpacing: 0.0,
                                   fontWeight: FontWeight.w600,
                                   fontStyle: FlutterFlowTheme.of(context)
@@ -128,12 +126,101 @@ class _OrganizationProfilePageEditWidgetState
                     ),
                   ),
                   Divider(
-                    thickness: 3.0,
+                    thickness: 3,
                     color: FlutterFlowTheme.of(context).alternate,
                   ),
                   Padding(
-                    padding:
-                        EdgeInsetsDirectional.fromSTEB(50.0, 30.0, 0.0, 10.0),
+                    padding: EdgeInsetsDirectional.fromSTEB(0, 30, 0, 10),
+                    child: Row(
+                      mainAxisSize: MainAxisSize.max,
+                      children: [
+                        Padding(
+                          padding: EdgeInsetsDirectional.fromSTEB(50, 0, 10, 0),
+                          child: Text(
+                            'Email',
+                            style: FlutterFlowTheme.of(context)
+                                .bodyMedium
+                                .override(
+                                  font: GoogleFonts.inter(
+                                    fontWeight: FontWeight.w600,
+                                    fontStyle: FlutterFlowTheme.of(context)
+                                        .bodyMedium
+                                        .fontStyle,
+                                  ),
+                                  fontSize: 18,
+                                  letterSpacing: 0.0,
+                                  fontWeight: FontWeight.w600,
+                                  fontStyle: FlutterFlowTheme.of(context)
+                                      .bodyMedium
+                                      .fontStyle,
+                                ),
+                          ),
+                        ),
+                        FFButtonWidget(
+                          onPressed: () async {
+                            context.pushNamed(ChangeEmailWidget.routeName);
+                          },
+                          text: 'Change Email',
+                          options: FFButtonOptions(
+                            height: 30,
+                            padding:
+                                EdgeInsetsDirectional.fromSTEB(16, 0, 16, 0),
+                            iconPadding:
+                                EdgeInsetsDirectional.fromSTEB(0, 0, 0, 0),
+                            color: Color(0xFF2B72B4),
+                            textStyle: FlutterFlowTheme.of(context)
+                                .titleSmall
+                                .override(
+                                  font: GoogleFonts.interTight(
+                                    fontWeight: FlutterFlowTheme.of(context)
+                                        .titleSmall
+                                        .fontWeight,
+                                    fontStyle: FlutterFlowTheme.of(context)
+                                        .titleSmall
+                                        .fontStyle,
+                                  ),
+                                  color: Colors.white,
+                                  fontSize: 14,
+                                  letterSpacing: 0.0,
+                                  fontWeight: FlutterFlowTheme.of(context)
+                                      .titleSmall
+                                      .fontWeight,
+                                  fontStyle: FlutterFlowTheme.of(context)
+                                      .titleSmall
+                                      .fontStyle,
+                                ),
+                            elevation: 0,
+                            borderRadius: BorderRadius.circular(10),
+                          ),
+                        ),
+                      ],
+                    ),
+                  ),
+                  Padding(
+                    padding: EdgeInsetsDirectional.fromSTEB(50, 0, 0, 20),
+                    child: Text(
+                      currentUserEmail,
+                      style: FlutterFlowTheme.of(context).bodyMedium.override(
+                            font: GoogleFonts.inter(
+                              fontWeight: FlutterFlowTheme.of(context)
+                                  .bodyMedium
+                                  .fontWeight,
+                              fontStyle: FlutterFlowTheme.of(context)
+                                  .bodyMedium
+                                  .fontStyle,
+                            ),
+                            letterSpacing: 0.0,
+                            fontWeight: FlutterFlowTheme.of(context)
+                                .bodyMedium
+                                .fontWeight,
+                            fontStyle: FlutterFlowTheme.of(context)
+                                .bodyMedium
+                                .fontStyle,
+                          ),
+                    ),
+                  ),
+                  Padding(
+                    padding: EdgeInsetsDirectional.fromSTEB(50, 0, 0, 10),
                     child: Text(
                       'Name',
                       style: FlutterFlowTheme.of(context).bodyMedium.override(
@@ -143,7 +230,7 @@ class _OrganizationProfilePageEditWidgetState
                                   .bodyMedium
                                   .fontStyle,
                             ),
-                            fontSize: 18.0,
+                            fontSize: 18,
                             letterSpacing: 0.0,
                             fontWeight: FontWeight.w600,
                             fontStyle: FlutterFlowTheme.of(context)
@@ -153,11 +240,10 @@ class _OrganizationProfilePageEditWidgetState
                     ),
                   ),
                   Padding(
-                    padding:
-                        EdgeInsetsDirectional.fromSTEB(50.0, 0.0, 0.0, 20.0),
+                    padding: EdgeInsetsDirectional.fromSTEB(50, 0, 0, 20),
                     child: AuthUserStreamWidget(
                       builder: (context) => Container(
-                        width: 300.0,
+                        width: 300,
                         child: TextFormField(
                           controller: _model.textController1,
                           focusNode: _model.textFieldFocusNode1,
@@ -184,7 +270,6 @@ class _OrganizationProfilePageEditWidgetState
                                       .labelMedium
                                       .fontStyle,
                                 ),
-                            hintText: 'TextField',
                             hintStyle: FlutterFlowTheme.of(context)
                                 .labelMedium
                                 .override(
@@ -207,30 +292,30 @@ class _OrganizationProfilePageEditWidgetState
                             enabledBorder: OutlineInputBorder(
                               borderSide: BorderSide(
                                 color: Color(0x00000000),
-                                width: 1.0,
+                                width: 1,
                               ),
-                              borderRadius: BorderRadius.circular(8.0),
+                              borderRadius: BorderRadius.circular(8),
                             ),
                             focusedBorder: OutlineInputBorder(
                               borderSide: BorderSide(
                                 color: Color(0x00000000),
-                                width: 1.0,
+                                width: 1,
                               ),
-                              borderRadius: BorderRadius.circular(8.0),
+                              borderRadius: BorderRadius.circular(8),
                             ),
                             errorBorder: OutlineInputBorder(
                               borderSide: BorderSide(
                                 color: FlutterFlowTheme.of(context).error,
-                                width: 1.0,
+                                width: 1,
                               ),
-                              borderRadius: BorderRadius.circular(8.0),
+                              borderRadius: BorderRadius.circular(8),
                             ),
                             focusedErrorBorder: OutlineInputBorder(
                               borderSide: BorderSide(
                                 color: FlutterFlowTheme.of(context).error,
-                                width: 1.0,
+                                width: 1,
                               ),
-                              borderRadius: BorderRadius.circular(8.0),
+                              borderRadius: BorderRadius.circular(8),
                             ),
                             filled: true,
                             fillColor: FlutterFlowTheme.of(context)
@@ -262,8 +347,7 @@ class _OrganizationProfilePageEditWidgetState
                     ),
                   ),
                   Padding(
-                    padding:
-                        EdgeInsetsDirectional.fromSTEB(50.0, 0.0, 0.0, 10.0),
+                    padding: EdgeInsetsDirectional.fromSTEB(50, 0, 0, 10),
                     child: Text(
                       'Phone number',
                       style: FlutterFlowTheme.of(context).bodyMedium.override(
@@ -273,7 +357,7 @@ class _OrganizationProfilePageEditWidgetState
                                   .bodyMedium
                                   .fontStyle,
                             ),
-                            fontSize: 18.0,
+                            fontSize: 18,
                             letterSpacing: 0.0,
                             fontWeight: FontWeight.w600,
                             fontStyle: FlutterFlowTheme.of(context)
@@ -283,11 +367,10 @@ class _OrganizationProfilePageEditWidgetState
                     ),
                   ),
                   Padding(
-                    padding:
-                        EdgeInsetsDirectional.fromSTEB(50.0, 0.0, 0.0, 20.0),
+                    padding: EdgeInsetsDirectional.fromSTEB(50, 0, 0, 20),
                     child: AuthUserStreamWidget(
                       builder: (context) => Container(
-                        width: 300.0,
+                        width: 300,
                         child: TextFormField(
                           controller: _model.textController2,
                           focusNode: _model.textFieldFocusNode2,
@@ -314,7 +397,6 @@ class _OrganizationProfilePageEditWidgetState
                                       .labelMedium
                                       .fontStyle,
                                 ),
-                            hintText: 'TextField',
                             hintStyle: FlutterFlowTheme.of(context)
                                 .labelMedium
                                 .override(
@@ -337,30 +419,30 @@ class _OrganizationProfilePageEditWidgetState
                             enabledBorder: OutlineInputBorder(
                               borderSide: BorderSide(
                                 color: Color(0x00000000),
-                                width: 1.0,
+                                width: 1,
                               ),
-                              borderRadius: BorderRadius.circular(8.0),
+                              borderRadius: BorderRadius.circular(8),
                             ),
                             focusedBorder: OutlineInputBorder(
                               borderSide: BorderSide(
                                 color: Color(0x00000000),
-                                width: 1.0,
+                                width: 1,
                               ),
-                              borderRadius: BorderRadius.circular(8.0),
+                              borderRadius: BorderRadius.circular(8),
                             ),
                             errorBorder: OutlineInputBorder(
                               borderSide: BorderSide(
                                 color: FlutterFlowTheme.of(context).error,
-                                width: 1.0,
+                                width: 1,
                               ),
-                              borderRadius: BorderRadius.circular(8.0),
+                              borderRadius: BorderRadius.circular(8),
                             ),
                             focusedErrorBorder: OutlineInputBorder(
                               borderSide: BorderSide(
                                 color: FlutterFlowTheme.of(context).error,
-                                width: 1.0,
+                                width: 1,
                               ),
-                              borderRadius: BorderRadius.circular(8.0),
+                              borderRadius: BorderRadius.circular(8),
                             ),
                             filled: true,
                             fillColor: FlutterFlowTheme.of(context)
@@ -392,8 +474,7 @@ class _OrganizationProfilePageEditWidgetState
                     ),
                   ),
                   Padding(
-                    padding:
-                        EdgeInsetsDirectional.fromSTEB(50.0, 0.0, 0.0, 10.0),
+                    padding: EdgeInsetsDirectional.fromSTEB(50, 0, 0, 10),
                     child: Text(
                       'Adress',
                       style: FlutterFlowTheme.of(context).bodyMedium.override(
@@ -403,7 +484,7 @@ class _OrganizationProfilePageEditWidgetState
                                   .bodyMedium
                                   .fontStyle,
                             ),
-                            fontSize: 18.0,
+                            fontSize: 18,
                             letterSpacing: 0.0,
                             fontWeight: FontWeight.w600,
                             fontStyle: FlutterFlowTheme.of(context)
@@ -413,11 +494,10 @@ class _OrganizationProfilePageEditWidgetState
                     ),
                   ),
                   Padding(
-                    padding:
-                        EdgeInsetsDirectional.fromSTEB(50.0, 0.0, 0.0, 20.0),
+                    padding: EdgeInsetsDirectional.fromSTEB(50, 0, 0, 20),
                     child: AuthUserStreamWidget(
                       builder: (context) => Container(
-                        width: 300.0,
+                        width: 300,
                         child: TextFormField(
                           controller: _model.textController3,
                           focusNode: _model.textFieldFocusNode3,
@@ -444,7 +524,6 @@ class _OrganizationProfilePageEditWidgetState
                                       .labelMedium
                                       .fontStyle,
                                 ),
-                            hintText: 'TextField',
                             hintStyle: FlutterFlowTheme.of(context)
                                 .labelMedium
                                 .override(
@@ -467,30 +546,30 @@ class _OrganizationProfilePageEditWidgetState
                             enabledBorder: OutlineInputBorder(
                               borderSide: BorderSide(
                                 color: Color(0x00000000),
-                                width: 1.0,
+                                width: 1,
                               ),
-                              borderRadius: BorderRadius.circular(8.0),
+                              borderRadius: BorderRadius.circular(8),
                             ),
                             focusedBorder: OutlineInputBorder(
                               borderSide: BorderSide(
                                 color: Color(0x00000000),
-                                width: 1.0,
+                                width: 1,
                               ),
-                              borderRadius: BorderRadius.circular(8.0),
+                              borderRadius: BorderRadius.circular(8),
                             ),
                             errorBorder: OutlineInputBorder(
                               borderSide: BorderSide(
                                 color: FlutterFlowTheme.of(context).error,
-                                width: 1.0,
+                                width: 1,
                               ),
-                              borderRadius: BorderRadius.circular(8.0),
+                              borderRadius: BorderRadius.circular(8),
                             ),
                             focusedErrorBorder: OutlineInputBorder(
                               borderSide: BorderSide(
                                 color: FlutterFlowTheme.of(context).error,
-                                width: 1.0,
+                                width: 1,
                               ),
-                              borderRadius: BorderRadius.circular(8.0),
+                              borderRadius: BorderRadius.circular(8),
                             ),
                             filled: true,
                             fillColor: FlutterFlowTheme.of(context)
@@ -522,8 +601,7 @@ class _OrganizationProfilePageEditWidgetState
                     ),
                   ),
                   Padding(
-                    padding:
-                        EdgeInsetsDirectional.fromSTEB(50.0, 0.0, 0.0, 10.0),
+                    padding: EdgeInsetsDirectional.fromSTEB(50, 0, 0, 10),
                     child: Text(
                       'Website',
                       style: FlutterFlowTheme.of(context).bodyMedium.override(
@@ -533,7 +611,7 @@ class _OrganizationProfilePageEditWidgetState
                                   .bodyMedium
                                   .fontStyle,
                             ),
-                            fontSize: 18.0,
+                            fontSize: 18,
                             letterSpacing: 0.0,
                             fontWeight: FontWeight.w600,
                             fontStyle: FlutterFlowTheme.of(context)
@@ -543,11 +621,10 @@ class _OrganizationProfilePageEditWidgetState
                     ),
                   ),
                   Padding(
-                    padding:
-                        EdgeInsetsDirectional.fromSTEB(50.0, 0.0, 0.0, 50.0),
+                    padding: EdgeInsetsDirectional.fromSTEB(50, 0, 0, 50),
                     child: AuthUserStreamWidget(
                       builder: (context) => Container(
-                        width: 300.0,
+                        width: 300,
                         child: TextFormField(
                           controller: _model.textController4,
                           focusNode: _model.textFieldFocusNode4,
@@ -597,30 +674,30 @@ class _OrganizationProfilePageEditWidgetState
                             enabledBorder: OutlineInputBorder(
                               borderSide: BorderSide(
                                 color: Color(0x00000000),
-                                width: 1.0,
+                                width: 1,
                               ),
-                              borderRadius: BorderRadius.circular(8.0),
+                              borderRadius: BorderRadius.circular(8),
                             ),
                             focusedBorder: OutlineInputBorder(
                               borderSide: BorderSide(
                                 color: Color(0x00000000),
-                                width: 1.0,
+                                width: 1,
                               ),
-                              borderRadius: BorderRadius.circular(8.0),
+                              borderRadius: BorderRadius.circular(8),
                             ),
                             errorBorder: OutlineInputBorder(
                               borderSide: BorderSide(
                                 color: FlutterFlowTheme.of(context).error,
-                                width: 1.0,
+                                width: 1,
                               ),
-                              borderRadius: BorderRadius.circular(8.0),
+                              borderRadius: BorderRadius.circular(8),
                             ),
                             focusedErrorBorder: OutlineInputBorder(
                               borderSide: BorderSide(
                                 color: FlutterFlowTheme.of(context).error,
-                                width: 1.0,
+                                width: 1,
                               ),
-                              borderRadius: BorderRadius.circular(8.0),
+                              borderRadius: BorderRadius.circular(8),
                             ),
                             filled: true,
                             fillColor: FlutterFlowTheme.of(context)
@@ -652,7 +729,7 @@ class _OrganizationProfilePageEditWidgetState
                     ),
                   ),
                   Align(
-                    alignment: AlignmentDirectional(0.0, 0.0),
+                    alignment: AlignmentDirectional(0, 0),
                     child: FFButtonWidget(
                       onPressed: () async {
                         await currentUserReference!
@@ -660,16 +737,17 @@ class _OrganizationProfilePageEditWidgetState
                           name: _model.textController1.text,
                           phoneNumber: _model.textController2.text,
                           address: _model.textController3.text,
+                          website: _model.textController4.text,
                         ));
+
+                        context.pushNamed(OrganizationProfileWidget.routeName);
                       },
                       text: 'save',
                       options: FFButtonOptions(
-                        width: 280.0,
-                        height: 40.0,
-                        padding: EdgeInsetsDirectional.fromSTEB(
-                            16.0, 0.0, 16.0, 0.0),
-                        iconPadding:
-                            EdgeInsetsDirectional.fromSTEB(0.0, 0.0, 0.0, 0.0),
+                        width: 280,
+                        height: 40,
+                        padding: EdgeInsetsDirectional.fromSTEB(16, 0, 16, 0),
+                        iconPadding: EdgeInsetsDirectional.fromSTEB(0, 0, 0, 0),
                         color: Color(0xFF2B72B4),
                         textStyle:
                             FlutterFlowTheme.of(context).titleSmall.override(
@@ -690,8 +768,8 @@ class _OrganizationProfilePageEditWidgetState
                                       .titleSmall
                                       .fontStyle,
                                 ),
-                        elevation: 0.0,
-                        borderRadius: BorderRadius.circular(20.0),
+                        elevation: 0,
+                        borderRadius: BorderRadius.circular(20),
                       ),
                     ),
                   ),

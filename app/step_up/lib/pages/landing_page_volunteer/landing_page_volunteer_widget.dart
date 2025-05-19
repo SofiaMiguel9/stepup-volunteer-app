@@ -50,7 +50,7 @@ class LandingPageVolunteerContent extends StatelessWidget {
                     style: TextStyle(
                       fontSize: 16,
                       fontWeight: FontWeight.bold,
-                      color: Colors.white,
+                      color: Colors.grey,
                     ),
                   ),
                 ),
@@ -61,8 +61,13 @@ class LandingPageVolunteerContent extends StatelessWidget {
                   onChanged: (value) {
                     model.updateSearchKeyword(value);
                   },
+                  style: const TextStyle(
+                    color: Colors.grey,
+                  ),
                   decoration: InputDecoration(
                     hintText: 'Enter keywords...',
+                    hintStyle: const TextStyle(
+                        color: Colors.grey, fontStyle: FontStyle.italic),
                     filled: true,
                     fillColor: Colors.white,
                     enabledBorder: OutlineInputBorder(
@@ -86,7 +91,7 @@ class LandingPageVolunteerContent extends StatelessWidget {
                     style: TextStyle(
                       fontSize: 16,
                       fontWeight: FontWeight.bold,
-                      color: Colors.white,
+                      color: Colors.grey,
                     ),
                   ),
                 ),
@@ -95,8 +100,14 @@ class LandingPageVolunteerContent extends StatelessWidget {
                 DropdownButtonFormField<String>(
                   key: const ValueKey('filter_dropdown'),
                   value: model.selectedEventType,
+                  iconEnabledColor: Colors.grey,
+                  style: const TextStyle(
+                    color: Colors.grey,
+                  ),
                   decoration: InputDecoration(
                     hintText: 'Select an event type',
+                    hintStyle: const TextStyle(
+                        color: Colors.grey, fontStyle: FontStyle.italic),
                     floatingLabelBehavior: FloatingLabelBehavior.always,
                     filled: true,
                     fillColor: Colors.white,
@@ -114,7 +125,11 @@ class LandingPageVolunteerContent extends StatelessWidget {
                   items: const [
                     DropdownMenuItem<String>(
                       value: null,
-                      child: Text('All Event Types'),
+                      child: Text(
+                        'All Event Types',
+                        style: TextStyle(
+                            color: Colors.grey, fontStyle: FontStyle.italic),
+                      ),
                     ),
                     DropdownMenuItem<String>(
                       value: 'Healthcare and Elderly Care',
@@ -198,52 +213,116 @@ class EventApplicationWidget extends StatefulWidget {
 class _EventApplicationWidgetState extends State<EventApplicationWidget> {
   final ApplicationsRepository _applicationsRepository =
       ApplicationsRepository();
+  bool _isApplying = false;
 
-  Future<void> onApplyButtonPressed() async {
-    bool alreadyApplied = await _applicationsRepository.hasUserApplied(
-      widget.currentUserRef,
-      widget.eventId,
-    );
+  late final Stream<QuerySnapshot> _applicationStream;
 
-    // Check if this widget is still mounted.
-    if (!mounted) return;
-
-    if (alreadyApplied) {
-      Navigator.of(context).pop();
-      ScaffoldMessenger.of(context).showSnackBar(
-        const SnackBar(
-            content: Text('You have already applied for this event.')),
-      );
-      return;
-    }
-
-    try {
-      await _applicationsRepository.createApplication(
-        currentUserRef: widget.currentUserRef,
-        eventId: widget.eventId,
-        applicationDate: DateTime.now(),
-        status: 'pending',
-      );
-
-      if (!mounted) return;
-      Navigator.of(context).pop();
-      ScaffoldMessenger.of(context).showSnackBar(
-        const SnackBar(content: Text('Application submitted successfully.')),
-      );
-    } catch (e) {
-      if (!mounted) return;
-      Navigator.of(context).pop();
-      ScaffoldMessenger.of(context).showSnackBar(
-        SnackBar(content: Text('Error submitting application: $e')),
-      );
-    }
+  @override
+  void initState() {
+    super.initState();
+    // Firestore query for “this user + this event”
+    _applicationStream = FirebaseFirestore.instance
+        .collection('applications')
+        .where('user_id', isEqualTo: widget.currentUserRef)
+        .where('event_id', isEqualTo: widget.eventId)
+        .limit(1)
+        .snapshots();
   }
 
   @override
   Widget build(BuildContext context) {
-    return ElevatedButton(
-      onPressed: onApplyButtonPressed,
-      child: const Text('Apply for Event'),
+    return StreamBuilder<QuerySnapshot>(
+      stream: _applicationStream,
+      builder: (context, snap) {
+        // 1) Still loading?
+        if (snap.connectionState == ConnectionState.waiting) {
+          return const ElevatedButton(
+            onPressed: null,
+            child: SizedBox(
+              width: 16,
+              height: 16,
+              child: CircularProgressIndicator(strokeWidth: 2),
+            ),
+          );
+        }
+
+        final docs = snap.data?.docs ?? [];
+        // 2) No application yet → show “Apply” button
+        if (docs.isEmpty) {
+          return ElevatedButton(
+            onPressed: _isApplying ? null : _onApplyPressed,
+            child: _isApplying
+                ? const SizedBox(
+                    width: 16,
+                    height: 16,
+                    child: CircularProgressIndicator(strokeWidth: 2),
+                  )
+                : const Text('Apply for Event'),
+          );
+        }
+
+        // 3) We have an application → show its live status
+        final appRecord = ApplicationsRecord.fromSnapshot(docs.first);
+        final status = appRecord.status;
+        late Color col;
+        switch (status) {
+          case 'approved':
+            col = Colors.green;
+            break;
+          case 'rejected':
+            col = Colors.red;
+            break;
+          default:
+            col = Colors.orange;
+        }
+        return Chip(
+          label: Text(status.toUpperCase()),
+          backgroundColor: col.withOpacity(0.2),
+          labelStyle: TextStyle(color: col, fontWeight: FontWeight.bold),
+        );
+      },
     );
+  }
+
+  Future<void> _onApplyPressed() async {
+    // Capture these before any awaits
+    final messenger = ScaffoldMessenger.of(context);
+    final navigator = Navigator.of(context);
+
+    setState(() => _isApplying = true);
+    try {
+      // Double-check no existing application slipped in
+      final already = await _applicationsRepository.hasUserApplied(
+        widget.currentUserRef,
+        widget.eventId,
+      );
+
+      if (already) {
+        navigator.pop();
+        messenger.showSnackBar(
+          const SnackBar(
+              content: Text('You have already applied for this event.')),
+        );
+      } else {
+        await _applicationsRepository.createApplication(
+          currentUserRef: widget.currentUserRef,
+          eventId: widget.eventId,
+          applicationDate: DateTime.now(),
+          status: 'pending',
+        );
+        navigator.pop();
+        messenger.showSnackBar(
+          const SnackBar(content: Text('Application submitted successfully.')),
+        );
+      }
+    } catch (e) {
+      // On error, still pop and show the error message
+      navigator.pop();
+      messenger.showSnackBar(
+        SnackBar(content: Text('Error submitting application: $e')),
+      );
+    } finally {
+      if (mounted) setState(() => _isApplying = false);
+    }
   }
 }

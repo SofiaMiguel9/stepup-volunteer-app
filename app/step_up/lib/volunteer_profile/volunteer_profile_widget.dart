@@ -50,7 +50,7 @@ class _VolunteerProfileWidgetState extends State<VolunteerProfileWidget> {
         key: scaffoldKey,
         backgroundColor: FlutterFlowTheme.of(context).primaryBackground,
         appBar: AppBar(
-        title: const Text('Your Profile'),
+        title: const Text('My Profile'),
         centerTitle: true,
         backgroundColor: Colors.blueAccent,
         automaticallyImplyLeading: false,
@@ -205,7 +205,7 @@ class _VolunteerProfileWidgetState extends State<VolunteerProfileWidget> {
               Padding(
                 padding: EdgeInsetsDirectional.fromSTEB(50, 0, 0, 5),
                 child: Text(
-                  'Adress',
+                  'Address',
                   style: FlutterFlowTheme.of(context).bodyMedium.override(
                         font: GoogleFonts.inter(
                           fontWeight: FontWeight.w600,

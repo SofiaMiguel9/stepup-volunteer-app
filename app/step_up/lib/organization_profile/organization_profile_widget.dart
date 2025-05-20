@@ -50,7 +50,7 @@ class _OrganizationProfileWidgetState extends State<OrganizationProfileWidget> {
         key: scaffoldKey,
         backgroundColor: FlutterFlowTheme.of(context).primaryBackground,
         appBar: AppBar(
-        title: const Text('Your Profile'),
+        title: const Text('My Profile'),
         centerTitle: true,
         backgroundColor: Colors.blueAccent,
         automaticallyImplyLeading: false,
@@ -207,7 +207,7 @@ class _OrganizationProfileWidgetState extends State<OrganizationProfileWidget> {
               Padding(
                 padding: EdgeInsetsDirectional.fromSTEB(50.0, 0.0, 0.0, 5.0),
                 child: Text(
-                  'Adress',
+                  'Adrress',
                   style: FlutterFlowTheme.of(context).bodyMedium.override(
                         font: GoogleFonts.inter(
                           fontWeight: FontWeight.w600,

@@ -24,9 +24,6 @@ class OrganizationLandingPage extends StatelessWidget {
 
 // This widget shows the full landing page content for the organization.
 // It includes an AppBar, a list of events, and a floating action button to create a new event.
-// The list of events is built using a ListView.builder, which creates a card for each event.
-// Each card includes an Edit button that opens the EditEventPage when pressed.
-// The floating action button opens the NewEventPage to create a new event.
 class OrganizationLandingPageContent extends StatelessWidget {
   const OrganizationLandingPageContent({super.key});
 
@@ -37,45 +34,62 @@ class OrganizationLandingPageContent extends StatelessWidget {
       appBar: AppBar(
         title: const Text('Events'),
         centerTitle: true,
+        backgroundColor: Colors.blueAccent,
+        automaticallyImplyLeading: false,
       ),
-      body: model.events.isEmpty
-          ? const Center(child: Text('No events found.'))
-          : ListView.builder(
-              itemCount: model.events.length,
-              itemBuilder: (context, index) {
-                final event = model.events[index];
-                return EventCard(
-                  event: event,
-                  onEditPressed: () async {
-                    // Navigate to the EditEventPage, passing the event record.
-                    await Navigator.push(
-                      context,
-                      MaterialPageRoute(
-                        builder: (_) => ChangeNotifierProvider<EditEventModel>(
-                          create: (_) => EditEventModel(eventRecord: event),
-                          child: const EditEventPageContent(),
-                        ),
-                      ),
-                    );
-                  },
-                );
-              },
-            ),
-      floatingActionButton: FloatingActionButton(
-        key: const ValueKey('fab_new_event'),
-        onPressed: () async {
-          // Navigate to NewEventPage to create a new event.
-          await Navigator.push(
-            context,
-            MaterialPageRoute(
-              builder: (_) => ChangeNotifierProvider<NewEventModel>(
-                create: (_) => NewEventModel(),
-                child: const NewEventPageContent(),
+
+      // Allow body & FAB to extend under the navbar
+      extendBody: true,
+
+      // Position FAB at bottom-right floating above navbar
+      floatingActionButtonLocation: FloatingActionButtonLocation.endFloat,
+      floatingActionButton: Padding(
+        // Lift FAB up by the height of the navbar (approx. 70px)
+        padding: const EdgeInsets.only(bottom: 70),
+        child: FloatingActionButton(
+          key: const ValueKey('fab_new_event'),
+          onPressed: () async {
+            // Navigate to NewEventPage to create a new event.
+            await Navigator.push(
+              context,
+              MaterialPageRoute(
+                builder: (_) => ChangeNotifierProvider<NewEventModel>(
+                  create: (_) => NewEventModel(),
+                  child: const NewEventPageContent(),
+                ),
               ),
-            ),
-          );
-        },
-        child: const Icon(Icons.add),
+            );
+          },
+          child: const Icon(Icons.add),
+        ),
+      ),
+
+      // Push the list content up so its last item isn't hidden by the navbar
+      body: Padding(
+        padding: const EdgeInsets.only(bottom: 70),
+        child: model.events.isEmpty
+            ? const Center(child: Text('No events found.'))
+            : ListView.builder(
+                itemCount: model.events.length,
+                itemBuilder: (context, index) {
+                  final event = model.events[index];
+                  return EventCard(
+                    event: event,
+                    onEditPressed: () async {
+                      // Navigate to the EditEventPage, passing the event record.
+                      await Navigator.push(
+                        context,
+                        MaterialPageRoute(
+                          builder: (_) => ChangeNotifierProvider<EditEventModel>(
+                            create: (_) => EditEventModel(eventRecord: event),
+                            child: const EditEventPageContent(),
+                          ),
+                        ),
+                      );
+                    },
+                  );
+                },
+              ),
       ),
     );
   }
@@ -134,7 +148,7 @@ class EventCard extends StatelessWidget {
               // 1) Background image
               Image.asset(assetPath, fit: BoxFit.cover, width: double.infinity),
 
-              // 2) Semi‑transparent overlay at bottom
+              // 2) Semi-transparent overlay at bottom
               Positioned(
                 left: 0,
                 right: 0,
@@ -222,7 +236,7 @@ class EventCard extends StatelessWidget {
                         ],
                       ),
 
-                      // Row 5: Dates + Edit button at bottom‑right
+                      // Row 5: Dates + Edit & Applications buttons
                       Padding(
                         padding: const EdgeInsets.only(top: 6),
                         child: Row(

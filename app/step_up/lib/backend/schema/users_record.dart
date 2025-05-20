@@ -66,6 +66,12 @@ class UsersRecord extends FirestoreRecord {
   String get userType => _userType ?? '';
   bool hasUserType() => _userType != null;
 
+    // "isOrganization" field.
+  bool? _isOrganization;
+  bool get isOrganization => _isOrganization ?? false;
+  bool hasIsOrganization() => _isOrganization != null;
+
+
   // "areass_of_interest" field.
   String? _areassOfInterest;
   String get areassOfInterest => _areassOfInterest ?? '';
@@ -89,6 +95,7 @@ class UsersRecord extends FirestoreRecord {
     _userType = snapshotData['user_type'] as String?;
     _areassOfInterest = snapshotData['areass_of_interest'] as String?;
     _website = snapshotData['website'] as String?;
+    _isOrganization = snapshotData['isOrganization'] as bool?;
   }
 
   static CollectionReference get collection =>
@@ -137,6 +144,7 @@ Map<String, dynamic> createUsersRecordData({
   String? userType,
   String? areassOfInterest,
   String? website,
+  bool? isOrganization,
 }) {
   final firestoreData = mapToFirestore(
     <String, dynamic>{
@@ -152,6 +160,7 @@ Map<String, dynamic> createUsersRecordData({
       'user_type': userType,
       'areass_of_interest': areassOfInterest,
       'website': website,
+      'isOrganization': isOrganization,
     }.withoutNulls,
   );
 

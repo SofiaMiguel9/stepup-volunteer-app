@@ -1,16 +1,20 @@
-import 'package:flutter/gestures.dart';
 import 'package:flutter/material.dart';
-
 import 'package:flutter_localizations/flutter_localizations.dart';
 import 'package:flutter_web_plugins/url_strategy.dart';
 import 'package:firebase_core/firebase_core.dart';
+
 import 'auth/firebase_auth/firebase_user_provider.dart';
 import 'auth/firebase_auth/auth_util.dart';
 
+import 'pages/landing_page_organization/landing_page_organization_widget.dart';
+import 'pages/landing_page_volunteer/landing_page_volunteer_widget.dart';
+import 'organization_profile/organization_profile_widget.dart';
+import 'volunteer_profile/volunteer_profile_widget.dart';
+
 import 'backend/firebase/firebase_config.dart';
-import '/flutter_flow/flutter_flow_theme.dart';
+import 'flutter_flow/flutter_flow_theme.dart';
 import 'flutter_flow/flutter_flow_util.dart';
-import 'package:google_fonts/google_fonts.dart';
+
 import 'package:floating_bottom_navigation_bar/floating_bottom_navigation_bar.dart';
 import 'flutter_flow/nav/nav.dart';
 import 'index.dart';
@@ -21,26 +25,23 @@ void main() async {
   usePathUrlStrategy();
 
   await initFirebase();
-
   await FlutterFlowTheme.initialize();
 
   runApp(MyApp());
 }
 
 class MyApp extends StatefulWidget {
-  // This widget is the root of your application.
   @override
   State<MyApp> createState() => _MyAppState();
-
   static _MyAppState of(BuildContext context) =>
       context.findAncestorStateOfType<_MyAppState>()!;
 }
 
 class _MyAppState extends State<MyApp> {
   ThemeMode _themeMode = FlutterFlowTheme.themeMode;
-
   late AppStateNotifier _appStateNotifier;
   late GoRouter _router;
+
   String getRoute([RouteMatch? routeMatch]) {
     final RouteMatch lastMatch =
         routeMatch ?? _router.routerDelegate.currentConfiguration.last;
@@ -50,28 +51,24 @@ class _MyAppState extends State<MyApp> {
     return matchList.uri.toString();
   }
 
-  List<String> getRouteStack() =>
-      _router.routerDelegate.currentConfiguration.matches
-          .map((e) => getRoute(e))
-          .toList();
+  List<String> getRouteStack() => _router.routerDelegate.currentConfiguration
+      .matches
+      .map((e) => getRoute(e))
+      .toList();
 
   late Stream<BaseAuthUser> userStream;
-
   final authUserSub = authenticatedUserStream.listen((_) {});
 
   @override
   void initState() {
     super.initState();
-
     _appStateNotifier = AppStateNotifier.instance;
     _router = createRouter(_appStateNotifier);
     userStream = stepUpFirebaseUserStream()
-      ..listen((user) {
-        _appStateNotifier.update(user);
-      });
+      ..listen((u) => _appStateNotifier.update(u));
     jwtTokenStream.listen((_) {});
     Future.delayed(
-      Duration(milliseconds: 1000),
+      const Duration(milliseconds: 1000),
       () => _appStateNotifier.stopShowingSplashImage(),
     );
   }
@@ -79,11 +76,10 @@ class _MyAppState extends State<MyApp> {
   @override
   void dispose() {
     authUserSub.cancel();
-
     super.dispose();
   }
 
-  void setThemeMode(ThemeMode mode) => safeSetState(() {
+  void setThemeMode(ThemeMode mode) => setState(() {
         _themeMode = mode;
         FlutterFlowTheme.saveThemeMode(mode);
       });
@@ -93,157 +89,106 @@ class _MyAppState extends State<MyApp> {
     return MaterialApp.router(
       debugShowCheckedModeBanner: false,
       title: 'StepUp',
-      localizationsDelegates: [
+      routerConfig: _router,
+      theme: ThemeData(brightness: Brightness.light, useMaterial3: false),
+      darkTheme: ThemeData(brightness: Brightness.dark, useMaterial3: false),
+      themeMode: _themeMode,
+      localizationsDelegates: const [
         GlobalMaterialLocalizations.delegate,
         GlobalWidgetsLocalizations.delegate,
         GlobalCupertinoLocalizations.delegate,
       ],
       supportedLocales: const [Locale('en', '')],
-      theme: ThemeData(
-        brightness: Brightness.light,
-        useMaterial3: false,
-      ),
-      darkTheme: ThemeData(
-        brightness: Brightness.dark,
-        useMaterial3: false,
-      ),
-      themeMode: _themeMode,
-      routerConfig: _router,
     );
   }
 }
 
 class NavBarPage extends StatefulWidget {
-  NavBarPage({Key? key, this.initialPage, this.page}) : super(key: key);
-
+  const NavBarPage({Key? key, this.initialPage, this.page}) : super(key: key);
   final String? initialPage;
   final Widget? page;
-
   @override
   _NavBarPageState createState() => _NavBarPageState();
 }
 
-/// This is the private State class that goes with NavBarPage.
 class _NavBarPageState extends State<NavBarPage> {
-  String _currentPageName = 'Initial';
-  late Widget? _currentPage;
+  late String _currentPageName;
+  Widget? _currentPage;
 
   @override
   void initState() {
     super.initState();
-    _currentPageName = widget.initialPage ?? _currentPageName;
+    _currentPageName = widget.initialPage ?? 'Events';
     _currentPage = widget.page;
   }
 
   @override
-  Widget build(BuildContext context) {
-    final tabs = {
-      'Initial': InitialWidget(),
-      'OrganizationProfile': OrganizationProfileWidget(),
-      'VolunteerProfile': VolunteerProfileWidget(),
-    };
-    final currentIndex = tabs.keys.toList().indexOf(_currentPageName);
+Widget build(BuildContext context) {
+  final isOrg = currentUserDocument?.userType == 'Organization';
 
-    final MediaQueryData queryData = MediaQuery.of(context);
+  
+  final tabs = isOrg
+    ? {
+        'Events': const OrganizationLandingPage(),
+        'Profile': const OrganizationProfileWidget(),
+      }
+    : {
+        'Events': const VolunteerLandingPage(),
+        'History': const HistoryPageWidget(),
+        'Profile': const VolunteerProfileWidget(),
+      };
 
-    return Scaffold(
-      body: MediaQuery(
-          data: queryData
-              .removeViewInsets(removeBottom: true)
-              .removeViewPadding(removeBottom: true),
-          child: _currentPage ?? tabs[_currentPageName]!),
-      // extendBody: true,
-      bottomNavigationBar: FloatingNavbar(
-        currentIndex: currentIndex,
-        onTap: (i) => safeSetState(() {
-          _currentPage = null;
-          _currentPageName = tabs.keys.toList()[i];
-        }),
-        backgroundColor: FlutterFlowTheme.of(context).primaryBackground,
-        selectedItemColor: FlutterFlowTheme.of(context).primary,
-        unselectedItemColor: FlutterFlowTheme.of(context).secondaryText,
-        selectedBackgroundColor: Color(0x00000000),
-        borderRadius: 8.0,
-        itemBorderRadius: 8.0,
-        margin: EdgeInsetsDirectional.fromSTEB(0.0, 0.0, 0.0, 0.0),
-        padding: EdgeInsetsDirectional.fromSTEB(0.0, 0.0, 0.0, 0.0),
-        width: double.infinity,
-        elevation: 0.0,
-        items: [
-          FloatingNavbarItem(
-            customWidget: Column(
-              mainAxisAlignment: MainAxisAlignment.center,
-              children: [
-                Icon(
-                  Icons.home_outlined,
-                  color: currentIndex == 0
-                      ? FlutterFlowTheme.of(context).primary
-                      : FlutterFlowTheme.of(context).secondaryText,
-                  size: 24.0,
-                ),
-                Text(
-                  'Home',
-                  overflow: TextOverflow.ellipsis,
-                  style: TextStyle(
-                    color: currentIndex == 0
-                        ? FlutterFlowTheme.of(context).primary
-                        : FlutterFlowTheme.of(context).secondaryText,
-                    fontSize: 11.0,
-                  ),
-                ),
-              ],
-            ),
-          ),
-          FloatingNavbarItem(
-            customWidget: Column(
-              mainAxisAlignment: MainAxisAlignment.center,
-              children: [
-                Icon(
-                  Icons.person_rounded,
-                  color: currentIndex == 1
-                      ? FlutterFlowTheme.of(context).primary
-                      : FlutterFlowTheme.of(context).secondaryText,
-                  size: 24.0,
-                ),
-                Text(
-                  'Home',
-                  overflow: TextOverflow.ellipsis,
-                  style: TextStyle(
-                    color: currentIndex == 1
-                        ? FlutterFlowTheme.of(context).primary
-                        : FlutterFlowTheme.of(context).secondaryText,
-                    fontSize: 11.0,
-                  ),
-                ),
-              ],
-            ),
-          ),
-          FloatingNavbarItem(
-            customWidget: Column(
-              mainAxisAlignment: MainAxisAlignment.center,
-              children: [
-                Icon(
-                  Icons.person_rounded,
-                  color: currentIndex == 2
-                      ? FlutterFlowTheme.of(context).primary
-                      : FlutterFlowTheme.of(context).secondaryText,
-                  size: 24.0,
-                ),
-                Text(
-                  'Profile',
-                  overflow: TextOverflow.ellipsis,
-                  style: TextStyle(
-                    color: currentIndex == 2
-                        ? FlutterFlowTheme.of(context).primary
-                        : FlutterFlowTheme.of(context).secondaryText,
-                    fontSize: 11.0,
-                  ),
-                ),
-              ],
-            ),
-          )
-        ],
-      ),
-    );
-  }
+  
+  final items = isOrg
+    ? [
+        FloatingNavbarItem(
+          icon: Icons.event_note_outlined,
+          title: 'Events',
+        ),
+        FloatingNavbarItem(
+          icon: Icons.person_outline,
+          title: 'Profile',
+        ),
+      ]
+    : [
+        FloatingNavbarItem(
+          icon: Icons.event_note_outlined,
+          title: 'Events',
+        ),
+        FloatingNavbarItem(
+          icon: Icons.favorite_border,
+          title: 'History',
+        ),
+        FloatingNavbarItem(
+          icon: Icons.person_outline,
+          title: 'Profile',
+        ),
+      ];
+
+  
+  final currentIndex = tabs.keys.toList().indexOf(_currentPageName);
+
+  return Scaffold(
+    body: _currentPage ?? tabs[_currentPageName]!,
+    extendBody: true,
+    bottomNavigationBar: FloatingNavbar(
+      currentIndex: currentIndex,
+      onTap: (i) => setState(() {
+        _currentPage = null;
+        _currentPageName = tabs.keys.toList()[i];
+      }),
+      items: items,
+      backgroundColor: FlutterFlowTheme.of(context).primaryBackground,
+      selectedItemColor: FlutterFlowTheme.of(context).primary,
+      unselectedItemColor: FlutterFlowTheme.of(context).secondaryText,
+      selectedBackgroundColor:Colors.transparent,
+      borderRadius: 8.0,
+      itemBorderRadius: 8.0,
+      margin: EdgeInsets.zero,
+      padding: EdgeInsets.zero,
+      width: double.infinity,
+      elevation: 0.0,
+    ),
+  );
+}
 }

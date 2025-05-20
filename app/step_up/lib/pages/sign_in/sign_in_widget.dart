@@ -416,9 +416,10 @@ class _SignInWidgetState extends State<SignInWidget> {
                     return;
                   }
 
-                  await currentUserReference!.update(createUsersRecordData(
-                    email: _model.emailTextController.text,
-                  ));
+                  await currentUserReference
+    ?.update(createUsersRecordData(
+      email: _model.emailTextController.text,
+    ));
 
                   context.goNamedAuth(InitialWidget.routeName, context.mounted);
                 },

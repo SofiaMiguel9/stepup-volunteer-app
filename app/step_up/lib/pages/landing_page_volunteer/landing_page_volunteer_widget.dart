@@ -37,6 +37,7 @@ class LandingPageVolunteerContent extends StatelessWidget {
             title: const Text('Search Events'),
             centerTitle: true,
             backgroundColor: Colors.blueAccent,
+            automaticallyImplyLeading: false,
           ),
           body: Padding(
             padding: const EdgeInsets.all(16.0),

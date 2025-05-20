@@ -279,7 +279,7 @@ class EventCard extends StatelessWidget {
                                 foregroundColor: Colors.black87,
                                 minimumSize: const Size(48, 32),
                                 padding: const EdgeInsets.symmetric(
-                                    horizontal: 12, vertical: 8),
+                                    horizontal: 5, vertical: 8),
                               ),
                               child: const Text('View Applications'),
                             ),

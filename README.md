@@ -353,6 +353,7 @@ First Version:<br>
 <br>
 -->
 **Happiness Meter:**<br>
+
 ![Happiness_meter](images/Happiness_meter.png)
 
 
@@ -388,6 +389,7 @@ First Version:<br>
 
 **Happiness Meter:**<br>
 
+![Happiness_meter](images/happinesss_meter_final.png)
 <!--
 ### Sprint 4
 -->

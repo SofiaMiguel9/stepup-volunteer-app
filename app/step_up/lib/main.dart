@@ -8,7 +8,6 @@ import 'auth/firebase_auth/auth_util.dart';
 
 import 'pages/landing_page_organization/landing_page_organization_widget.dart';
 import 'pages/landing_page_volunteer/landing_page_volunteer_widget.dart';
-import 'history_page/history_page_widget.dart';
 import 'organization_profile/organization_profile_widget.dart';
 import 'volunteer_profile/volunteer_profile_widget.dart';
 

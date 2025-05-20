@@ -17,4 +17,4 @@ export '/organization_profile_page_edit/organization_profile_page_edit_widget.da
     show OrganizationProfilePageEditWidget;
 export '/pages/landing_page_volunteer/landing_page_volunteer_widget.dart' show LandingPageVolunteerContent;
 export 'change_email/change_email_widget.dart' show ChangeEmailWidget;
-
+export '/history_page/history_page_widget.dart' show HistoryPageWidget;

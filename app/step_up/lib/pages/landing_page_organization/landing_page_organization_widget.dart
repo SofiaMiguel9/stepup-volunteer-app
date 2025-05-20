@@ -34,6 +34,8 @@ class OrganizationLandingPageContent extends StatelessWidget {
       appBar: AppBar(
         title: const Text('Your Events'),
         centerTitle: true,
+        backgroundColor: Colors.blueAccent,
+        automaticallyImplyLeading: false,
       ),
 
       // Allow body & FAB to extend under the navbar

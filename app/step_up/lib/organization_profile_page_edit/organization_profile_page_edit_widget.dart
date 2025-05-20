@@ -1,6 +1,5 @@
 import '/auth/firebase_auth/auth_util.dart';
 import '/backend/backend.dart';
-import '/flutter_flow/flutter_flow_icon_button.dart';
 import '/flutter_flow/flutter_flow_theme.dart';
 import '/flutter_flow/flutter_flow_util.dart';
 import '/flutter_flow/flutter_flow_widgets.dart';
@@ -69,6 +68,18 @@ class _OrganizationProfilePageEditWidgetState
       child: Scaffold(
         key: scaffoldKey,
         backgroundColor: FlutterFlowTheme.of(context).primaryBackground,
+        appBar: AppBar(
+        leading: IconButton(
+          icon: const Icon(Icons.arrow_back),
+          tooltip: 'Back to Home',
+          onPressed: () async {
+            context.pushNamed(OrganizationProfileWidget.routeName);
+          },
+        ),
+        title: const Text('Edit Profile'),
+        centerTitle: true,
+        backgroundColor: Colors.blueAccent,
+      ),
         body: SafeArea(
           top: true,
           child: Align(
@@ -78,57 +89,6 @@ class _OrganizationProfilePageEditWidgetState
                 mainAxisSize: MainAxisSize.max,
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
-                  Padding(
-                    padding: EdgeInsetsDirectional.fromSTEB(0, 30, 0, 0),
-                    child: Row(
-                      mainAxisSize: MainAxisSize.max,
-                      children: [
-                        Padding(
-                          padding: EdgeInsetsDirectional.fromSTEB(10, 0, 0, 0),
-                          child: FlutterFlowIconButton(
-                            borderRadius: 100,
-                            buttonSize: 40,
-                            fillColor: FlutterFlowTheme.of(context).alternate,
-                            icon: Icon(
-                              Icons.arrow_back,
-                              color: FlutterFlowTheme.of(context).secondaryText,
-                              size: 24,
-                            ),
-                            onPressed: () async {
-                              context.pushNamed(
-                                  OrganizationProfileWidget.routeName);
-                            },
-                          ),
-                        ),
-                        Padding(
-                          padding: EdgeInsetsDirectional.fromSTEB(20, 0, 0, 0),
-                          child: Text(
-                            'Edit Profile',
-                            style: FlutterFlowTheme.of(context)
-                                .bodyMedium
-                                .override(
-                                  font: GoogleFonts.inter(
-                                    fontWeight: FontWeight.w600,
-                                    fontStyle: FlutterFlowTheme.of(context)
-                                        .bodyMedium
-                                        .fontStyle,
-                                  ),
-                                  fontSize: 25,
-                                  letterSpacing: 0.0,
-                                  fontWeight: FontWeight.w600,
-                                  fontStyle: FlutterFlowTheme.of(context)
-                                      .bodyMedium
-                                      .fontStyle,
-                                ),
-                          ),
-                        ),
-                      ],
-                    ),
-                  ),
-                  Divider(
-                    thickness: 3,
-                    color: FlutterFlowTheme.of(context).alternate,
-                  ),
                   Padding(
                     padding: EdgeInsetsDirectional.fromSTEB(0, 30, 0, 10),
                     child: Row(
@@ -167,7 +127,7 @@ class _OrganizationProfilePageEditWidgetState
                                 EdgeInsetsDirectional.fromSTEB(16, 0, 16, 0),
                             iconPadding:
                                 EdgeInsetsDirectional.fromSTEB(0, 0, 0, 0),
-                            color: Color(0xFF2B72B4),
+                            color: Colors.blueAccent,
                             textStyle: FlutterFlowTheme.of(context)
                                 .titleSmall
                                 .override(
@@ -748,7 +708,7 @@ class _OrganizationProfilePageEditWidgetState
                         height: 40,
                         padding: EdgeInsetsDirectional.fromSTEB(16, 0, 16, 0),
                         iconPadding: EdgeInsetsDirectional.fromSTEB(0, 0, 0, 0),
-                        color: Color(0xFF2B72B4),
+                        color: Colors.blueAccent,
                         textStyle:
                             FlutterFlowTheme.of(context).titleSmall.override(
                                   font: GoogleFonts.interTight(

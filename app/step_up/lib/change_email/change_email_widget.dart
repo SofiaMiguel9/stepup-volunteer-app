@@ -51,7 +51,7 @@ class _ChangeEmailWidgetState extends State<ChangeEmailWidget> {
   }
 
   @override
-  Widget build(BuildContext context) {
+Widget build(BuildContext context) {
     return GestureDetector(
       onTap: () {
         FocusScope.of(context).unfocus();
@@ -60,6 +60,26 @@ class _ChangeEmailWidgetState extends State<ChangeEmailWidget> {
       child: Scaffold(
         key: scaffoldKey,
         backgroundColor: FlutterFlowTheme.of(context).primaryBackground,
+        appBar: AppBar(
+        leading: IconButton(
+          icon: const Icon(Icons.arrow_back),
+          tooltip: 'Back to Home',
+          onPressed: () async {
+            if (valueOrDefault(
+                  currentUserDocument?.userType, '') ==
+              'Volunteer') {
+            context.pushNamed(
+                VolunteerProfilePageEditWidget.routeName);
+          } else {
+            context.pushNamed(
+                OrganizationProfilePageEditWidget.routeName);
+          }
+          },
+        ),
+        title: const Text('Change Email'),
+        centerTitle: true,
+        backgroundColor: Colors.blueAccent,
+      ),
         body: SafeArea(
           top: true,
           child: SingleChildScrollView(
@@ -67,63 +87,6 @@ class _ChangeEmailWidgetState extends State<ChangeEmailWidget> {
               mainAxisSize: MainAxisSize.max,
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
-                Padding(
-                  padding: EdgeInsetsDirectional.fromSTEB(0, 30, 0, 0),
-                  child: Row(
-                    mainAxisSize: MainAxisSize.max,
-                    children: [
-                      Padding(
-                        padding: EdgeInsetsDirectional.fromSTEB(10, 0, 0, 0),
-                        child: FlutterFlowIconButton(
-                          borderRadius: 100,
-                          buttonSize: 40,
-                          fillColor: FlutterFlowTheme.of(context).alternate,
-                          icon: Icon(
-                            Icons.arrow_back,
-                            color: FlutterFlowTheme.of(context).secondaryText,
-                            size: 24,
-                          ),
-                          onPressed: () async {
-                            if (valueOrDefault(
-                                    currentUserDocument?.userType, '') ==
-                                'Volunteer') {
-                              context.pushNamed(
-                                  VolunteerProfilePageEditWidget.routeName);
-                            } else {
-                              context.pushNamed(
-                                  OrganizationProfilePageEditWidget.routeName);
-                            }
-                          },
-                        ),
-                      ),
-                      Padding(
-                        padding: EdgeInsetsDirectional.fromSTEB(20, 0, 0, 0),
-                        child: Text(
-                          'Change Email',
-                          style:
-                              FlutterFlowTheme.of(context).bodyMedium.override(
-                                    font: GoogleFonts.inter(
-                                      fontWeight: FontWeight.w600,
-                                      fontStyle: FlutterFlowTheme.of(context)
-                                          .bodyMedium
-                                          .fontStyle,
-                                    ),
-                                    fontSize: 25,
-                                    letterSpacing: 0.0,
-                                    fontWeight: FontWeight.w600,
-                                    fontStyle: FlutterFlowTheme.of(context)
-                                        .bodyMedium
-                                        .fontStyle,
-                                  ),
-                        ),
-                      ),
-                    ],
-                  ),
-                ),
-                Divider(
-                  thickness: 3,
-                  color: FlutterFlowTheme.of(context).alternate,
-                ),
                 Padding(
                   padding: EdgeInsetsDirectional.fromSTEB(50, 30, 0, 10),
                   child: Text(
@@ -588,7 +551,7 @@ class _ChangeEmailWidgetState extends State<ChangeEmailWidget> {
                       height: 40,
                       padding: EdgeInsetsDirectional.fromSTEB(16, 0, 16, 0),
                       iconPadding: EdgeInsetsDirectional.fromSTEB(0, 0, 0, 0),
-                      color: Color(0xFF2B72B4),
+                      color:  Colors.blueAccent,
                       textStyle:
                           FlutterFlowTheme.of(context).titleSmall.override(
                                 font: GoogleFonts.interTight(

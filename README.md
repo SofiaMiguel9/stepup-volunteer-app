@@ -360,7 +360,7 @@ First Version:<br>
 #### **Beginning - 19/05**
 ![sprint3_beginning_scrum_board](images/sprint3_beginning_scrum_board.png)
 #### **End**
-
+![sprint3_end_scrum_board](images/scrum_board_sprint3_final.png)
 #### **Acceptance Test**
 ![sprint3_acceptance_test](images/sprint3_acceptance_test.png)
 

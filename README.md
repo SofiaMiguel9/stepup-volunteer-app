@@ -364,9 +364,34 @@ First Version:<br>
 #### **Acceptance Test**
 ![sprint3_acceptance_test](images/sprint3_acceptance_test.png)
 
+#### **Sprint 3 Retrospective**
+**What We Did in This Sprint:**<br>
+- Implement organization approval workflow for applications. <br>
+- Acceptance test for Application list page. <br>
+- Implementation of the navbar. <br>
+- Correction of formatting errors and bugs. <br>
+- Implementation of history pag.  <br>
+- “Change email” and “Restore password” features implemented. <br>
+
+**What Went Well:**<br>
+- Well distribution of tasks. <br>
+- Good communication between team members along the sprint. <br>
+
+**What Didn’t Go So Well:** <br>
+- It took longer than expected to fix the bugs. <br>
+
+**What we Learned:**<br>
+- Team coordination leads to fewer errors. <br>
+
+**What Still Puzzles Us:**<br>
+ *-*
+
+**Happiness Meter:**<br>
+
 <!--
 ### Sprint 4
 -->
+---
 ### Final Release
 
 

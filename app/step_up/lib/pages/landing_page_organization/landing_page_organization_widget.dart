@@ -35,7 +35,7 @@ class OrganizationLandingPageContent extends StatelessWidget {
     final model = Provider.of<OrgEventsModel>(context);
     return Scaffold(
       appBar: AppBar(
-        title: const Text('Your Events'),
+        title: const Text('Events'),
         centerTitle: true,
       ),
       body: model.events.isEmpty
@@ -119,7 +119,7 @@ class EventCard extends StatelessWidget {
     final isOpen = event.endDate == null || event.endDate!.isAfter(now);
     final bgCol =
         isOpen ? Colors.green.withOpacity(0.2) : Colors.red.withOpacity(0.2);
-    final fgCol = isOpen ? Colors.green[800]! : Colors.red[800]!;
+    const fgCol = Colors.white;
 
     return Padding(
       padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 8),

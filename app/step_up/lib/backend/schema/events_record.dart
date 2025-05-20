@@ -53,6 +53,12 @@ class EventsRecord {
   DocumentReference? _orgUserRef;
   DocumentReference? get orgUserRef => _orgUserRef;
 
+  // This is used to get the status of the event.
+  // It can be 'open', 'closed', etc.
+  // It is used to filter events based on their status.
+  String _status = '';
+  String get status => _status;
+
   void _initializeFields() {
     _title = snapshotData['title'] ?? '';
     _eventType = snapshotData['event_type'] ?? '';
@@ -80,6 +86,7 @@ class EventsRecord {
             : snapshotData['updated_date'] as DateTime?;
     _description = snapshotData['description'] ?? '';
     _orgUserRef = snapshotData['user_id'];
+    _status = snapshotData['status'] ?? 'open';
   }
 
   // Collection reference

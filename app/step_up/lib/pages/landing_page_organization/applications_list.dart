@@ -36,6 +36,7 @@ class _ApplicationsListPageState extends State<ApplicationsListPage> {
             itemCount: docs.length,
             itemBuilder: (_, i) {
               final app = ApplicationsRecord.fromSnapshot(docs[i]);
+              final isEventStillOpen = widget.event.status == 'open';
 
               return FutureBuilder<DocumentSnapshot>(
                 // lookup the volunteer’s user doc
@@ -47,7 +48,6 @@ class _ApplicationsListPageState extends State<ApplicationsListPage> {
                       userSnap.data!.data() is Map<String, dynamic>) {
                     final userData =
                         userSnap.data!.data()! as Map<String, dynamic>;
-                    // adjust these field names to whatever your user doc uses:
                     name = userData['full_name'] ??
                         userData['displayName'] ??
                         userData['name'] ??
@@ -67,7 +67,7 @@ class _ApplicationsListPageState extends State<ApplicationsListPage> {
                     subtitle:
                         Text('Applied on $dateStr\nStatus: ${app.status}'),
                     isThreeLine: true,
-                    trailing: app.status == 'pending'
+                    trailing: app.status == 'pending' && isEventStillOpen
                         ? Row(
                             mainAxisSize: MainAxisSize.min,
                             children: [

@@ -74,37 +74,13 @@ class _SetUpOrganizationWidgetState extends State<SetUpOrganizationWidget> {
           child: AppBar(
             backgroundColor: Color(0xFF2B72B4),
             automaticallyImplyLeading: true,
-            leading: Padding(
-              padding: EdgeInsetsDirectional.fromSTEB(5.0, 0.0, 0.0, 0.0),
-              child: InkWell(
-                splashColor: Colors.transparent,
-                focusColor: Colors.transparent,
-                hoverColor: Colors.transparent,
-                highlightColor: Colors.transparent,
-                onTap: () async {
-                  context.safePop();
-                },
-                child: Container(
-                  width: 88.0,
-                  height: 88.0,
-                  decoration: BoxDecoration(
-                    color: FlutterFlowTheme.of(context).secondaryBackground,
-                    shape: BoxShape.circle,
-                  ),
-                  child: Column(
-                    mainAxisSize: MainAxisSize.max,
-                    mainAxisAlignment: MainAxisAlignment.center,
-                    children: [
-                      Icon(
-                        Icons.arrow_back,
-                        color: FlutterFlowTheme.of(context).primaryText,
-                        size: 24.0,
-                      ),
-                    ],
-                  ),
-                ),
-              ),
-            ),
+            leading: IconButton(
+            icon: const Icon(Icons.arrow_back),
+            tooltip: 'Back to Home',
+            onPressed: () async {
+              context.pushNamed(SignUpWidget.routeName);
+            },
+          ),
             title: Text(
               'Set up your account',
               style: FlutterFlowTheme.of(context).bodyMedium.override(
